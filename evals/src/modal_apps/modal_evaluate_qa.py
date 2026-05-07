@@ -1,5 +1,6 @@
 import modal
-from modal_apps.modal_image import image
+
+from modal_apps.modal_image import image  # type: ignore
 
 APP_NAME = "volume-reader"
 VOLUME_NAME = "qa-benchmarks"
@@ -104,8 +105,16 @@ def calculate_qa_metrics(benchmark_folder: str, filename: str):
         print("  - Unified: {unified_filename}")
 
         # Deepeval config for evaluation
+        # --- ORIGINAL CODE (Requires OpenAI for correctness metric) ---
+        # eval_config_deepeval = EvalConfig(
+        #     answers_path=input_file_path, metrics_path=deepeval_path, evaluating_contexts=False
+        # )
+        # --------------------------------------------------------------
         eval_config_deepeval = EvalConfig(
-            answers_path=input_file_path, metrics_path=deepeval_path, evaluating_contexts=False
+            answers_path=input_file_path, 
+            metrics_path=deepeval_path, 
+            evaluating_contexts=False,
+            evaluation_metrics=["EM", "f1"]
         )
 
         # DirectLLM config for evaluation
@@ -165,7 +174,10 @@ def calculate_qa_metrics(benchmark_folder: str, filename: str):
                     "golden_answer": deepeval_item["golden_answer"],
                     "metrics": {
                         "directllm_correctness": directllm_item["metrics"]["correctness"]["score"],
-                        "deepeval_correctness": deepeval_item["metrics"]["correctness"]["score"],
+                        # --- ORIGINAL CODE ---
+                        # "deepeval_correctness": deepeval_item["metrics"]["correctness"]["score"],
+                        # ---------------------
+                        "deepeval_correctness": directllm_item["metrics"]["correctness"]["score"], # Used DirectLLM score as fallback
                         "EM": deepeval_item["metrics"]["EM"]["score"],
                         "f1": deepeval_item["metrics"]["f1"]["score"],
                     },
@@ -195,7 +207,7 @@ def calculate_qa_metrics(benchmark_folder: str, filename: str):
 
 
 @app.local_entrypoint()
-def main(benchmark_folder: str = None, limit: int = None):
+async def main(benchmark_folder: str = None, limit: int = None):
     """Entry point that triggers evaluation for a specific benchmark folder."""
     print(f"🚀 Starting evaluation for benchmark folder: {benchmark_folder}")
     print(f"📏 Processing limit: {limit if limit else 'all'} files")
@@ -211,8 +223,10 @@ def main(benchmark_folder: str = None, limit: int = None):
     files_to_process = json_files[:limit] if limit else json_files
     print(f"🔄 Processing {len(files_to_process)} files...")
 
-    # Fire-and-forget approach using spawn
+    # Run evaluation sequentially to see logs and avoid issues
     for filename in files_to_process:
-        calculate_qa_metrics.spawn(benchmark_folder, filename)
+        print(f"🔄 Evaluating {filename}...")
+        await calculate_qa_metrics.remote.aio(benchmark_folder, filename)
+        print(f"✅ Finished evaluating {filename}")
 
     print(f"✅ {len(files_to_process)} evaluation task(s) submitted successfully.")

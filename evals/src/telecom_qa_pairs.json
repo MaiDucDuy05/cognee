@@ -1,0 +1,402 @@
+[
+  {
+    "question": "Do users U000062 and U000152 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Users U000062 and U000152 are linked by shared device D000537 used by +15550000062 and +15550000152.",
+    "query_id": "Q000001",
+    "query_type": "shared_device",
+    "difficulty": "hard",
+    "golden_context": "[sim_device_usage.csv] usage_id=SDU001733 | phone_number=+15550000062 | device_id=D000537 | start_time=2025-01-20T09:21:46Z | end_time=2025-01-25T13:21:46Z\n[sim_device_usage.csv] usage_id=SDU001734 | phone_number=+15550000152 | device_id=D000537 | start_time=2025-01-20T15:21:46Z | end_time=2025-01-26T11:21:46Z"
+  },
+  {
+    "question": "Were users U000163 and U000333 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Users U000163 and U000333 were observed at BTS000071 within a 30-minute window.",
+    "query_id": "Q000002",
+    "query_type": "co_location",
+    "difficulty": "medium",
+    "golden_context": "[location_events.csv] event_id=LE000055 | phone_number=+15550000163 | device_id=D000163 | bts_id=BTS000071 | timestamp=2025-01-02T08:55:09Z | event_type=ping | signal_strength=-62\n[location_events.csv] event_id=LE000056 | phone_number=+15550000333 | device_id=D000333 | bts_id=BTS000071 | timestamp=2025-01-02T09:12:09Z | event_type=handover | signal_strength=-58"
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000342 and U000293 during the 30-day window?",
+    "answer": "Users U000342 and U000293 have frequent reciprocal contact between +15550000342 and +15550000293.",
+    "query_id": "Q000003",
+    "query_type": "frequent_contact",
+    "difficulty": "hard",
+    "golden_context": "[call_logs.csv] call_id=C000107 | caller_number=+15550000342 | callee_number=+15550000293 | start_time=2025-01-09T03:06:49Z | duration_sec=109 | caller_bts_id=BTS000080 | callee_bts_id=BTS000085 | call_type=voice\n[call_logs.csv] call_id=C000108 | caller_number=+15550000293 | callee_number=+15550000342 | start_time=2025-01-10T15:29:49Z | duration_sec=866 | caller_bts_id=BTS000080 | callee_bts_id=BTS000085 | call_type=voice\n[call_logs.csv] call_id=C000109 | caller_number=+15550000342 | callee_number=+15550000293 | start_time=2025-01-11T02:39:49Z | duration_sec=425 | caller_bts_id=BTS000080 | callee_bts_id=BTS000085 | call_type=sms\n[call_logs.csv] call_id=C000110 | caller_number=+15550000293 | callee_number=+15550000342 | start_time=2025-01-09T06:46:49Z | duration_sec=632 | caller_bts_id=BTS000080 | callee_bts_id=BTS000085 | call_type=sms\n[call_logs.csv] call_id=C000111 | caller_number=+15550000342 | callee_number=+15550000293 | start_time=2025-01-10T16:22:49Z | duration_sec=563 | caller_bts_id=BTS000080 | callee_bts_id=BTS000085 | call_type=voice\n[call_logs.csv] call_id=C000112 | caller_number=+15550000293 | callee_number=+15550000342 | start_time=2025-01-11T06:08:49Z | duration_sec=316 | caller_bts_id=BTS000080 | callee_bts_id=BTS000085 | call_type=voice\n[call_logs.csv] call_id=C000113 | caller_number=+15550000342 | callee_number=+15550000293 | start_time=2025-01-09T04:58:49Z | duration_sec=645 | caller_bts_id=BTS000080 | callee_bts_id=BTS000085 | call_type=sms\n[call_logs.csv] call_id=C000114 | caller_number=+15550000293 | callee_number=+15550000342 | start_time=2025-01-09T11:10:49Z | duration_sec=819 | caller_bts_id=BTS000080 | callee_bts_id=BTS000085 | call_type=voice"
+  },
+  {
+    "question": "Is there an indirect call chain from U000411 to U000191? Identify the intermediary and calls.",
+    "answer": "Indirect call chain detected: U000411 called U000158, then U000158 called U000191 within the same time window.",
+    "query_id": "Q000004",
+    "query_type": "call_chain",
+    "difficulty": "easy",
+    "golden_context": "[call_logs.csv] call_id=C000579 | caller_number=+15550000411 | callee_number=+15550000158 | start_time=2025-01-12T11:27:02Z | duration_sec=206 | caller_bts_id=BTS000034 | callee_bts_id=BTS000165 | call_type=voice\n[call_logs.csv] call_id=C000580 | caller_number=+15550000158 | callee_number=+15550000191 | start_time=2025-01-12T12:15:02Z | duration_sec=75 | caller_bts_id=BTS000165 | callee_bts_id=BTS000030 | call_type=voice"
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000204 and U000480 during the 30-day window?",
+    "answer": "Users U000204 and U000480 have frequent reciprocal contact between +15550000704 and +15550000480.",
+    "query_id": "Q000005",
+    "query_type": "frequent_contact",
+    "difficulty": "medium",
+    "golden_context": "[call_logs.csv] call_id=C000485 | caller_number=+15550000704 | callee_number=+15550000480 | start_time=2025-01-11T01:35:15Z | duration_sec=160 | caller_bts_id=BTS000051 | callee_bts_id=BTS000052 | call_type=sms\n[call_logs.csv] call_id=C000486 | caller_number=+15550000480 | callee_number=+15550000704 | start_time=2025-01-11T10:15:15Z | duration_sec=200 | caller_bts_id=BTS000051 | callee_bts_id=BTS000052 | call_type=voice\n[call_logs.csv] call_id=C000487 | caller_number=+15550000704 | callee_number=+15550000480 | start_time=2025-01-11T10:28:15Z | duration_sec=435 | caller_bts_id=BTS000051 | callee_bts_id=BTS000052 | call_type=voice\n[call_logs.csv] call_id=C000488 | caller_number=+15550000480 | callee_number=+15550000704 | start_time=2025-01-11T17:04:15Z | duration_sec=106 | caller_bts_id=BTS000051 | callee_bts_id=BTS000052 | call_type=sms\n[call_logs.csv] call_id=C000489 | caller_number=+15550000704 | callee_number=+15550000480 | start_time=2025-01-10T11:43:15Z | duration_sec=894 | caller_bts_id=BTS000051 | callee_bts_id=BTS000052 | call_type=voice\n[call_logs.csv] call_id=C000490 | caller_number=+15550000480 | callee_number=+15550000704 | start_time=2025-01-12T06:36:15Z | duration_sec=105 | caller_bts_id=BTS000051 | callee_bts_id=BTS000052 | call_type=voice\n[call_logs.csv] call_id=C000491 | caller_number=+15550000704 | callee_number=+15550000480 | start_time=2025-01-10T11:54:15Z | duration_sec=140 | caller_bts_id=BTS000051 | callee_bts_id=BTS000052 | call_type=voice\n[call_logs.csv] call_id=C000492 | caller_number=+15550000480 | callee_number=+15550000704 | start_time=2025-01-12T11:57:15Z | duration_sec=268 | caller_bts_id=BTS000051 | callee_bts_id=BTS000052 | call_type=sms"
+  },
+  {
+    "question": "Were users U000351 and U000062 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Users U000351 and U000062 were observed at BTS000192 within a 30-minute window.",
+    "query_id": "Q000006",
+    "query_type": "co_location",
+    "difficulty": "hard",
+    "golden_context": "[location_events.csv] event_id=LE000011 | phone_number=+15550000851 | device_id=D000051 | bts_id=BTS000192 | timestamp=2025-01-15T04:55:20Z | event_type=handover | signal_strength=-62\n[location_events.csv] event_id=LE000012 | phone_number=+15550000562 | device_id=D000562 | bts_id=BTS000192 | timestamp=2025-01-15T05:12:20Z | event_type=handover | signal_strength=-79"
+  },
+  {
+    "question": "Were users U000128 and U000342 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Users U000128 and U000342 were observed at BTS000066 within a 30-minute window.",
+    "query_id": "Q000007",
+    "query_type": "co_location",
+    "difficulty": "hard",
+    "golden_context": "[location_events.csv] event_id=LE000007 | phone_number=+15550000128 | device_id=D000128 | bts_id=BTS000066 | timestamp=2025-01-30T15:21:07Z | event_type=ping | signal_strength=-56\n[location_events.csv] event_id=LE000008 | phone_number=+15550000842 | device_id=D000042 | bts_id=BTS000066 | timestamp=2025-01-30T15:27:07Z | event_type=ping | signal_strength=-69"
+  },
+  {
+    "question": "Do users U000176 and U000385 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Users U000176 and U000385 are linked by shared device D000411 used by +15550000176 and +15550000885.",
+    "query_id": "Q000008",
+    "query_type": "shared_device",
+    "difficulty": "easy",
+    "golden_context": "[sim_device_usage.csv] usage_id=SDU001765 | phone_number=+15550000176 | device_id=D000411 | start_time=2025-01-14T05:33:01Z | end_time=2025-01-19T09:33:01Z\n[sim_device_usage.csv] usage_id=SDU001766 | phone_number=+15550000885 | device_id=D000411 | start_time=2025-01-14T11:33:01Z | end_time=2025-01-20T07:33:01Z"
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000109 and U000086 during the 30-day window?",
+    "answer": "Users U000109 and U000086 have frequent reciprocal contact between +15550000109 and +15550000586.",
+    "query_id": "Q000009",
+    "query_type": "frequent_contact",
+    "difficulty": "hard",
+    "golden_context": "[call_logs.csv] call_id=C000179 | caller_number=+15550000109 | callee_number=+15550000586 | start_time=2025-01-06T00:55:41Z | duration_sec=824 | caller_bts_id=BTS000191 | callee_bts_id=BTS000059 | call_type=sms\n[call_logs.csv] call_id=C000180 | caller_number=+15550000586 | callee_number=+15550000109 | start_time=2025-01-05T17:45:41Z | duration_sec=493 | caller_bts_id=BTS000191 | callee_bts_id=BTS000059 | call_type=sms\n[call_logs.csv] call_id=C000181 | caller_number=+15550000109 | callee_number=+15550000586 | start_time=2025-01-05T02:37:41Z | duration_sec=402 | caller_bts_id=BTS000191 | callee_bts_id=BTS000059 | call_type=voice\n[call_logs.csv] call_id=C000182 | caller_number=+15550000586 | callee_number=+15550000109 | start_time=2025-01-06T14:58:41Z | duration_sec=62 | caller_bts_id=BTS000191 | callee_bts_id=BTS000059 | call_type=sms\n[call_logs.csv] call_id=C000183 | caller_number=+15550000109 | callee_number=+15550000586 | start_time=2025-01-04T17:56:41Z | duration_sec=609 | caller_bts_id=BTS000191 | callee_bts_id=BTS000059 | call_type=sms\n[call_logs.csv] call_id=C000184 | caller_number=+15550000586 | callee_number=+15550000109 | start_time=2025-01-04T07:38:41Z | duration_sec=406 | caller_bts_id=BTS000191 | callee_bts_id=BTS000059 | call_type=sms\n[call_logs.csv] call_id=C000185 | caller_number=+15550000109 | callee_number=+15550000586 | start_time=2025-01-05T08:43:41Z | duration_sec=882 | caller_bts_id=BTS000191 | callee_bts_id=BTS000059 | call_type=voice\n[call_logs.csv] call_id=C000186 | caller_number=+15550000586 | callee_number=+15550000109 | start_time=2025-01-05T02:51:41Z | duration_sec=499 | caller_bts_id=BTS000191 | callee_bts_id=BTS000059 | call_type=voice"
+  },
+  {
+    "question": "Is there an indirect call chain from U000357 to U000330? Identify the intermediary and calls.",
+    "answer": "Indirect call chain detected: U000357 called U000443, then U000443 called U000330 within the same time window.",
+    "query_id": "Q000010",
+    "query_type": "call_chain",
+    "difficulty": "medium",
+    "golden_context": "[call_logs.csv] call_id=C000567 | caller_number=+15550000357 | callee_number=+15550000943 | start_time=2025-01-02T17:00:06Z | duration_sec=273 | caller_bts_id=BTS000199 | callee_bts_id=BTS000091 | call_type=voice\n[call_logs.csv] call_id=C000568 | caller_number=+15550000943 | callee_number=+15550000330 | start_time=2025-01-02T17:57:06Z | duration_sec=355 | caller_bts_id=BTS000091 | callee_bts_id=BTS000046 | call_type=voice"
+  },
+  {
+    "question": "Does user U000447 show burner-phone contact with user U000500 or related numbers?",
+    "answer": "Short-lived phone +15550000447 contacted several related numbers, including U000500.",
+    "query_id": "Q000011",
+    "query_type": "burner_contact",
+    "difficulty": "hard",
+    "golden_context": "[call_logs.csv] call_id=C000657 | caller_number=+15550000447 | callee_number=+15550000500 | start_time=2025-01-05T02:22:26Z | duration_sec=65 | caller_bts_id=BTS000051 | callee_bts_id=BTS000027 | call_type=voice\n[call_logs.csv] call_id=C000658 | caller_number=+15550000447 | callee_number=+15550000176 | start_time=2025-01-05T02:43:26Z | duration_sec=99 | caller_bts_id=BTS000051 | callee_bts_id=BTS000059 | call_type=sms\n[call_logs.csv] call_id=C000659 | caller_number=+15550000447 | callee_number=+15550000361 | start_time=2025-01-05T02:38:26Z | duration_sec=44 | caller_bts_id=BTS000051 | callee_bts_id=BTS000093 | call_type=sms\n[call_logs.csv] call_id=C000660 | caller_number=+15550000447 | callee_number=+15550000532 | start_time=2025-01-05T03:10:26Z | duration_sec=33 | caller_bts_id=BTS000051 | callee_bts_id=BTS000103 | call_type=voice\n[call_logs.csv] call_id=C000661 | caller_number=+15550000447 | callee_number=+15550000238 | start_time=2025-01-05T03:14:26Z | duration_sec=11 | caller_bts_id=BTS000051 | callee_bts_id=BTS000005 | call_type=sms"
+  },
+  {
+    "question": "Were users U000274 and U000205 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Users U000274 and U000205 were observed at BTS000067 within a 30-minute window.",
+    "query_id": "Q000012",
+    "query_type": "co_location",
+    "difficulty": "hard",
+    "golden_context": "[location_events.csv] event_id=LE000045 | phone_number=+15550000274 | device_id=D000274 | bts_id=BTS000067 | timestamp=2025-01-20T04:25:40Z | event_type=data | signal_strength=-79\n[location_events.csv] event_id=LE000046 | phone_number=+15550000205 | device_id=D000205 | bts_id=BTS000067 | timestamp=2025-01-20T04:54:40Z | event_type=ping | signal_strength=-60"
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000479 and U000009 during the 30-day window?",
+    "answer": "Users U000479 and U000009 have frequent reciprocal contact between +15550000979 and +15550000509.",
+    "query_id": "Q000013",
+    "query_type": "frequent_contact",
+    "difficulty": "medium",
+    "golden_context": "[call_logs.csv] call_id=C000428 | caller_number=+15550000979 | callee_number=+15550000509 | start_time=2025-01-10T22:32:21Z | duration_sec=663 | caller_bts_id=BTS000104 | callee_bts_id=BTS000194 | call_type=sms\n[call_logs.csv] call_id=C000429 | caller_number=+15550000509 | callee_number=+15550000979 | start_time=2025-01-11T02:35:21Z | duration_sec=611 | caller_bts_id=BTS000104 | callee_bts_id=BTS000194 | call_type=sms\n[call_logs.csv] call_id=C000430 | caller_number=+15550000979 | callee_number=+15550000509 | start_time=2025-01-11T08:45:21Z | duration_sec=697 | caller_bts_id=BTS000104 | callee_bts_id=BTS000194 | call_type=sms\n[call_logs.csv] call_id=C000431 | caller_number=+15550000509 | callee_number=+15550000979 | start_time=2025-01-11T06:31:21Z | duration_sec=682 | caller_bts_id=BTS000104 | callee_bts_id=BTS000194 | call_type=sms\n[call_logs.csv] call_id=C000432 | caller_number=+15550000979 | callee_number=+15550000509 | start_time=2025-01-09T06:52:21Z | duration_sec=559 | caller_bts_id=BTS000104 | callee_bts_id=BTS000194 | call_type=sms\n[call_logs.csv] call_id=C000433 | caller_number=+15550000509 | callee_number=+15550000979 | start_time=2025-01-09T10:30:21Z | duration_sec=827 | caller_bts_id=BTS000104 | callee_bts_id=BTS000194 | call_type=sms\n[call_logs.csv] call_id=C000434 | caller_number=+15550000979 | callee_number=+15550000509 | start_time=2025-01-10T14:20:21Z | duration_sec=677 | caller_bts_id=BTS000104 | callee_bts_id=BTS000194 | call_type=voice\n[call_logs.csv] call_id=C000435 | caller_number=+15550000509 | callee_number=+15550000979 | start_time=2025-01-09T10:17:21Z | duration_sec=603 | caller_bts_id=BTS000104 | callee_bts_id=BTS000194 | call_type=voice"
+  },
+  {
+    "question": "Do users U000142 and U000102 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Users U000142 and U000102 are linked by shared device D000167 used by +15550000642 and +15550000602.",
+    "query_id": "Q000014",
+    "query_type": "shared_device",
+    "difficulty": "hard",
+    "golden_context": "[sim_device_usage.csv] usage_id=SDU001747 | phone_number=+15550000642 | device_id=D000167 | start_time=2025-01-15T05:38:58Z | end_time=2025-01-20T09:38:58Z\n[sim_device_usage.csv] usage_id=SDU001748 | phone_number=+15550000602 | device_id=D000167 | start_time=2025-01-15T11:38:58Z | end_time=2025-01-21T07:38:58Z"
+  },
+  {
+    "question": "Were users U000014 and U000110 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Users U000014 and U000110 were observed at BTS000139 within a 30-minute window.",
+    "query_id": "Q000015",
+    "query_type": "co_location",
+    "difficulty": "hard",
+    "golden_context": "[location_events.csv] event_id=LE000017 | phone_number=+15550000514 | device_id=D000514 | bts_id=BTS000139 | timestamp=2025-01-09T07:50:41Z | event_type=handover | signal_strength=-83\n[location_events.csv] event_id=LE000018 | phone_number=+15550000110 | device_id=D000110 | bts_id=BTS000139 | timestamp=2025-01-09T08:08:41Z | event_type=handover | signal_strength=-78"
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000337 and U000460 during the 30-day window?",
+    "answer": "Users U000337 and U000460 have frequent reciprocal contact between +15550000337 and +15550000960.",
+    "query_id": "Q000016",
+    "query_type": "frequent_contact",
+    "difficulty": "easy",
+    "golden_context": "[call_logs.csv] call_id=C000448 | caller_number=+15550000337 | callee_number=+15550000960 | start_time=2025-01-01T10:43:45Z | duration_sec=736 | caller_bts_id=BTS000089 | callee_bts_id=BTS000105 | call_type=sms\n[call_logs.csv] call_id=C000449 | caller_number=+15550000960 | callee_number=+15550000337 | start_time=2025-01-02T00:35:45Z | duration_sec=587 | caller_bts_id=BTS000089 | callee_bts_id=BTS000105 | call_type=voice\n[call_logs.csv] call_id=C000450 | caller_number=+15550000337 | callee_number=+15550000960 | start_time=2025-01-02T05:11:45Z | duration_sec=806 | caller_bts_id=BTS000089 | callee_bts_id=BTS000105 | call_type=sms\n[call_logs.csv] call_id=C000451 | caller_number=+15550000960 | callee_number=+15550000337 | start_time=2025-01-02T14:17:45Z | duration_sec=175 | caller_bts_id=BTS000089 | callee_bts_id=BTS000105 | call_type=sms\n[call_logs.csv] call_id=C000452 | caller_number=+15550000337 | callee_number=+15550000960 | start_time=2025-01-02T21:51:45Z | duration_sec=120 | caller_bts_id=BTS000089 | callee_bts_id=BTS000105 | call_type=sms\n[call_logs.csv] call_id=C000453 | caller_number=+15550000960 | callee_number=+15550000337 | start_time=2025-01-02T15:58:45Z | duration_sec=377 | caller_bts_id=BTS000089 | callee_bts_id=BTS000105 | call_type=sms\n[call_logs.csv] call_id=C000454 | caller_number=+15550000337 | callee_number=+15550000960 | start_time=2025-01-02T19:38:45Z | duration_sec=874 | caller_bts_id=BTS000089 | callee_bts_id=BTS000105 | call_type=voice\n[call_logs.csv] call_id=C000455 | caller_number=+15550000960 | callee_number=+15550000337 | start_time=2025-01-01T04:09:45Z | duration_sec=518 | caller_bts_id=BTS000089 | callee_bts_id=BTS000105 | call_type=sms"
+  },
+  {
+    "question": "Were users U000418 and U000421 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Users U000418 and U000421 were observed at BTS000137 within a 30-minute window.",
+    "query_id": "Q000017",
+    "query_type": "co_location",
+    "difficulty": "medium",
+    "golden_context": "[location_events.csv] event_id=LE000023 | phone_number=+15550000418 | device_id=D000418 | bts_id=BTS000137 | timestamp=2025-01-07T17:03:43Z | event_type=handover | signal_strength=-81\n[location_events.csv] event_id=LE000024 | phone_number=+15550000921 | device_id=D000121 | bts_id=BTS000137 | timestamp=2025-01-07T17:22:43Z | event_type=data | signal_strength=-55"
+  },
+  {
+    "question": "Do users U000259 and U000145 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Users U000259 and U000145 are linked by shared device D000434 used by +15550000259 and +15550000645.",
+    "query_id": "Q000018",
+    "query_type": "shared_device",
+    "difficulty": "easy",
+    "golden_context": "[sim_device_usage.csv] usage_id=SDU001735 | phone_number=+15550000259 | device_id=D000434 | start_time=2025-01-18T00:09:21Z | end_time=2025-01-23T04:09:21Z\n[sim_device_usage.csv] usage_id=SDU001736 | phone_number=+15550000645 | device_id=D000434 | start_time=2025-01-18T06:09:21Z | end_time=2025-01-24T02:09:21Z"
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000162 and U000250 during the 30-day window?",
+    "answer": "Users U000162 and U000250 have frequent reciprocal contact between +15550000162 and +15550000250.",
+    "query_id": "Q000019",
+    "query_type": "frequent_contact",
+    "difficulty": "hard",
+    "golden_context": "[call_logs.csv] call_id=C000046 | caller_number=+15550000162 | callee_number=+15550000250 | start_time=2025-01-13T11:18:27Z | duration_sec=485 | caller_bts_id=BTS000112 | callee_bts_id=BTS000199 | call_type=voice\n[call_logs.csv] call_id=C000047 | caller_number=+15550000250 | callee_number=+15550000162 | start_time=2025-01-13T04:59:27Z | duration_sec=334 | caller_bts_id=BTS000112 | callee_bts_id=BTS000199 | call_type=sms\n[call_logs.csv] call_id=C000048 | caller_number=+15550000162 | callee_number=+15550000250 | start_time=2025-01-12T02:18:27Z | duration_sec=41 | caller_bts_id=BTS000112 | callee_bts_id=BTS000199 | call_type=voice\n[call_logs.csv] call_id=C000049 | caller_number=+15550000250 | callee_number=+15550000162 | start_time=2025-01-13T20:37:27Z | duration_sec=283 | caller_bts_id=BTS000112 | callee_bts_id=BTS000199 | call_type=sms\n[call_logs.csv] call_id=C000050 | caller_number=+15550000162 | callee_number=+15550000250 | start_time=2025-01-12T12:38:27Z | duration_sec=754 | caller_bts_id=BTS000112 | callee_bts_id=BTS000199 | call_type=sms\n[call_logs.csv] call_id=C000051 | caller_number=+15550000250 | callee_number=+15550000162 | start_time=2025-01-12T11:05:27Z | duration_sec=234 | caller_bts_id=BTS000112 | callee_bts_id=BTS000199 | call_type=sms\n[call_logs.csv] call_id=C000052 | caller_number=+15550000162 | callee_number=+15550000250 | start_time=2025-01-11T19:35:27Z | duration_sec=77 | caller_bts_id=BTS000112 | callee_bts_id=BTS000199 | call_type=voice\n[call_logs.csv] call_id=C000053 | caller_number=+15550000250 | callee_number=+15550000162 | start_time=2025-01-13T23:18:27Z | duration_sec=680 | caller_bts_id=BTS000112 | callee_bts_id=BTS000199 | call_type=voice"
+  },
+  {
+    "question": "Were users U000494 and U000452 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Users U000494 and U000452 were observed at BTS000035 within a 30-minute window.",
+    "query_id": "Q000020",
+    "query_type": "co_location",
+    "difficulty": "easy",
+    "golden_context": "[location_events.csv] event_id=LE000085 | phone_number=+15550000994 | device_id=D000194 | bts_id=BTS000035 | timestamp=2025-01-16T08:10:22Z | event_type=ping | signal_strength=-84\n[location_events.csv] event_id=LE000086 | phone_number=+15550000952 | device_id=D000152 | bts_id=BTS000035 | timestamp=2025-01-16T08:27:22Z | event_type=handover | signal_strength=-82"
+  },
+  {
+    "question": "Were users U000413 and U000312 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Users U000413 and U000312 were observed at BTS000095 within a 30-minute window.",
+    "query_id": "Q000021",
+    "query_type": "co_location",
+    "difficulty": "hard",
+    "golden_context": "[location_events.csv] event_id=LE000079 | phone_number=+15550000413 | device_id=D000413 | bts_id=BTS000095 | timestamp=2025-01-13T12:41:41Z | event_type=data | signal_strength=-64\n[location_events.csv] event_id=LE000080 | phone_number=+15550000812 | device_id=D000012 | bts_id=BTS000095 | timestamp=2025-01-13T12:50:41Z | event_type=ping | signal_strength=-77"
+  },
+  {
+    "question": "Is there an indirect call chain from U000196 to U000318? Identify the intermediary and calls.",
+    "answer": "Indirect call chain detected: U000196 called U000373, then U000373 called U000318 within the same time window.",
+    "query_id": "Q000022",
+    "query_type": "call_chain",
+    "difficulty": "easy",
+    "golden_context": "[call_logs.csv] call_id=C000543 | caller_number=+15550000696 | callee_number=+15550000873 | start_time=2025-01-02T11:41:28Z | duration_sec=183 | caller_bts_id=BTS000173 | callee_bts_id=BTS000032 | call_type=voice\n[call_logs.csv] call_id=C000544 | caller_number=+15550000873 | callee_number=+15550000318 | start_time=2025-01-02T12:58:28Z | duration_sec=130 | caller_bts_id=BTS000032 | callee_bts_id=BTS000043 | call_type=voice"
+  },
+  {
+    "question": "Is there an indirect call chain from U000121 to U000407? Identify the intermediary and calls.",
+    "answer": "Indirect call chain detected: U000121 called U000138, then U000138 called U000407 within the same time window.",
+    "query_id": "Q000023",
+    "query_type": "call_chain",
+    "difficulty": "easy",
+    "golden_context": "[call_logs.csv] call_id=C000561 | caller_number=+15550000121 | callee_number=+15550000138 | start_time=2025-01-11T04:53:03Z | duration_sec=206 | caller_bts_id=BTS000101 | callee_bts_id=BTS000079 | call_type=voice\n[call_logs.csv] call_id=C000562 | caller_number=+15550000138 | callee_number=+15550000907 | start_time=2025-01-11T05:38:03Z | duration_sec=272 | caller_bts_id=BTS000079 | callee_bts_id=BTS000023 | call_type=voice"
+  },
+  {
+    "question": "Were users U000339 and U000341 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Users U000339 and U000341 were observed at BTS000022 within a 30-minute window.",
+    "query_id": "Q000024",
+    "query_type": "co_location",
+    "difficulty": "hard",
+    "golden_context": "[location_events.csv] event_id=LE000019 | phone_number=+15550000339 | device_id=D000339 | bts_id=BTS000022 | timestamp=2025-01-12T10:02:25Z | event_type=data | signal_strength=-56\n[location_events.csv] event_id=LE000020 | phone_number=+15550000841 | device_id=D000041 | bts_id=BTS000022 | timestamp=2025-01-12T10:26:25Z | event_type=ping | signal_strength=-60"
+  },
+  {
+    "question": "Were users U000321 and U000302 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Users U000321 and U000302 were observed at BTS000115 within a 30-minute window.",
+    "query_id": "Q000025",
+    "query_type": "co_location",
+    "difficulty": "easy",
+    "golden_context": "[location_events.csv] event_id=LE000003 | phone_number=+15550000321 | device_id=D000321 | bts_id=BTS000115 | timestamp=2025-01-29T13:40:07Z | event_type=data | signal_strength=-59\n[location_events.csv] event_id=LE000004 | phone_number=+15550000302 | device_id=D000302 | bts_id=BTS000115 | timestamp=2025-01-29T13:48:07Z | event_type=data | signal_strength=-86"
+  },
+  {
+    "question": "Does user U000133 show burner-phone contact with user U000274 or related numbers?",
+    "answer": "Short-lived phone +15550000633 contacted several related numbers, including U000274.",
+    "query_id": "Q000026",
+    "query_type": "burner_contact",
+    "difficulty": "easy",
+    "golden_context": "[call_logs.csv] call_id=C000662 | caller_number=+15550000633 | callee_number=+15550000774 | start_time=2025-01-22T16:34:58Z | duration_sec=71 | caller_bts_id=BTS000110 | callee_bts_id=BTS000008 | call_type=voice\n[call_logs.csv] call_id=C000663 | caller_number=+15550000633 | callee_number=+15550000442 | start_time=2025-01-22T16:58:58Z | duration_sec=8 | caller_bts_id=BTS000110 | callee_bts_id=BTS000086 | call_type=voice\n[call_logs.csv] call_id=C000664 | caller_number=+15550000633 | callee_number=+15550000272 | start_time=2025-01-22T17:12:58Z | duration_sec=28 | caller_bts_id=BTS000110 | callee_bts_id=BTS000113 | call_type=sms\n[call_logs.csv] call_id=C000665 | caller_number=+15550000633 | callee_number=+15550000848 | start_time=2025-01-22T17:31:58Z | duration_sec=63 | caller_bts_id=BTS000110 | callee_bts_id=BTS000039 | call_type=voice\n[call_logs.csv] call_id=C000666 | caller_number=+15550000633 | callee_number=+15550000683 | start_time=2025-01-22T18:14:58Z | duration_sec=16 | caller_bts_id=BTS000110 | callee_bts_id=BTS000135 | call_type=voice"
+  },
+  {
+    "question": "Do users U000249 and U000161 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Users U000249 and U000161 are linked by shared device D000612 used by +15550000249 and +15550000161.",
+    "query_id": "Q000027",
+    "query_type": "shared_device",
+    "difficulty": "medium",
+    "golden_context": "[sim_device_usage.csv] usage_id=SDU001731 | phone_number=+15550000249 | device_id=D000612 | start_time=2025-01-15T16:29:07Z | end_time=2025-01-20T20:29:07Z\n[sim_device_usage.csv] usage_id=SDU001732 | phone_number=+15550000161 | device_id=D000612 | start_time=2025-01-15T22:29:07Z | end_time=2025-01-21T18:29:07Z"
+  },
+  {
+    "question": "Is there an indirect call chain from U000039 to U000427? Identify the intermediary and calls.",
+    "answer": "Indirect call chain detected: U000039 called U000475, then U000475 called U000427 within the same time window.",
+    "query_id": "Q000028",
+    "query_type": "call_chain",
+    "difficulty": "easy",
+    "golden_context": "[call_logs.csv] call_id=C000559 | caller_number=+15550000039 | callee_number=+15550000975 | start_time=2025-01-09T00:01:23Z | duration_sec=400 | caller_bts_id=BTS000013 | callee_bts_id=BTS000051 | call_type=voice\n[call_logs.csv] call_id=C000560 | caller_number=+15550000975 | callee_number=+15550000927 | start_time=2025-01-09T00:51:23Z | duration_sec=337 | caller_bts_id=BTS000051 | callee_bts_id=BTS000134 | call_type=voice"
+  },
+  {
+    "question": "Is there an indirect call chain from U000322 to U000499? Identify the intermediary and calls.",
+    "answer": "Indirect call chain detected: U000322 called U000340, then U000340 called U000499 within the same time window.",
+    "query_id": "Q000029",
+    "query_type": "call_chain",
+    "difficulty": "easy",
+    "golden_context": "[call_logs.csv] call_id=C000537 | caller_number=+15550000822 | callee_number=+15550000840 | start_time=2025-01-19T15:56:42Z | duration_sec=334 | caller_bts_id=BTS000139 | callee_bts_id=BTS000039 | call_type=voice\n[call_logs.csv] call_id=C000538 | caller_number=+15550000840 | callee_number=+15550000999 | start_time=2025-01-19T16:59:42Z | duration_sec=298 | caller_bts_id=BTS000039 | callee_bts_id=BTS000160 | call_type=voice"
+  },
+  {
+    "question": "Is there an indirect call chain from U000303 to U000396? Identify the intermediary and calls.",
+    "answer": "Indirect call chain detected: U000303 called U000274, then U000274 called U000396 within the same time window.",
+    "query_id": "Q000030",
+    "query_type": "call_chain",
+    "difficulty": "easy",
+    "golden_context": "[call_logs.csv] call_id=C000527 | caller_number=+15550000803 | callee_number=+15550000274 | start_time=2025-01-30T13:29:28Z | duration_sec=48 | caller_bts_id=BTS000139 | callee_bts_id=BTS000074 | call_type=voice\n[call_logs.csv] call_id=C000528 | caller_number=+15550000274 | callee_number=+15550000896 | start_time=2025-01-30T13:57:28Z | duration_sec=104 | caller_bts_id=BTS000074 | callee_bts_id=BTS000140 | call_type=voice"
+  },
+  {
+    "question": "Do users U000309 and U000386 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Users U000309 and U000386 are linked by shared device D000492 used by +15550000309 and +15550000886.",
+    "query_id": "Q000031",
+    "query_type": "shared_device",
+    "difficulty": "medium",
+    "golden_context": "[sim_device_usage.csv] usage_id=SDU001811 | phone_number=+15550000309 | device_id=D000492 | start_time=2025-01-14T14:42:25Z | end_time=2025-01-19T18:42:25Z\n[sim_device_usage.csv] usage_id=SDU001812 | phone_number=+15550000886 | device_id=D000492 | start_time=2025-01-14T20:42:25Z | end_time=2025-01-20T16:42:25Z"
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000486 and U000476 during the 30-day window?",
+    "answer": "Users U000486 and U000476 have frequent reciprocal contact between +15550000486 and +15550000976.",
+    "query_id": "Q000032",
+    "query_type": "frequent_contact",
+    "difficulty": "medium",
+    "golden_context": "[call_logs.csv] call_id=C000093 | caller_number=+15550000486 | callee_number=+15550000976 | start_time=2025-01-04T21:26:48Z | duration_sec=449 | caller_bts_id=BTS000112 | callee_bts_id=BTS000104 | call_type=sms\n[call_logs.csv] call_id=C000094 | caller_number=+15550000976 | callee_number=+15550000486 | start_time=2025-01-03T19:38:48Z | duration_sec=404 | caller_bts_id=BTS000112 | callee_bts_id=BTS000104 | call_type=voice\n[call_logs.csv] call_id=C000095 | caller_number=+15550000486 | callee_number=+15550000976 | start_time=2025-01-04T13:32:48Z | duration_sec=523 | caller_bts_id=BTS000112 | callee_bts_id=BTS000104 | call_type=sms\n[call_logs.csv] call_id=C000096 | caller_number=+15550000976 | callee_number=+15550000486 | start_time=2025-01-06T05:42:48Z | duration_sec=627 | caller_bts_id=BTS000112 | callee_bts_id=BTS000104 | call_type=voice\n[call_logs.csv] call_id=C000097 | caller_number=+15550000486 | callee_number=+15550000976 | start_time=2025-01-04T19:44:48Z | duration_sec=894 | caller_bts_id=BTS000112 | callee_bts_id=BTS000104 | call_type=voice\n[call_logs.csv] call_id=C000098 | caller_number=+15550000976 | callee_number=+15550000486 | start_time=2025-01-04T12:32:48Z | duration_sec=650 | caller_bts_id=BTS000112 | callee_bts_id=BTS000104 | call_type=voice\n[call_logs.csv] call_id=C000099 | caller_number=+15550000486 | callee_number=+15550000976 | start_time=2025-01-04T15:27:48Z | duration_sec=637 | caller_bts_id=BTS000112 | callee_bts_id=BTS000104 | call_type=sms\n[call_logs.csv] call_id=C000100 | caller_number=+15550000976 | callee_number=+15550000486 | start_time=2025-01-05T07:41:48Z | duration_sec=898 | caller_bts_id=BTS000112 | callee_bts_id=BTS000104 | call_type=voice"
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000113 and U000225 during the 30-day window?",
+    "answer": "Users U000113 and U000225 have frequent reciprocal contact between +15550000113 and +15550000225.",
+    "query_id": "Q000033",
+    "query_type": "frequent_contact",
+    "difficulty": "easy",
+    "golden_context": "[call_logs.csv] call_id=C000247 | caller_number=+15550000113 | callee_number=+15550000225 | start_time=2025-01-12T23:42:12Z | duration_sec=546 | caller_bts_id=BTS000166 | callee_bts_id=BTS000125 | call_type=voice\n[call_logs.csv] call_id=C000248 | caller_number=+15550000225 | callee_number=+15550000113 | start_time=2025-01-12T16:24:12Z | duration_sec=763 | caller_bts_id=BTS000166 | callee_bts_id=BTS000125 | call_type=sms\n[call_logs.csv] call_id=C000249 | caller_number=+15550000113 | callee_number=+15550000225 | start_time=2025-01-13T18:23:12Z | duration_sec=731 | caller_bts_id=BTS000166 | callee_bts_id=BTS000125 | call_type=voice\n[call_logs.csv] call_id=C000250 | caller_number=+15550000225 | callee_number=+15550000113 | start_time=2025-01-13T03:02:12Z | duration_sec=699 | caller_bts_id=BTS000166 | callee_bts_id=BTS000125 | call_type=sms\n[call_logs.csv] call_id=C000251 | caller_number=+15550000113 | callee_number=+15550000225 | start_time=2025-01-14T08:32:12Z | duration_sec=45 | caller_bts_id=BTS000166 | callee_bts_id=BTS000125 | call_type=voice\n[call_logs.csv] call_id=C000252 | caller_number=+15550000225 | callee_number=+15550000113 | start_time=2025-01-13T22:03:12Z | duration_sec=134 | caller_bts_id=BTS000166 | callee_bts_id=BTS000125 | call_type=voice\n[call_logs.csv] call_id=C000253 | caller_number=+15550000113 | callee_number=+15550000225 | start_time=2025-01-14T18:25:12Z | duration_sec=283 | caller_bts_id=BTS000166 | callee_bts_id=BTS000125 | call_type=voice\n[call_logs.csv] call_id=C000254 | caller_number=+15550000225 | callee_number=+15550000113 | start_time=2025-01-14T09:49:12Z | duration_sec=594 | caller_bts_id=BTS000166 | callee_bts_id=BTS000125 | call_type=voice"
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000301 and U000408 during the 30-day window?",
+    "answer": "Users U000301 and U000408 have frequent reciprocal contact between +15550000801 and +15550000908.",
+    "query_id": "Q000034",
+    "query_type": "frequent_contact",
+    "difficulty": "hard",
+    "golden_context": "[call_logs.csv] call_id=C000461 | caller_number=+15550000801 | callee_number=+15550000908 | start_time=2025-01-04T23:29:29Z | duration_sec=26 | caller_bts_id=BTS000008 | callee_bts_id=BTS000043 | call_type=voice\n[call_logs.csv] call_id=C000462 | caller_number=+15550000908 | callee_number=+15550000801 | start_time=2025-01-04T18:09:29Z | duration_sec=551 | caller_bts_id=BTS000008 | callee_bts_id=BTS000043 | call_type=sms\n[call_logs.csv] call_id=C000463 | caller_number=+15550000801 | callee_number=+15550000908 | start_time=2025-01-04T13:40:29Z | duration_sec=423 | caller_bts_id=BTS000008 | callee_bts_id=BTS000043 | call_type=voice\n[call_logs.csv] call_id=C000464 | caller_number=+15550000908 | callee_number=+15550000801 | start_time=2025-01-03T02:22:29Z | duration_sec=878 | caller_bts_id=BTS000008 | callee_bts_id=BTS000043 | call_type=sms\n[call_logs.csv] call_id=C000465 | caller_number=+15550000801 | callee_number=+15550000908 | start_time=2025-01-04T07:27:29Z | duration_sec=101 | caller_bts_id=BTS000008 | callee_bts_id=BTS000043 | call_type=voice\n[call_logs.csv] call_id=C000466 | caller_number=+15550000908 | callee_number=+15550000801 | start_time=2025-01-04T17:27:29Z | duration_sec=858 | caller_bts_id=BTS000008 | callee_bts_id=BTS000043 | call_type=sms\n[call_logs.csv] call_id=C000467 | caller_number=+15550000801 | callee_number=+15550000908 | start_time=2025-01-05T04:07:29Z | duration_sec=899 | caller_bts_id=BTS000008 | callee_bts_id=BTS000043 | call_type=voice\n[call_logs.csv] call_id=C000468 | caller_number=+15550000908 | callee_number=+15550000801 | start_time=2025-01-03T02:19:29Z | duration_sec=409 | caller_bts_id=BTS000008 | callee_bts_id=BTS000043 | call_type=voice"
+  },
+  {
+    "question": "Does user U000039 show burner-phone contact with user U000031 or related numbers?",
+    "answer": "Short-lived phone +15550000039 contacted several related numbers, including U000031.",
+    "query_id": "Q000035",
+    "query_type": "burner_contact",
+    "difficulty": "easy",
+    "golden_context": "[call_logs.csv] call_id=C000647 | caller_number=+15550000039 | callee_number=+15550000531 | start_time=2025-01-20T16:29:18Z | duration_sec=62 | caller_bts_id=BTS000128 | callee_bts_id=BTS000079 | call_type=voice\n[call_logs.csv] call_id=C000648 | caller_number=+15550000039 | callee_number=+15550000565 | start_time=2025-01-20T16:50:18Z | duration_sec=83 | caller_bts_id=BTS000128 | callee_bts_id=BTS000174 | call_type=sms\n[call_logs.csv] call_id=C000649 | caller_number=+15550000039 | callee_number=+15550000509 | start_time=2025-01-20T17:01:18Z | duration_sec=62 | caller_bts_id=BTS000128 | callee_bts_id=BTS000045 | call_type=voice\n[call_logs.csv] call_id=C000650 | caller_number=+15550000039 | callee_number=+15550000817 | start_time=2025-01-20T17:35:18Z | duration_sec=21 | caller_bts_id=BTS000128 | callee_bts_id=BTS000036 | call_type=sms\n[call_logs.csv] call_id=C000651 | caller_number=+15550000039 | callee_number=+15550000687 | start_time=2025-01-20T17:49:18Z | duration_sec=8 | caller_bts_id=BTS000128 | callee_bts_id=BTS000029 | call_type=voice"
+  },
+  {
+    "question": "Did any phone for user U000488 change devices over time? Cite SIM-device usage evidence.",
+    "answer": "Phone +15550000488 for U000488 moved from D000488 to D000179 after 2025-01-04T04:10:40Z.",
+    "query_id": "Q000036",
+    "query_type": "sim_swap",
+    "difficulty": "medium",
+    "golden_context": "[sim_device_usage.csv] usage_id=SDU001833 | phone_number=+15550000488 | device_id=D000488 | start_time=2025-01-01T04:10:40Z | end_time=2025-01-04T04:10:40Z\n[sim_device_usage.csv] usage_id=SDU001834 | phone_number=+15550000488 | device_id=D000179 | start_time=2025-01-04T04:15:40Z | end_time=2025-01-15T04:10:40Z"
+  },
+  {
+    "question": "Do users U000166 and U000199 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Users U000166 and U000199 are linked by shared device D000523 used by +15550000666 and +15550000199.",
+    "query_id": "Q000037",
+    "query_type": "shared_device",
+    "difficulty": "hard",
+    "golden_context": "[sim_device_usage.csv] usage_id=SDU001779 | phone_number=+15550000666 | device_id=D000523 | start_time=2025-01-19T13:57:26Z | end_time=2025-01-24T17:57:26Z\n[sim_device_usage.csv] usage_id=SDU001780 | phone_number=+15550000199 | device_id=D000523 | start_time=2025-01-19T19:57:26Z | end_time=2025-01-25T15:57:26Z"
+  },
+  {
+    "question": "Does user U000210 show burner-phone contact with user U000329 or related numbers?",
+    "answer": "Short-lived phone +15550000210 contacted several related numbers, including U000329.",
+    "query_id": "Q000038",
+    "query_type": "burner_contact",
+    "difficulty": "easy",
+    "golden_context": "[call_logs.csv] call_id=C000602 | caller_number=+15550000210 | callee_number=+15550000329 | start_time=2025-01-07T23:37:26Z | duration_sec=91 | caller_bts_id=BTS000061 | callee_bts_id=BTS000094 | call_type=voice\n[call_logs.csv] call_id=C000603 | caller_number=+15550000210 | callee_number=+15550000156 | start_time=2025-01-07T23:54:26Z | duration_sec=79 | caller_bts_id=BTS000061 | callee_bts_id=BTS000079 | call_type=sms\n[call_logs.csv] call_id=C000604 | caller_number=+15550000210 | callee_number=+15550000621 | start_time=2025-01-07T23:57:26Z | duration_sec=70 | caller_bts_id=BTS000061 | callee_bts_id=BTS000186 | call_type=sms\n[call_logs.csv] call_id=C000605 | caller_number=+15550000210 | callee_number=+15550000785 | start_time=2025-01-08T00:19:26Z | duration_sec=28 | caller_bts_id=BTS000061 | callee_bts_id=BTS000101 | call_type=sms\n[call_logs.csv] call_id=C000606 | caller_number=+15550000210 | callee_number=+15550000283 | start_time=2025-01-08T00:05:26Z | duration_sec=81 | caller_bts_id=BTS000061 | callee_bts_id=BTS000086 | call_type=sms"
+  },
+  {
+    "question": "Do users U000283 and U000245 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Users U000283 and U000245 are linked by shared device D000323 used by +15550000783 and +15550000245.",
+    "query_id": "Q000039",
+    "query_type": "shared_device",
+    "difficulty": "hard",
+    "golden_context": "[sim_device_usage.csv] usage_id=SDU001751 | phone_number=+15550000783 | device_id=D000323 | start_time=2025-01-18T11:43:20Z | end_time=2025-01-23T15:43:20Z\n[sim_device_usage.csv] usage_id=SDU001752 | phone_number=+15550000245 | device_id=D000323 | start_time=2025-01-18T17:43:20Z | end_time=2025-01-24T13:43:20Z"
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000110 and U000054 during the 30-day window?",
+    "answer": "Users U000110 and U000054 have frequent reciprocal contact between +15550000610 and +15550000554.",
+    "query_id": "Q000040",
+    "query_type": "frequent_contact",
+    "difficulty": "easy",
+    "golden_context": "[call_logs.csv] call_id=C000356 | caller_number=+15550000610 | callee_number=+15550000554 | start_time=2025-01-06T00:01:58Z | duration_sec=671 | caller_bts_id=BTS000119 | callee_bts_id=BTS000011 | call_type=sms\n[call_logs.csv] call_id=C000357 | caller_number=+15550000554 | callee_number=+15550000610 | start_time=2025-01-05T10:05:58Z | duration_sec=793 | caller_bts_id=BTS000119 | callee_bts_id=BTS000011 | call_type=sms\n[call_logs.csv] call_id=C000358 | caller_number=+15550000610 | callee_number=+15550000554 | start_time=2025-01-07T00:01:58Z | duration_sec=68 | caller_bts_id=BTS000119 | callee_bts_id=BTS000011 | call_type=voice\n[call_logs.csv] call_id=C000359 | caller_number=+15550000554 | callee_number=+15550000610 | start_time=2025-01-06T01:33:58Z | duration_sec=259 | caller_bts_id=BTS000119 | callee_bts_id=BTS000011 | call_type=sms\n[call_logs.csv] call_id=C000360 | caller_number=+15550000610 | callee_number=+15550000554 | start_time=2025-01-05T21:17:58Z | duration_sec=724 | caller_bts_id=BTS000119 | callee_bts_id=BTS000011 | call_type=voice\n[call_logs.csv] call_id=C000361 | caller_number=+15550000554 | callee_number=+15550000610 | start_time=2025-01-05T17:55:58Z | duration_sec=771 | caller_bts_id=BTS000119 | callee_bts_id=BTS000011 | call_type=voice\n[call_logs.csv] call_id=C000362 | caller_number=+15550000610 | callee_number=+15550000554 | start_time=2025-01-06T17:48:58Z | duration_sec=506 | caller_bts_id=BTS000119 | callee_bts_id=BTS000011 | call_type=sms\n[call_logs.csv] call_id=C000363 | caller_number=+15550000554 | callee_number=+15550000610 | start_time=2025-01-05T19:09:58Z | duration_sec=836 | caller_bts_id=BTS000119 | callee_bts_id=BTS000011 | call_type=sms"
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000489 and U000328?",
+    "answer": "No relationship found or insufficient evidence in the provided records.",
+    "query_id": "Q000041",
+    "query_type": "negative_case",
+    "difficulty": "medium",
+    "golden_context": ""
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000310 and U000065?",
+    "answer": "No relationship found or insufficient evidence in the provided records.",
+    "query_id": "Q000042",
+    "query_type": "negative_case",
+    "difficulty": "medium",
+    "golden_context": ""
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000372 and U000248?",
+    "answer": "No relationship found or insufficient evidence in the provided records.",
+    "query_id": "Q000043",
+    "query_type": "negative_case",
+    "difficulty": "hard",
+    "golden_context": ""
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000193 and U000490?",
+    "answer": "No relationship found or insufficient evidence in the provided records.",
+    "query_id": "Q000044",
+    "query_type": "negative_case",
+    "difficulty": "medium",
+    "golden_context": ""
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000169 and U000162?",
+    "answer": "No relationship found or insufficient evidence in the provided records.",
+    "query_id": "Q000045",
+    "query_type": "negative_case",
+    "difficulty": "hard",
+    "golden_context": ""
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000421 and U000367?",
+    "answer": "No relationship found or insufficient evidence in the provided records.",
+    "query_id": "Q000046",
+    "query_type": "negative_case",
+    "difficulty": "hard",
+    "golden_context": ""
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000229 and U000380?",
+    "answer": "No relationship found or insufficient evidence in the provided records.",
+    "query_id": "Q000047",
+    "query_type": "negative_case",
+    "difficulty": "hard",
+    "golden_context": ""
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000019 and U000113?",
+    "answer": "No relationship found or insufficient evidence in the provided records.",
+    "query_id": "Q000048",
+    "query_type": "negative_case",
+    "difficulty": "medium",
+    "golden_context": ""
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000309 and U000490?",
+    "answer": "No relationship found or insufficient evidence in the provided records.",
+    "query_id": "Q000049",
+    "query_type": "negative_case",
+    "difficulty": "medium",
+    "golden_context": ""
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000429 and U000486?",
+    "answer": "No relationship found or insufficient evidence in the provided records.",
+    "query_id": "Q000050",
+    "query_type": "negative_case",
+    "difficulty": "hard",
+    "golden_context": ""
+  }
+]

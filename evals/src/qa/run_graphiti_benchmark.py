@@ -13,8 +13,8 @@ def main():
     )
 
     benchmark = QABenchmarkGraphiti.from_jsons(
-        corpus_file="hotpot_qa_24_corpus.json",
-        qa_pairs_file="hotpot_qa_24_qa_pairs.json",
+        corpus_file="telecom_corpus.json",
+        qa_pairs_file="telecom_qa_pairs.json",
         config=config,
     )
 

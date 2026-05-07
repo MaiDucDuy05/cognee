@@ -26,7 +26,7 @@ class LightRAGConfig(QABenchmarkConfig):
     query_mode: str = "hybrid"  # "naive", "local", "global", "hybrid"
 
     # Default results file
-    results_file: str = "hotpot_qa_lightrag_results.json"
+    results_file: str = "telecom_qa_lightrag_results.json"
 
 
 class QABenchmarkLightRAG(QABenchmarkRAG):
@@ -86,8 +86,8 @@ if __name__ == "__main__":
     )
 
     benchmark = QABenchmarkLightRAG.from_jsons(
-        corpus_file="hotpot_qa_24_corpus.json",
-        qa_pairs_file="hotpot_qa_24_qa_pairs.json",
+        corpus_file="telecom_corpus.json",
+        qa_pairs_file="telecom_qa_pairs.json",
         config=config,
     )
 

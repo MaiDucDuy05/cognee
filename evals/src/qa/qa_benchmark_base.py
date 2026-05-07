@@ -16,7 +16,7 @@ class QABenchmarkConfig:
 
     corpus_limit: Optional[int] = None
     qa_limit: Optional[int] = None
-    results_file: str = "hotpot_qa_results.json"
+    results_file: str = "telecom_qa_results.json"
     print_results: bool = True
 
 

@@ -30,7 +30,7 @@ class GraphitiConfig(QABenchmarkConfig):
     model_name: str = "gpt-4o"
 
     # Default results file
-    results_file: str = "hotpot_qa_graphiti_results.json"
+    results_file: str = "telecom_qa_graphiti_results.json"
 
 
 class QABenchmarkGraphiti(QABenchmarkRAG):

@@ -12,8 +12,8 @@ from modal_apps.modal_image import image
 APP_NAME = "qa-benchmark-lightrag"
 VOLUME_NAME = "qa-benchmarks"
 BENCHMARK_NAME = "lightrag"
-CORPUS_FILE = Path("hotpot_qa_24_corpus.json")
-QA_PAIRS_FILE = Path("hotpot_qa_24_qa_pairs.json")
+CORPUS_FILE = Path("telecom_corpus.json")
+QA_PAIRS_FILE = Path("telecom_qa_pairs.json")
 
 
 def _create_benchmark_folder(volume_name: str, benchmark_name: str, timestamp: str) -> str:

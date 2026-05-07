@@ -16,14 +16,14 @@ class Mem0Config(QABenchmarkConfig):
     """Configuration for Mem0 QA benchmark."""
 
     # Memory parameters
-    user_id: str = "hotpot_qa_user"
+    user_id: str = "telecom_qa_user"
 
     # Model parameters
     # model_name: str = "gpt-5-mini"
     model_name: str = "gpt-4o"
 
     # Default results file
-    results_file: str = "hotpot_qa_mem0_results.json"
+    results_file: str = "telecom_qa_mem0_results.json"
 
 
 class QABenchmarkMem0(QABenchmarkRAG):
@@ -108,8 +108,8 @@ if __name__ == "__main__":
     )
 
     benchmark = QABenchmarkMem0.from_jsons(
-        corpus_file="hotpot_qa_24_corpus.json",
-        qa_pairs_file="hotpot_qa_24_qa_pairs.json",
+        corpus_file="telecom_corpus.json",
+        qa_pairs_file="telecom_qa_pairs.json",
         config=config,
     )
 
