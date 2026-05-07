@@ -34,6 +34,7 @@ from cognee.infrastructure.databases.vector.embeddings.utils import (
 )
 
 litellm.set_verbose = False
+litellm.drop_params = True
 logger = get_logger("LiteLLMEmbeddingEngine")
 
 
@@ -131,6 +132,7 @@ class LiteLLMEmbeddingEngine(EmbeddingEngine):
         sanitized_text_input = sanitize_embedding_text_inputs(text)
 
         try:
+            litellm.drop_params = True
             if self.mock:
                 response = {
                     "data": [{"embedding": [0.0] * self.dimensions} for _ in sanitized_text_input]
@@ -138,15 +140,34 @@ class LiteLLMEmbeddingEngine(EmbeddingEngine):
                 return [data["embedding"] for data in response["data"]]
             else:
                 async with embedding_rate_limiter_context_manager():
+                    # When a custom endpoint is set, the provider prefix (e.g. "openai/")
+                    # in the model name is only for litellm's routing logic. The actual
+                    # server expects just the bare model name.
+                    model_for_request = self.model
+                    if self.endpoint and "/" in self.model:
+                        model_for_request = self.model.split("/", 1)[-1]
+                        logger.debug(
+                            "Custom endpoint detected; using bare model name '%s' "
+                            "(original: '%s')",
+                            model_for_request,
+                            self.model,
+                        )
+
                     embedding_kwargs = {
-                        "model": self.model,
+                        "model": model_for_request,
                         "input": sanitized_text_input,
                         "api_key": self.api_key,
                         "api_base": self.endpoint,
                         "api_version": self.api_version,
+                        "custom_llm_provider": "openai",
+                        "encoding_format": "float",
                     }
-                    # Pass through target embedding dimensions when supported
-                    if self.dimensions is not None:
+                    # Pass through target embedding dimensions only for models that
+                    # natively support it (OpenAI text-embedding-3 family).
+                    if (
+                        self.dimensions is not None
+                        and "text-embedding-3" in self.model.lower()
+                    ):
                         embedding_kwargs["dimensions"] = self.dimensions
 
                     # Ensure each attempt does not hang indefinitely

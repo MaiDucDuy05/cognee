@@ -1,0 +1,201 @@
+bts_id,cell_id,lac,operator,latitude,longitude,address,district,province
+BTS000001,CELL-100001,LAC-4345,MetroWave,37.598758,-122.213514,"Synthetic Tower 1, Ridge Grid 21",Ridge,Synthetic County A
+BTS000002,CELL-100002,LAC-4348,MetroWave,37.777585,-122.300097,"Synthetic Tower 2, Market Grid 74",Market,Synthetic County C
+BTS000003,CELL-100003,LAC-4236,MetroWave,37.840996,-122.512956,"Synthetic Tower 3, Ridge Grid 64",Ridge,Synthetic County B
+BTS000004,CELL-100004,LAC-8344,MetroWave,37.669629,-122.524445,"Synthetic Tower 4, Market Grid 44",Market,Synthetic County C
+BTS000005,CELL-100005,LAC-7188,MetroWave,37.922365,-122.491784,"Synthetic Tower 5, Tech Park Grid 70",Tech Park,Synthetic County A
+BTS000006,CELL-100006,LAC-3553,BlueLink,37.761905,-122.326632,"Synthetic Tower 6, Tech Park Grid 12",Tech Park,Synthetic County B
+BTS000007,CELL-100007,LAC-5918,MetroWave,37.887455,-122.316102,"Synthetic Tower 7, Old Mill Grid 80",Old Mill,Synthetic County B
+BTS000008,CELL-100008,LAC-5640,BlueLink,37.716962,-122.515427,"Synthetic Tower 8, Market Grid 81",Market,Synthetic County B
+BTS000009,CELL-100009,LAC-4206,MetroWave,37.699964,-122.33546,"Synthetic Tower 9, Tech Park Grid 34",Tech Park,Synthetic County A
+BTS000010,CELL-100010,LAC-7131,BlueLink,37.890196,-122.328638,"Synthetic Tower 10, Harbor Grid 61",Harbor,Synthetic County A
+BTS000011,CELL-100011,LAC-9020,Orchid Mobile,37.929377,-122.485816,"Synthetic Tower 11, Old Mill Grid 92",Old Mill,Synthetic County B
+BTS000012,CELL-100012,LAC-3039,BlueLink,37.8986,-122.213312,"Synthetic Tower 12, Ridge Grid 82",Ridge,Synthetic County B
+BTS000013,CELL-100013,LAC-6711,BlueLink,37.854662,-122.228877,"Synthetic Tower 13, Market Grid 91",Market,Synthetic County A
+BTS000014,CELL-100014,LAC-7947,MetroWave,37.600774,-122.480453,"Synthetic Tower 14, Southline Grid 41",Southline,Synthetic County C
+BTS000015,CELL-100015,LAC-1462,MetroWave,37.911729,-122.490978,"Synthetic Tower 15, Tech Park Grid 43",Tech Park,Synthetic County A
+BTS000016,CELL-100016,LAC-3644,NorthTel,37.633052,-122.541137,"Synthetic Tower 16, Tech Park Grid 24",Tech Park,Synthetic County C
+BTS000017,CELL-100017,LAC-2316,MetroWave,37.836179,-122.480887,"Synthetic Tower 17, Ridge Grid 64",Ridge,Synthetic County C
+BTS000018,CELL-100018,LAC-9735,BlueLink,37.671034,-122.517023,"Synthetic Tower 18, Market Grid 85",Market,Synthetic County B
+BTS000019,CELL-100019,LAC-2456,NorthTel,37.728179,-122.264384,"Synthetic Tower 19, Northgate Grid 91",Northgate,Synthetic County C
+BTS000020,CELL-100020,LAC-7520,Orchid Mobile,37.676848,-122.557809,"Synthetic Tower 20, Southline Grid 10",Southline,Synthetic County A
+BTS000021,CELL-100021,LAC-7845,BlueLink,37.580568,-122.61927,"Synthetic Tower 21, Market Grid 93",Market,Synthetic County B
+BTS000022,CELL-100022,LAC-4053,MetroWave,37.735142,-122.572383,"Synthetic Tower 22, Northgate Grid 35",Northgate,Synthetic County C
+BTS000023,CELL-100023,LAC-4482,MetroWave,37.760941,-122.601495,"Synthetic Tower 23, Tech Park Grid 35",Tech Park,Synthetic County A
+BTS000024,CELL-100024,LAC-5249,BlueLink,37.645783,-122.315968,"Synthetic Tower 24, Harbor Grid 66",Harbor,Synthetic County C
+BTS000025,CELL-100025,LAC-7188,NorthTel,37.639805,-122.521025,"Synthetic Tower 25, Ridge Grid 45",Ridge,Synthetic County C
+BTS000026,CELL-100026,LAC-8949,NorthTel,37.59068,-122.546697,"Synthetic Tower 26, Ridge Grid 11",Ridge,Synthetic County B
+BTS000027,CELL-100027,LAC-1685,NorthTel,37.850648,-122.64682,"Synthetic Tower 27, Harbor Grid 37",Harbor,Synthetic County B
+BTS000028,CELL-100028,LAC-5355,BlueLink,37.797075,-122.215765,"Synthetic Tower 28, Harbor Grid 70",Harbor,Synthetic County B
+BTS000029,CELL-100029,LAC-6620,Orchid Mobile,37.734603,-122.486855,"Synthetic Tower 29, Southline Grid 40",Southline,Synthetic County C
+BTS000030,CELL-100030,LAC-6833,Orchid Mobile,37.72345,-122.381244,"Synthetic Tower 30, Southline Grid 22",Southline,Synthetic County C
+BTS000031,CELL-100031,LAC-3275,NorthTel,37.893395,-122.473204,"Synthetic Tower 31, Harbor Grid 87",Harbor,Synthetic County B
+BTS000032,CELL-100032,LAC-5072,Orchid Mobile,37.680608,-122.342324,"Synthetic Tower 32, Ridge Grid 67",Ridge,Synthetic County C
+BTS000033,CELL-100033,LAC-6278,NorthTel,37.728726,-122.567309,"Synthetic Tower 33, Tech Park Grid 91",Tech Park,Synthetic County C
+BTS000034,CELL-100034,LAC-8279,MetroWave,37.929055,-122.326242,"Synthetic Tower 34, Southline Grid 87",Southline,Synthetic County A
+BTS000035,CELL-100035,LAC-6707,BlueLink,37.846114,-122.300657,"Synthetic Tower 35, Tech Park Grid 70",Tech Park,Synthetic County B
+BTS000036,CELL-100036,LAC-3345,NorthTel,37.718549,-122.382844,"Synthetic Tower 36, Ridge Grid 26",Ridge,Synthetic County C
+BTS000037,CELL-100037,LAC-9990,BlueLink,37.688485,-122.353853,"Synthetic Tower 37, Tech Park Grid 31",Tech Park,Synthetic County A
+BTS000038,CELL-100038,LAC-4987,MetroWave,37.753581,-122.412106,"Synthetic Tower 38, Tech Park Grid 31",Tech Park,Synthetic County A
+BTS000039,CELL-100039,LAC-3625,Orchid Mobile,37.736562,-122.335063,"Synthetic Tower 39, Ridge Grid 59",Ridge,Synthetic County A
+BTS000040,CELL-100040,LAC-3016,MetroWave,37.838903,-122.35699,"Synthetic Tower 40, Northgate Grid 78",Northgate,Synthetic County A
+BTS000041,CELL-100041,LAC-4666,NorthTel,37.866395,-122.503568,"Synthetic Tower 41, Tech Park Grid 92",Tech Park,Synthetic County A
+BTS000042,CELL-100042,LAC-7252,BlueLink,37.90766,-122.323094,"Synthetic Tower 42, Southline Grid 39",Southline,Synthetic County B
+BTS000043,CELL-100043,LAC-2460,Orchid Mobile,37.621648,-122.611421,"Synthetic Tower 43, Lakeside Grid 85",Lakeside,Synthetic County B
+BTS000044,CELL-100044,LAC-3087,Orchid Mobile,37.919123,-122.397951,"Synthetic Tower 44, Lakeside Grid 58",Lakeside,Synthetic County C
+BTS000045,CELL-100045,LAC-7359,BlueLink,37.602279,-122.414335,"Synthetic Tower 45, Harbor Grid 50",Harbor,Synthetic County B
+BTS000046,CELL-100046,LAC-4639,NorthTel,37.916213,-122.594425,"Synthetic Tower 46, Southline Grid 60",Southline,Synthetic County C
+BTS000047,CELL-100047,LAC-5863,MetroWave,37.88685,-122.510992,"Synthetic Tower 47, Harbor Grid 73",Harbor,Synthetic County C
+BTS000048,CELL-100048,LAC-1562,Orchid Mobile,37.796528,-122.585817,"Synthetic Tower 48, Tech Park Grid 49",Tech Park,Synthetic County A
+BTS000049,CELL-100049,LAC-8836,MetroWave,37.938865,-122.33913,"Synthetic Tower 49, Ridge Grid 73",Ridge,Synthetic County B
+BTS000050,CELL-100050,LAC-6458,MetroWave,37.927938,-122.624122,"Synthetic Tower 50, Northgate Grid 36",Northgate,Synthetic County C
+BTS000051,CELL-100051,LAC-3933,BlueLink,37.844861,-122.243811,"Synthetic Tower 51, Lakeside Grid 60",Lakeside,Synthetic County C
+BTS000052,CELL-100052,LAC-1353,BlueLink,37.908455,-122.579955,"Synthetic Tower 52, Northgate Grid 53",Northgate,Synthetic County C
+BTS000053,CELL-100053,LAC-7412,BlueLink,37.750432,-122.496745,"Synthetic Tower 53, Old Mill Grid 19",Old Mill,Synthetic County C
+BTS000054,CELL-100054,LAC-9978,BlueLink,37.830695,-122.564159,"Synthetic Tower 54, Northgate Grid 22",Northgate,Synthetic County B
+BTS000055,CELL-100055,LAC-1886,Orchid Mobile,37.850816,-122.394631,"Synthetic Tower 55, Market Grid 68",Market,Synthetic County B
+BTS000056,CELL-100056,LAC-5769,MetroWave,37.629522,-122.34378,"Synthetic Tower 56, Market Grid 36",Market,Synthetic County C
+BTS000057,CELL-100057,LAC-6934,NorthTel,37.650436,-122.363455,"Synthetic Tower 57, Lakeside Grid 96",Lakeside,Synthetic County C
+BTS000058,CELL-100058,LAC-3756,NorthTel,37.922143,-122.462071,"Synthetic Tower 58, Market Grid 22",Market,Synthetic County B
+BTS000059,CELL-100059,LAC-9444,Orchid Mobile,37.644668,-122.626912,"Synthetic Tower 59, Southline Grid 85",Southline,Synthetic County B
+BTS000060,CELL-100060,LAC-1556,NorthTel,37.80571,-122.472243,"Synthetic Tower 60, Old Mill Grid 40",Old Mill,Synthetic County A
+BTS000061,CELL-100061,LAC-3826,BlueLink,37.688968,-122.387692,"Synthetic Tower 61, Old Mill Grid 98",Old Mill,Synthetic County B
+BTS000062,CELL-100062,LAC-5509,BlueLink,37.891362,-122.363863,"Synthetic Tower 62, Ridge Grid 57",Ridge,Synthetic County B
+BTS000063,CELL-100063,LAC-9351,MetroWave,37.621986,-122.596297,"Synthetic Tower 63, Harbor Grid 12",Harbor,Synthetic County A
+BTS000064,CELL-100064,LAC-3967,BlueLink,37.829741,-122.608397,"Synthetic Tower 64, Tech Park Grid 71",Tech Park,Synthetic County B
+BTS000065,CELL-100065,LAC-2040,MetroWave,37.785712,-122.606246,"Synthetic Tower 65, Old Mill Grid 61",Old Mill,Synthetic County B
+BTS000066,CELL-100066,LAC-9684,BlueLink,37.780182,-122.413977,"Synthetic Tower 66, Harbor Grid 18",Harbor,Synthetic County B
+BTS000067,CELL-100067,LAC-3960,MetroWave,37.927645,-122.255055,"Synthetic Tower 67, Ridge Grid 10",Ridge,Synthetic County A
+BTS000068,CELL-100068,LAC-4378,MetroWave,37.624296,-122.593321,"Synthetic Tower 68, Tech Park Grid 21",Tech Park,Synthetic County B
+BTS000069,CELL-100069,LAC-5891,Orchid Mobile,37.61046,-122.595124,"Synthetic Tower 69, Northgate Grid 79",Northgate,Synthetic County A
+BTS000070,CELL-100070,LAC-5068,Orchid Mobile,37.931757,-122.36041,"Synthetic Tower 70, Market Grid 15",Market,Synthetic County B
+BTS000071,CELL-100071,LAC-9035,Orchid Mobile,37.772277,-122.588464,"Synthetic Tower 71, Northgate Grid 76",Northgate,Synthetic County C
+BTS000072,CELL-100072,LAC-2622,NorthTel,37.773755,-122.557671,"Synthetic Tower 72, Southline Grid 40",Southline,Synthetic County C
+BTS000073,CELL-100073,LAC-4526,MetroWave,37.631,-122.273323,"Synthetic Tower 73, Harbor Grid 87",Harbor,Synthetic County A
+BTS000074,CELL-100074,LAC-7914,NorthTel,37.709263,-122.593463,"Synthetic Tower 74, Lakeside Grid 80",Lakeside,Synthetic County C
+BTS000075,CELL-100075,LAC-7554,BlueLink,37.717442,-122.25239,"Synthetic Tower 75, Northgate Grid 20",Northgate,Synthetic County B
+BTS000076,CELL-100076,LAC-9780,MetroWave,37.733124,-122.344413,"Synthetic Tower 76, Northgate Grid 19",Northgate,Synthetic County C
+BTS000077,CELL-100077,LAC-7097,MetroWave,37.830849,-122.565244,"Synthetic Tower 77, Northgate Grid 63",Northgate,Synthetic County C
+BTS000078,CELL-100078,LAC-1424,MetroWave,37.937282,-122.459204,"Synthetic Tower 78, Market Grid 19",Market,Synthetic County B
+BTS000079,CELL-100079,LAC-7664,NorthTel,37.771329,-122.349049,"Synthetic Tower 79, Northgate Grid 52",Northgate,Synthetic County A
+BTS000080,CELL-100080,LAC-3397,MetroWave,37.907328,-122.307649,"Synthetic Tower 80, Ridge Grid 45",Ridge,Synthetic County B
+BTS000081,CELL-100081,LAC-7203,NorthTel,37.715776,-122.22374,"Synthetic Tower 81, Harbor Grid 25",Harbor,Synthetic County A
+BTS000082,CELL-100082,LAC-9021,NorthTel,37.842198,-122.515118,"Synthetic Tower 82, Market Grid 77",Market,Synthetic County C
+BTS000083,CELL-100083,LAC-5440,NorthTel,37.785977,-122.525921,"Synthetic Tower 83, Southline Grid 16",Southline,Synthetic County C
+BTS000084,CELL-100084,LAC-6655,BlueLink,37.920744,-122.478592,"Synthetic Tower 84, Market Grid 71",Market,Synthetic County B
+BTS000085,CELL-100085,LAC-3547,MetroWave,37.583419,-122.424031,"Synthetic Tower 85, Market Grid 28",Market,Synthetic County B
+BTS000086,CELL-100086,LAC-7064,MetroWave,37.844752,-122.62674,"Synthetic Tower 86, Old Mill Grid 96",Old Mill,Synthetic County C
+BTS000087,CELL-100087,LAC-6799,BlueLink,37.744803,-122.456858,"Synthetic Tower 87, Old Mill Grid 74",Old Mill,Synthetic County C
+BTS000088,CELL-100088,LAC-4748,Orchid Mobile,37.922942,-122.420938,"Synthetic Tower 88, Northgate Grid 91",Northgate,Synthetic County B
+BTS000089,CELL-100089,LAC-2476,NorthTel,37.726345,-122.512396,"Synthetic Tower 89, Ridge Grid 19",Ridge,Synthetic County B
+BTS000090,CELL-100090,LAC-5683,BlueLink,37.639441,-122.624739,"Synthetic Tower 90, Lakeside Grid 11",Lakeside,Synthetic County A
+BTS000091,CELL-100091,LAC-8858,BlueLink,37.763126,-122.328449,"Synthetic Tower 91, Old Mill Grid 75",Old Mill,Synthetic County C
+BTS000092,CELL-100092,LAC-1119,BlueLink,37.585004,-122.566319,"Synthetic Tower 92, Ridge Grid 99",Ridge,Synthetic County B
+BTS000093,CELL-100093,LAC-9652,NorthTel,37.93792,-122.359083,"Synthetic Tower 93, Southline Grid 87",Southline,Synthetic County A
+BTS000094,CELL-100094,LAC-9577,MetroWave,37.822828,-122.261951,"Synthetic Tower 94, Tech Park Grid 32",Tech Park,Synthetic County A
+BTS000095,CELL-100095,LAC-1834,BlueLink,37.882187,-122.423979,"Synthetic Tower 95, Ridge Grid 73",Ridge,Synthetic County B
+BTS000096,CELL-100096,LAC-5092,NorthTel,37.714382,-122.600177,"Synthetic Tower 96, Old Mill Grid 47",Old Mill,Synthetic County A
+BTS000097,CELL-100097,LAC-7449,MetroWave,37.685676,-122.556251,"Synthetic Tower 97, Northgate Grid 49",Northgate,Synthetic County B
+BTS000098,CELL-100098,LAC-1942,Orchid Mobile,37.901298,-122.276725,"Synthetic Tower 98, Harbor Grid 10",Harbor,Synthetic County B
+BTS000099,CELL-100099,LAC-6729,MetroWave,37.687406,-122.602848,"Synthetic Tower 99, Tech Park Grid 61",Tech Park,Synthetic County B
+BTS000100,CELL-100100,LAC-2388,MetroWave,37.616482,-122.4335,"Synthetic Tower 100, Southline Grid 62",Southline,Synthetic County A
+BTS000101,CELL-100101,LAC-5098,MetroWave,37.582488,-122.311443,"Synthetic Tower 101, Ridge Grid 70",Ridge,Synthetic County B
+BTS000102,CELL-100102,LAC-3984,Orchid Mobile,37.687743,-122.46153,"Synthetic Tower 102, Old Mill Grid 23",Old Mill,Synthetic County B
+BTS000103,CELL-100103,LAC-6795,BlueLink,37.882169,-122.578793,"Synthetic Tower 103, Tech Park Grid 10",Tech Park,Synthetic County C
+BTS000104,CELL-100104,LAC-1659,MetroWave,37.651447,-122.56659,"Synthetic Tower 104, Southline Grid 60",Southline,Synthetic County C
+BTS000105,CELL-100105,LAC-4260,BlueLink,37.699237,-122.636093,"Synthetic Tower 105, Old Mill Grid 95",Old Mill,Synthetic County C
+BTS000106,CELL-100106,LAC-3087,Orchid Mobile,37.731594,-122.407946,"Synthetic Tower 106, Northgate Grid 61",Northgate,Synthetic County A
+BTS000107,CELL-100107,LAC-1346,MetroWave,37.619504,-122.602533,"Synthetic Tower 107, Old Mill Grid 29",Old Mill,Synthetic County A
+BTS000108,CELL-100108,LAC-1852,Orchid Mobile,37.584914,-122.348847,"Synthetic Tower 108, Southline Grid 64",Southline,Synthetic County C
+BTS000109,CELL-100109,LAC-2353,BlueLink,37.752869,-122.525822,"Synthetic Tower 109, Harbor Grid 41",Harbor,Synthetic County B
+BTS000110,CELL-100110,LAC-2884,Orchid Mobile,37.764046,-122.540235,"Synthetic Tower 110, Market Grid 99",Market,Synthetic County C
+BTS000111,CELL-100111,LAC-2688,MetroWave,37.875419,-122.562699,"Synthetic Tower 111, Lakeside Grid 34",Lakeside,Synthetic County C
+BTS000112,CELL-100112,LAC-5486,MetroWave,37.623366,-122.473435,"Synthetic Tower 112, Market Grid 28",Market,Synthetic County A
+BTS000113,CELL-100113,LAC-1834,BlueLink,37.801928,-122.609988,"Synthetic Tower 113, Old Mill Grid 62",Old Mill,Synthetic County A
+BTS000114,CELL-100114,LAC-6507,BlueLink,37.807992,-122.548172,"Synthetic Tower 114, Northgate Grid 71",Northgate,Synthetic County C
+BTS000115,CELL-100115,LAC-2803,Orchid Mobile,37.733746,-122.627272,"Synthetic Tower 115, Harbor Grid 56",Harbor,Synthetic County C
+BTS000116,CELL-100116,LAC-1779,MetroWave,37.836171,-122.541334,"Synthetic Tower 116, Northgate Grid 15",Northgate,Synthetic County B
+BTS000117,CELL-100117,LAC-5674,BlueLink,37.817755,-122.508479,"Synthetic Tower 117, Harbor Grid 45",Harbor,Synthetic County A
+BTS000118,CELL-100118,LAC-6956,Orchid Mobile,37.646542,-122.232736,"Synthetic Tower 118, Ridge Grid 48",Ridge,Synthetic County B
+BTS000119,CELL-100119,LAC-3134,Orchid Mobile,37.820821,-122.349497,"Synthetic Tower 119, Ridge Grid 56",Ridge,Synthetic County A
+BTS000120,CELL-100120,LAC-7088,MetroWave,37.860371,-122.417301,"Synthetic Tower 120, Southline Grid 93",Southline,Synthetic County C
+BTS000121,CELL-100121,LAC-2742,MetroWave,37.790358,-122.611618,"Synthetic Tower 121, Northgate Grid 90",Northgate,Synthetic County A
+BTS000122,CELL-100122,LAC-4120,MetroWave,37.791162,-122.248642,"Synthetic Tower 122, Ridge Grid 67",Ridge,Synthetic County A
+BTS000123,CELL-100123,LAC-5939,BlueLink,37.919054,-122.377635,"Synthetic Tower 123, Ridge Grid 35",Ridge,Synthetic County A
+BTS000124,CELL-100124,LAC-5137,Orchid Mobile,37.62602,-122.465986,"Synthetic Tower 124, Market Grid 56",Market,Synthetic County A
+BTS000125,CELL-100125,LAC-2109,BlueLink,37.838237,-122.249226,"Synthetic Tower 125, Tech Park Grid 63",Tech Park,Synthetic County C
+BTS000126,CELL-100126,LAC-3112,Orchid Mobile,37.795695,-122.343449,"Synthetic Tower 126, Harbor Grid 15",Harbor,Synthetic County A
+BTS000127,CELL-100127,LAC-9110,NorthTel,37.648469,-122.291605,"Synthetic Tower 127, Harbor Grid 31",Harbor,Synthetic County C
+BTS000128,CELL-100128,LAC-7567,Orchid Mobile,37.718294,-122.307076,"Synthetic Tower 128, Tech Park Grid 36",Tech Park,Synthetic County C
+BTS000129,CELL-100129,LAC-1145,BlueLink,37.637601,-122.554165,"Synthetic Tower 129, Market Grid 74",Market,Synthetic County A
+BTS000130,CELL-100130,LAC-5399,NorthTel,37.886891,-122.5196,"Synthetic Tower 130, Northgate Grid 31",Northgate,Synthetic County B
+BTS000131,CELL-100131,LAC-3427,Orchid Mobile,37.772084,-122.521589,"Synthetic Tower 131, Lakeside Grid 27",Lakeside,Synthetic County A
+BTS000132,CELL-100132,LAC-4440,NorthTel,37.811269,-122.540436,"Synthetic Tower 132, Northgate Grid 10",Northgate,Synthetic County A
+BTS000133,CELL-100133,LAC-2363,Orchid Mobile,37.797857,-122.487592,"Synthetic Tower 133, Southline Grid 27",Southline,Synthetic County C
+BTS000134,CELL-100134,LAC-1170,Orchid Mobile,37.686162,-122.216485,"Synthetic Tower 134, Old Mill Grid 38",Old Mill,Synthetic County C
+BTS000135,CELL-100135,LAC-2743,BlueLink,37.672155,-122.643119,"Synthetic Tower 135, Northgate Grid 93",Northgate,Synthetic County A
+BTS000136,CELL-100136,LAC-8244,MetroWave,37.80835,-122.407614,"Synthetic Tower 136, Northgate Grid 51",Northgate,Synthetic County C
+BTS000137,CELL-100137,LAC-7479,MetroWave,37.789399,-122.294597,"Synthetic Tower 137, Northgate Grid 67",Northgate,Synthetic County A
+BTS000138,CELL-100138,LAC-8848,NorthTel,37.841463,-122.487798,"Synthetic Tower 138, Lakeside Grid 73",Lakeside,Synthetic County C
+BTS000139,CELL-100139,LAC-4094,BlueLink,37.64661,-122.270565,"Synthetic Tower 139, Market Grid 33",Market,Synthetic County B
+BTS000140,CELL-100140,LAC-7458,MetroWave,37.691658,-122.260489,"Synthetic Tower 140, Northgate Grid 18",Northgate,Synthetic County A
+BTS000141,CELL-100141,LAC-7594,NorthTel,37.733502,-122.449789,"Synthetic Tower 141, Market Grid 77",Market,Synthetic County A
+BTS000142,CELL-100142,LAC-2633,BlueLink,37.85016,-122.644813,"Synthetic Tower 142, Market Grid 59",Market,Synthetic County C
+BTS000143,CELL-100143,LAC-1716,MetroWave,37.877562,-122.314084,"Synthetic Tower 143, Harbor Grid 41",Harbor,Synthetic County A
+BTS000144,CELL-100144,LAC-1221,NorthTel,37.631349,-122.373951,"Synthetic Tower 144, Ridge Grid 23",Ridge,Synthetic County B
+BTS000145,CELL-100145,LAC-8279,MetroWave,37.610587,-122.588739,"Synthetic Tower 145, Southline Grid 49",Southline,Synthetic County C
+BTS000146,CELL-100146,LAC-5382,NorthTel,37.635625,-122.625415,"Synthetic Tower 146, Southline Grid 12",Southline,Synthetic County B
+BTS000147,CELL-100147,LAC-7804,MetroWave,37.776071,-122.604871,"Synthetic Tower 147, Harbor Grid 10",Harbor,Synthetic County A
+BTS000148,CELL-100148,LAC-6788,Orchid Mobile,37.661603,-122.480431,"Synthetic Tower 148, Lakeside Grid 38",Lakeside,Synthetic County A
+BTS000149,CELL-100149,LAC-2841,BlueLink,37.898321,-122.287975,"Synthetic Tower 149, Old Mill Grid 31",Old Mill,Synthetic County C
+BTS000150,CELL-100150,LAC-6854,NorthTel,37.616625,-122.229426,"Synthetic Tower 150, Ridge Grid 88",Ridge,Synthetic County A
+BTS000151,CELL-100151,LAC-2389,NorthTel,37.709778,-122.243131,"Synthetic Tower 151, Southline Grid 87",Southline,Synthetic County A
+BTS000152,CELL-100152,LAC-3971,BlueLink,37.734306,-122.502669,"Synthetic Tower 152, Market Grid 29",Market,Synthetic County A
+BTS000153,CELL-100153,LAC-2702,Orchid Mobile,37.874323,-122.49671,"Synthetic Tower 153, Northgate Grid 73",Northgate,Synthetic County C
+BTS000154,CELL-100154,LAC-2251,NorthTel,37.871859,-122.337025,"Synthetic Tower 154, Southline Grid 29",Southline,Synthetic County B
+BTS000155,CELL-100155,LAC-8838,NorthTel,37.633201,-122.453454,"Synthetic Tower 155, Market Grid 24",Market,Synthetic County B
+BTS000156,CELL-100156,LAC-3089,MetroWave,37.680251,-122.610203,"Synthetic Tower 156, Old Mill Grid 59",Old Mill,Synthetic County C
+BTS000157,CELL-100157,LAC-7782,Orchid Mobile,37.757914,-122.438233,"Synthetic Tower 157, Southline Grid 27",Southline,Synthetic County B
+BTS000158,CELL-100158,LAC-9745,BlueLink,37.730717,-122.431275,"Synthetic Tower 158, Lakeside Grid 78",Lakeside,Synthetic County B
+BTS000159,CELL-100159,LAC-9633,MetroWave,37.610102,-122.335435,"Synthetic Tower 159, Lakeside Grid 99",Lakeside,Synthetic County B
+BTS000160,CELL-100160,LAC-1281,Orchid Mobile,37.710215,-122.560557,"Synthetic Tower 160, Ridge Grid 81",Ridge,Synthetic County A
+BTS000161,CELL-100161,LAC-6723,Orchid Mobile,37.911525,-122.623786,"Synthetic Tower 161, Tech Park Grid 27",Tech Park,Synthetic County A
+BTS000162,CELL-100162,LAC-7898,MetroWave,37.63189,-122.274543,"Synthetic Tower 162, Northgate Grid 36",Northgate,Synthetic County B
+BTS000163,CELL-100163,LAC-3344,BlueLink,37.848918,-122.598416,"Synthetic Tower 163, Lakeside Grid 13",Lakeside,Synthetic County A
+BTS000164,CELL-100164,LAC-2208,BlueLink,37.59947,-122.603356,"Synthetic Tower 164, Old Mill Grid 86",Old Mill,Synthetic County B
+BTS000165,CELL-100165,LAC-5014,NorthTel,37.632879,-122.587838,"Synthetic Tower 165, Market Grid 11",Market,Synthetic County A
+BTS000166,CELL-100166,LAC-3295,Orchid Mobile,37.85555,-122.443304,"Synthetic Tower 166, Old Mill Grid 70",Old Mill,Synthetic County A
+BTS000167,CELL-100167,LAC-1216,Orchid Mobile,37.701441,-122.306185,"Synthetic Tower 167, Old Mill Grid 24",Old Mill,Synthetic County C
+BTS000168,CELL-100168,LAC-3843,MetroWave,37.897217,-122.635868,"Synthetic Tower 168, Market Grid 11",Market,Synthetic County A
+BTS000169,CELL-100169,LAC-5227,Orchid Mobile,37.824765,-122.26457,"Synthetic Tower 169, Old Mill Grid 39",Old Mill,Synthetic County B
+BTS000170,CELL-100170,LAC-7185,MetroWave,37.677858,-122.609548,"Synthetic Tower 170, Old Mill Grid 37",Old Mill,Synthetic County A
+BTS000171,CELL-100171,LAC-2264,BlueLink,37.600159,-122.477392,"Synthetic Tower 171, Old Mill Grid 71",Old Mill,Synthetic County C
+BTS000172,CELL-100172,LAC-3700,NorthTel,37.811081,-122.286008,"Synthetic Tower 172, Southline Grid 57",Southline,Synthetic County C
+BTS000173,CELL-100173,LAC-6942,Orchid Mobile,37.677171,-122.604064,"Synthetic Tower 173, Old Mill Grid 13",Old Mill,Synthetic County A
+BTS000174,CELL-100174,LAC-4471,NorthTel,37.638594,-122.603156,"Synthetic Tower 174, Lakeside Grid 49",Lakeside,Synthetic County B
+BTS000175,CELL-100175,LAC-4937,Orchid Mobile,37.652621,-122.241151,"Synthetic Tower 175, Lakeside Grid 20",Lakeside,Synthetic County C
+BTS000176,CELL-100176,LAC-1787,Orchid Mobile,37.935138,-122.437125,"Synthetic Tower 176, Harbor Grid 21",Harbor,Synthetic County C
+BTS000177,CELL-100177,LAC-7523,MetroWave,37.932995,-122.319261,"Synthetic Tower 177, Northgate Grid 50",Northgate,Synthetic County A
+BTS000178,CELL-100178,LAC-2595,Orchid Mobile,37.708101,-122.593013,"Synthetic Tower 178, Old Mill Grid 62",Old Mill,Synthetic County C
+BTS000179,CELL-100179,LAC-7260,BlueLink,37.870698,-122.583918,"Synthetic Tower 179, Ridge Grid 85",Ridge,Synthetic County C
+BTS000180,CELL-100180,LAC-2290,NorthTel,37.63804,-122.349755,"Synthetic Tower 180, Harbor Grid 39",Harbor,Synthetic County B
+BTS000181,CELL-100181,LAC-3638,Orchid Mobile,37.815519,-122.311717,"Synthetic Tower 181, Lakeside Grid 67",Lakeside,Synthetic County C
+BTS000182,CELL-100182,LAC-8059,NorthTel,37.684703,-122.375673,"Synthetic Tower 182, Market Grid 97",Market,Synthetic County B
+BTS000183,CELL-100183,LAC-2228,MetroWave,37.655175,-122.38143,"Synthetic Tower 183, Old Mill Grid 82",Old Mill,Synthetic County A
+BTS000184,CELL-100184,LAC-6071,NorthTel,37.869702,-122.587246,"Synthetic Tower 184, Tech Park Grid 73",Tech Park,Synthetic County A
+BTS000185,CELL-100185,LAC-3645,NorthTel,37.692939,-122.239015,"Synthetic Tower 185, Ridge Grid 45",Ridge,Synthetic County B
+BTS000186,CELL-100186,LAC-8548,Orchid Mobile,37.612123,-122.571158,"Synthetic Tower 186, Southline Grid 70",Southline,Synthetic County B
+BTS000187,CELL-100187,LAC-3031,BlueLink,37.814105,-122.588203,"Synthetic Tower 187, Northgate Grid 15",Northgate,Synthetic County B
+BTS000188,CELL-100188,LAC-3113,BlueLink,37.724338,-122.27292,"Synthetic Tower 188, Southline Grid 56",Southline,Synthetic County B
+BTS000189,CELL-100189,LAC-8374,Orchid Mobile,37.610057,-122.468195,"Synthetic Tower 189, Southline Grid 97",Southline,Synthetic County B
+BTS000190,CELL-100190,LAC-5011,NorthTel,37.931875,-122.624894,"Synthetic Tower 190, Harbor Grid 29",Harbor,Synthetic County C
+BTS000191,CELL-100191,LAC-2195,MetroWave,37.715296,-122.399141,"Synthetic Tower 191, Ridge Grid 59",Ridge,Synthetic County B
+BTS000192,CELL-100192,LAC-9767,BlueLink,37.613661,-122.445014,"Synthetic Tower 192, Tech Park Grid 23",Tech Park,Synthetic County C
+BTS000193,CELL-100193,LAC-7503,BlueLink,37.84344,-122.246317,"Synthetic Tower 193, Ridge Grid 35",Ridge,Synthetic County A
+BTS000194,CELL-100194,LAC-8967,MetroWave,37.60321,-122.499334,"Synthetic Tower 194, Old Mill Grid 99",Old Mill,Synthetic County B
+BTS000195,CELL-100195,LAC-3551,BlueLink,37.680215,-122.633156,"Synthetic Tower 195, Tech Park Grid 28",Tech Park,Synthetic County A
+BTS000196,CELL-100196,LAC-7230,NorthTel,37.784554,-122.215363,"Synthetic Tower 196, Lakeside Grid 56",Lakeside,Synthetic County B
+BTS000197,CELL-100197,LAC-1375,BlueLink,37.656831,-122.556943,"Synthetic Tower 197, Old Mill Grid 44",Old Mill,Synthetic County B
+BTS000198,CELL-100198,LAC-5487,BlueLink,37.643398,-122.587635,"Synthetic Tower 198, Northgate Grid 20",Northgate,Synthetic County C
+BTS000199,CELL-100199,LAC-4507,Orchid Mobile,37.742512,-122.465322,"Synthetic Tower 199, Northgate Grid 33",Northgate,Synthetic County C
+BTS000200,CELL-100200,LAC-5864,MetroWave,37.902184,-122.461445,"Synthetic Tower 200, Harbor Grid 35",Harbor,Synthetic County A

@@ -4,6 +4,8 @@
 .prod.env
 cognee/.data/
 
+
+
 code_pipeline_output*/
 
 # Test output files
@@ -99,6 +101,7 @@ target/
 
 # Jupyter Notebook
 .ipynb_checkpoints
+
 
 # IPython
 profile_default/

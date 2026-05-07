@@ -1,0 +1,201 @@
+case_id,source_user_id,target_user_id,relationship_type,expected_answer,evidence_ids,confidence_label
+GT000001,U000197,U000385,shared_device,Users U000197 and U000385 are linked by shared device D000084 used by +15550000197 and +15550000885.,SDU001721;SDU001722,high
+GT000002,U000252,U000237,shared_device,Users U000252 and U000237 are linked by shared device D000461 used by +15550000752 and +15550000237.,SDU001723;SDU001724,high
+GT000003,U000399,U000099,shared_device,Users U000399 and U000099 are linked by shared device D000373 used by +15550000899 and +15550000099.,SDU001725;SDU001726,high
+GT000004,U000031,U000243,shared_device,Users U000031 and U000243 are linked by shared device D000649 used by +15550000031 and +15550000243.,SDU001727;SDU001728,high
+GT000005,U000168,U000183,shared_device,Users U000168 and U000183 are linked by shared device D000280 used by +15550000668 and +15550000183.,SDU001729;SDU001730,high
+GT000006,U000249,U000161,shared_device,Users U000249 and U000161 are linked by shared device D000612 used by +15550000249 and +15550000161.,SDU001731;SDU001732,high
+GT000007,U000062,U000152,shared_device,Users U000062 and U000152 are linked by shared device D000537 used by +15550000062 and +15550000152.,SDU001733;SDU001734,high
+GT000008,U000259,U000145,shared_device,Users U000259 and U000145 are linked by shared device D000434 used by +15550000259 and +15550000645.,SDU001735;SDU001736,high
+GT000009,U000420,U000437,shared_device,Users U000420 and U000437 are linked by shared device D000268 used by +15550000420 and +15550000937.,SDU001737;SDU001738,high
+GT000010,U000074,U000152,shared_device,Users U000074 and U000152 are linked by shared device D000668 used by +15550000074 and +15550000152.,SDU001739;SDU001740,high
+GT000011,U000391,U000216,shared_device,Users U000391 and U000216 are linked by shared device D000477 used by +15550000391 and +15550000716.,SDU001741;SDU001742,high
+GT000012,U000466,U000076,shared_device,Users U000466 and U000076 are linked by shared device D000569 used by +15550000966 and +15550000576.,SDU001743;SDU001744,high
+GT000013,U000305,U000228,shared_device,Users U000305 and U000228 are linked by shared device D000281 used by +15550000805 and +15550000228.,SDU001745;SDU001746,high
+GT000014,U000142,U000102,shared_device,Users U000142 and U000102 are linked by shared device D000167 used by +15550000642 and +15550000602.,SDU001747;SDU001748,high
+GT000015,U000066,U000166,shared_device,Users U000066 and U000166 are linked by shared device D000054 used by +15550000066 and +15550000166.,SDU001749;SDU001750,high
+GT000016,U000283,U000245,shared_device,Users U000283 and U000245 are linked by shared device D000323 used by +15550000783 and +15550000245.,SDU001751;SDU001752,high
+GT000017,U000193,U000282,shared_device,Users U000193 and U000282 are linked by shared device D000662 used by +15550000193 and +15550000782.,SDU001753;SDU001754,high
+GT000018,U000203,U000092,shared_device,Users U000203 and U000092 are linked by shared device D000660 used by +15550000703 and +15550000092.,SDU001755;SDU001756,high
+GT000019,U000166,U000290,shared_device,Users U000166 and U000290 are linked by shared device D000741 used by +15550000166 and +15550000290.,SDU001757;SDU001758,high
+GT000020,U000366,U000068,shared_device,Users U000366 and U000068 are linked by shared device D000070 used by +15550000866 and +15550000068.,SDU001759;SDU001760,high
+GT000021,U000078,U000053,shared_device,Users U000078 and U000053 are linked by shared device D000095 used by +15550000078 and +15550000053.,SDU001761;SDU001762,high
+GT000022,U000185,U000498,shared_device,Users U000185 and U000498 are linked by shared device D000084 used by +15550000685 and +15550000998.,SDU001763;SDU001764,high
+GT000023,U000176,U000385,shared_device,Users U000176 and U000385 are linked by shared device D000411 used by +15550000176 and +15550000885.,SDU001765;SDU001766,high
+GT000024,U000032,U000269,shared_device,Users U000032 and U000269 are linked by shared device D000712 used by +15550000532 and +15550000769.,SDU001767;SDU001768,high
+GT000025,U000281,U000422,shared_device,Users U000281 and U000422 are linked by shared device D000460 used by +15550000281 and +15550000422.,SDU001769;SDU001770,high
+GT000026,U000060,U000391,shared_device,Users U000060 and U000391 are linked by shared device D000246 used by +15550000560 and +15550000391.,SDU001771;SDU001772,high
+GT000027,U000331,U000350,shared_device,Users U000331 and U000350 are linked by shared device D000659 used by +15550000331 and +15550000350.,SDU001773;SDU001774,high
+GT000028,U000116,U000246,shared_device,Users U000116 and U000246 are linked by shared device D000225 used by +15550000116 and +15550000246.,SDU001775;SDU001776,high
+GT000029,U000120,U000487,shared_device,Users U000120 and U000487 are linked by shared device D000513 used by +15550000120 and +15550000487.,SDU001777;SDU001778,high
+GT000030,U000166,U000199,shared_device,Users U000166 and U000199 are linked by shared device D000523 used by +15550000666 and +15550000199.,SDU001779;SDU001780,high
+GT000031,U000149,U000253,shared_device,Users U000149 and U000253 are linked by shared device D000564 used by +15550000149 and +15550000753.,SDU001781;SDU001782,high
+GT000032,U000021,U000103,shared_device,Users U000021 and U000103 are linked by shared device D000236 used by +15550000021 and +15550000103.,SDU001783;SDU001784,high
+GT000033,U000252,U000004,shared_device,Users U000252 and U000004 are linked by shared device D000596 used by +15550000752 and +15550000004.,SDU001785;SDU001786,high
+GT000034,U000261,U000461,shared_device,Users U000261 and U000461 are linked by shared device D000218 used by +15550000261 and +15550000961.,SDU001787;SDU001788,high
+GT000035,U000275,U000004,shared_device,Users U000275 and U000004 are linked by shared device D000570 used by +15550000775 and +15550000504.,SDU001789;SDU001790,high
+GT000036,U000262,U000199,shared_device,Users U000262 and U000199 are linked by shared device D000773 used by +15550000262 and +15550000199.,SDU001791;SDU001792,high
+GT000037,U000132,U000172,shared_device,Users U000132 and U000172 are linked by shared device D000267 used by +15550000132 and +15550000672.,SDU001793;SDU001794,high
+GT000038,U000062,U000334,shared_device,Users U000062 and U000334 are linked by shared device D000030 used by +15550000562 and +15550000834.,SDU001795;SDU001796,high
+GT000039,U000309,U000496,shared_device,Users U000309 and U000496 are linked by shared device D000190 used by +15550000809 and +15550000496.,SDU001797;SDU001798,high
+GT000040,U000022,U000199,shared_device,Users U000022 and U000199 are linked by shared device D000205 used by +15550000022 and +15550000199.,SDU001799;SDU001800,high
+GT000041,U000292,U000377,shared_device,Users U000292 and U000377 are linked by shared device D000608 used by +15550000792 and +15550000377.,SDU001801;SDU001802,high
+GT000042,U000156,U000185,shared_device,Users U000156 and U000185 are linked by shared device D000664 used by +15550000656 and +15550000185.,SDU001803;SDU001804,high
+GT000043,U000118,U000291,shared_device,Users U000118 and U000291 are linked by shared device D000524 used by +15550000618 and +15550000291.,SDU001805;SDU001806,high
+GT000044,U000159,U000007,shared_device,Users U000159 and U000007 are linked by shared device D000342 used by +15550000159 and +15550000007.,SDU001807;SDU001808,high
+GT000045,U000256,U000485,shared_device,Users U000256 and U000485 are linked by shared device D000469 used by +15550000756 and +15550000985.,SDU001809;SDU001810,high
+GT000046,U000309,U000386,shared_device,Users U000309 and U000386 are linked by shared device D000492 used by +15550000309 and +15550000886.,SDU001811;SDU001812,high
+GT000047,U000306,U000306,sim_swap,Phone +15550000806 for U000306 moved from D000684 to D000255 after 2025-01-04T22:37:27Z.,SDU001813;SDU001814,medium
+GT000048,U000316,U000316,sim_swap,Phone +15550000316 for U000316 moved from D000001 to D000032 after 2025-01-11T12:22:38Z.,SDU001815;SDU001816,medium
+GT000049,U000026,U000026,sim_swap,Phone +15550000026 for U000026 moved from D000281 to D000001 after 2025-01-07T16:23:06Z.,SDU001817;SDU001818,medium
+GT000050,U000228,U000228,sim_swap,Phone +15550000728 for U000228 moved from D000747 to D000582 after 2025-01-15T15:58:20Z.,SDU001819;SDU001820,medium
+GT000051,U000082,U000082,sim_swap,Phone +15550000082 for U000082 moved from D000055 to D000377 after 2025-01-06T14:42:47Z.,SDU001821;SDU001822,medium
+GT000052,U000331,U000331,sim_swap,Phone +15550000331 for U000331 moved from D000434 to D000760 after 2025-01-14T15:16:58Z.,SDU001823;SDU001824,medium
+GT000053,U000191,U000191,sim_swap,Phone +15550000191 for U000191 moved from D000287 to D000428 after 2025-01-11T22:22:56Z.,SDU001825;SDU001826,medium
+GT000054,U000012,U000012,sim_swap,Phone +15550000512 for U000012 moved from D000789 to D000036 after 2025-01-14T21:42:48Z.,SDU001827;SDU001828,medium
+GT000055,U000062,U000062,sim_swap,Phone +15550000562 for U000062 moved from D000146 to D000270 after 2025-01-09T13:05:23Z.,SDU001829;SDU001830,medium
+GT000056,U000477,U000477,sim_swap,Phone +15550000477 for U000477 moved from D000124 to D000652 after 2025-01-13T00:46:53Z.,SDU001831;SDU001832,medium
+GT000057,U000488,U000488,sim_swap,Phone +15550000488 for U000488 moved from D000488 to D000179 after 2025-01-04T04:10:40Z.,SDU001833;SDU001834,medium
+GT000058,U000058,U000058,sim_swap,Phone +15550000058 for U000058 moved from D000743 to D000241 after 2025-01-09T12:35:58Z.,SDU001835;SDU001836,medium
+GT000059,U000446,U000446,sim_swap,Phone +15550000946 for U000446 moved from D000277 to D000024 after 2025-01-12T12:43:39Z.,SDU001837;SDU001838,medium
+GT000060,U000289,U000289,sim_swap,Phone +15550000789 for U000289 moved from D000065 to D000749 after 2025-01-12T09:30:06Z.,SDU001839;SDU001840,medium
+GT000061,U000079,U000079,sim_swap,Phone +15550000079 for U000079 moved from D000067 to D000408 after 2025-01-12T05:29:14Z.,SDU001841;SDU001842,medium
+GT000062,U000194,U000194,sim_swap,Phone +15550000194 for U000194 moved from D000039 to D000510 after 2025-01-09T05:58:16Z.,SDU001843;SDU001844,medium
+GT000063,U000191,U000074,frequent_contact,Users U000191 and U000074 have frequent reciprocal contact between +15550000191 and +15550000574.,C000001;C000002;C000003;C000004;C000005;C000006;C000007;C000008,high
+GT000064,U000131,U000179,frequent_contact,Users U000131 and U000179 have frequent reciprocal contact between +15550000131 and +15550000679.,C000010;C000011;C000012;C000013;C000014;C000015;C000016;C000017,high
+GT000065,U000267,U000035,frequent_contact,Users U000267 and U000035 have frequent reciprocal contact between +15550000267 and +15550000035.,C000019;C000020;C000021;C000022;C000023;C000024;C000025;C000026,high
+GT000066,U000294,U000401,frequent_contact,Users U000294 and U000401 have frequent reciprocal contact between +15550000794 and +15550000901.,C000033;C000034;C000035;C000036;C000037;C000038;C000039;C000040,high
+GT000067,U000162,U000250,frequent_contact,Users U000162 and U000250 have frequent reciprocal contact between +15550000162 and +15550000250.,C000046;C000047;C000048;C000049;C000050;C000051;C000052;C000053,high
+GT000068,U000035,U000181,frequent_contact,Users U000035 and U000181 have frequent reciprocal contact between +15550000535 and +15550000181.,C000059;C000060;C000061;C000062;C000063;C000064;C000065;C000066,high
+GT000069,U000342,U000400,frequent_contact,Users U000342 and U000400 have frequent reciprocal contact between +15550000342 and +15550000400.,C000067;C000068;C000069;C000070;C000071;C000072;C000073;C000074,high
+GT000070,U000436,U000241,frequent_contact,Users U000436 and U000241 have frequent reciprocal contact between +15550000936 and +15550000741.,C000080;C000081;C000082;C000083;C000084;C000085;C000086;C000087,high
+GT000071,U000486,U000476,frequent_contact,Users U000486 and U000476 have frequent reciprocal contact between +15550000486 and +15550000976.,C000093;C000094;C000095;C000096;C000097;C000098;C000099;C000100,high
+GT000072,U000342,U000293,frequent_contact,Users U000342 and U000293 have frequent reciprocal contact between +15550000342 and +15550000293.,C000107;C000108;C000109;C000110;C000111;C000112;C000113;C000114,high
+GT000073,U000255,U000311,frequent_contact,Users U000255 and U000311 have frequent reciprocal contact between +15550000255 and +15550000811.,C000115;C000116;C000117;C000118;C000119;C000120;C000121;C000122,high
+GT000074,U000336,U000018,frequent_contact,Users U000336 and U000018 have frequent reciprocal contact between +15550000836 and +15550000018.,C000128;C000129;C000130;C000131;C000132;C000133;C000134;C000135,high
+GT000075,U000449,U000172,frequent_contact,Users U000449 and U000172 have frequent reciprocal contact between +15550000449 and +15550000172.,C000136;C000137;C000138;C000139;C000140;C000141;C000142;C000143,high
+GT000076,U000243,U000425,frequent_contact,Users U000243 and U000425 have frequent reciprocal contact between +15550000743 and +15550000925.,C000148;C000149;C000150;C000151;C000152;C000153;C000154;C000155,high
+GT000077,U000255,U000298,frequent_contact,Users U000255 and U000298 have frequent reciprocal contact between +15550000255 and +15550000798.,C000157;C000158;C000159;C000160;C000161;C000162;C000163;C000164,high
+GT000078,U000173,U000063,frequent_contact,Users U000173 and U000063 have frequent reciprocal contact between +15550000673 and +15550000063.,C000169;C000170;C000171;C000172;C000173;C000174;C000175;C000176,high
+GT000079,U000109,U000086,frequent_contact,Users U000109 and U000086 have frequent reciprocal contact between +15550000109 and +15550000586.,C000179;C000180;C000181;C000182;C000183;C000184;C000185;C000186,high
+GT000080,U000151,U000020,frequent_contact,Users U000151 and U000020 have frequent reciprocal contact between +15550000151 and +15550000020.,C000193;C000194;C000195;C000196;C000197;C000198;C000199;C000200,high
+GT000081,U000465,U000283,frequent_contact,Users U000465 and U000283 have frequent reciprocal contact between +15550000965 and +15550000283.,C000206;C000207;C000208;C000209;C000210;C000211;C000212;C000213,high
+GT000082,U000112,U000374,frequent_contact,Users U000112 and U000374 have frequent reciprocal contact between +15550000112 and +15550000374.,C000216;C000217;C000218;C000219;C000220;C000221;C000222;C000223,high
+GT000083,U000001,U000059,frequent_contact,Users U000001 and U000059 have frequent reciprocal contact between +15550000501 and +15550000059.,C000224;C000225;C000226;C000227;C000228;C000229;C000230;C000231,high
+GT000084,U000106,U000200,frequent_contact,Users U000106 and U000200 have frequent reciprocal contact between +15550000606 and +15550000200.,C000236;C000237;C000238;C000239;C000240;C000241;C000242;C000243,high
+GT000085,U000113,U000225,frequent_contact,Users U000113 and U000225 have frequent reciprocal contact between +15550000113 and +15550000225.,C000247;C000248;C000249;C000250;C000251;C000252;C000253;C000254,high
+GT000086,U000100,U000096,frequent_contact,Users U000100 and U000096 have frequent reciprocal contact between +15550000100 and +15550000596.,C000258;C000259;C000260;C000261;C000262;C000263;C000264;C000265,high
+GT000087,U000062,U000144,frequent_contact,Users U000062 and U000144 have frequent reciprocal contact between +15550000562 and +15550000144.,C000272;C000273;C000274;C000275;C000276;C000277;C000278;C000279,high
+GT000088,U000422,U000081,frequent_contact,Users U000422 and U000081 have frequent reciprocal contact between +15550000422 and +15550000081.,C000284;C000285;C000286;C000287;C000288;C000289;C000290;C000291,high
+GT000089,U000044,U000392,frequent_contact,Users U000044 and U000392 have frequent reciprocal contact between +15550000044 and +15550000392.,C000293;C000294;C000295;C000296;C000297;C000298;C000299;C000300,high
+GT000090,U000448,U000298,frequent_contact,Users U000448 and U000298 have frequent reciprocal contact between +15550000448 and +15550000298.,C000301;C000302;C000303;C000304;C000305;C000306;C000307;C000308,high
+GT000091,U000370,U000325,frequent_contact,Users U000370 and U000325 have frequent reciprocal contact between +15550000370 and +15550000825.,C000314;C000315;C000316;C000317;C000318;C000319;C000320;C000321,high
+GT000092,U000195,U000345,frequent_contact,Users U000195 and U000345 have frequent reciprocal contact between +15550000195 and +15550000845.,C000324;C000325;C000326;C000327;C000328;C000329;C000330;C000331,high
+GT000093,U000177,U000326,frequent_contact,Users U000177 and U000326 have frequent reciprocal contact between +15550000677 and +15550000326.,C000332;C000333;C000334;C000335;C000336;C000337;C000338;C000339,high
+GT000094,U000396,U000320,frequent_contact,Users U000396 and U000320 have frequent reciprocal contact between +15550000396 and +15550000320.,C000342;C000343;C000344;C000345;C000346;C000347;C000348;C000349,high
+GT000095,U000110,U000054,frequent_contact,Users U000110 and U000054 have frequent reciprocal contact between +15550000610 and +15550000554.,C000356;C000357;C000358;C000359;C000360;C000361;C000362;C000363,high
+GT000096,U000149,U000352,frequent_contact,Users U000149 and U000352 have frequent reciprocal contact between +15550000149 and +15550000852.,C000370;C000371;C000372;C000373;C000374;C000375;C000376;C000377,high
+GT000097,U000253,U000111,frequent_contact,Users U000253 and U000111 have frequent reciprocal contact between +15550000253 and +15550000611.,C000379;C000380;C000381;C000382;C000383;C000384;C000385;C000386,high
+GT000098,U000492,U000372,frequent_contact,Users U000492 and U000372 have frequent reciprocal contact between +15550000992 and +15550000372.,C000390;C000391;C000392;C000393;C000394;C000395;C000396;C000397,high
+GT000099,U000067,U000267,frequent_contact,Users U000067 and U000267 have frequent reciprocal contact between +15550000567 and +15550000267.,C000402;C000403;C000404;C000405;C000406;C000407;C000408;C000409,high
+GT000100,U000321,U000434,frequent_contact,Users U000321 and U000434 have frequent reciprocal contact between +15550000821 and +15550000934.,C000416;C000417;C000418;C000419;C000420;C000421;C000422;C000423,high
+GT000101,U000479,U000009,frequent_contact,Users U000479 and U000009 have frequent reciprocal contact between +15550000979 and +15550000509.,C000428;C000429;C000430;C000431;C000432;C000433;C000434;C000435,high
+GT000102,U000151,U000400,frequent_contact,Users U000151 and U000400 have frequent reciprocal contact between +15550000151 and +15550000900.,C000440;C000441;C000442;C000443;C000444;C000445;C000446;C000447,high
+GT000103,U000337,U000460,frequent_contact,Users U000337 and U000460 have frequent reciprocal contact between +15550000337 and +15550000960.,C000448;C000449;C000450;C000451;C000452;C000453;C000454;C000455,high
+GT000104,U000301,U000408,frequent_contact,Users U000301 and U000408 have frequent reciprocal contact between +15550000801 and +15550000908.,C000461;C000462;C000463;C000464;C000465;C000466;C000467;C000468,high
+GT000105,U000233,U000209,frequent_contact,Users U000233 and U000209 have frequent reciprocal contact between +15550000233 and +15550000209.,C000472;C000473;C000474;C000475;C000476;C000477;C000478;C000479,high
+GT000106,U000204,U000480,frequent_contact,Users U000204 and U000480 have frequent reciprocal contact between +15550000704 and +15550000480.,C000485;C000486;C000487;C000488;C000489;C000490;C000491;C000492,high
+GT000107,U000158,U000136,frequent_contact,Users U000158 and U000136 have frequent reciprocal contact between +15550000158 and +15550000136.,C000496;C000497;C000498;C000499;C000500;C000501;C000502;C000503,high
+GT000108,U000448,U000422,frequent_contact,Users U000448 and U000422 have frequent reciprocal contact between +15550000448 and +15550000422.,C000510;C000511;C000512;C000513;C000514;C000515;C000516;C000517,high
+GT000109,U000008,U000172,call_chain,"Indirect call chain detected: U000008 called U000398, then U000398 called U000172 within the same time window.",C000523;C000524,medium
+GT000110,U000395,U000090,call_chain,"Indirect call chain detected: U000395 called U000480, then U000480 called U000090 within the same time window.",C000525;C000526,medium
+GT000111,U000303,U000396,call_chain,"Indirect call chain detected: U000303 called U000274, then U000274 called U000396 within the same time window.",C000527;C000528,medium
+GT000112,U000457,U000020,call_chain,"Indirect call chain detected: U000457 called U000471, then U000471 called U000020 within the same time window.",C000529;C000530,medium
+GT000113,U000497,U000332,call_chain,"Indirect call chain detected: U000497 called U000150, then U000150 called U000332 within the same time window.",C000531;C000532,medium
+GT000114,U000178,U000321,call_chain,"Indirect call chain detected: U000178 called U000232, then U000232 called U000321 within the same time window.",C000533;C000534,medium
+GT000115,U000200,U000101,call_chain,"Indirect call chain detected: U000200 called U000245, then U000245 called U000101 within the same time window.",C000535;C000536,medium
+GT000116,U000322,U000499,call_chain,"Indirect call chain detected: U000322 called U000340, then U000340 called U000499 within the same time window.",C000537;C000538,medium
+GT000117,U000255,U000433,call_chain,"Indirect call chain detected: U000255 called U000368, then U000368 called U000433 within the same time window.",C000539;C000540,medium
+GT000118,U000349,U000001,call_chain,"Indirect call chain detected: U000349 called U000269, then U000269 called U000001 within the same time window.",C000541;C000542,medium
+GT000119,U000196,U000318,call_chain,"Indirect call chain detected: U000196 called U000373, then U000373 called U000318 within the same time window.",C000543;C000544,medium
+GT000120,U000399,U000176,call_chain,"Indirect call chain detected: U000399 called U000383, then U000383 called U000176 within the same time window.",C000545;C000546,medium
+GT000121,U000072,U000424,call_chain,"Indirect call chain detected: U000072 called U000181, then U000181 called U000424 within the same time window.",C000547;C000548,medium
+GT000122,U000426,U000114,call_chain,"Indirect call chain detected: U000426 called U000444, then U000444 called U000114 within the same time window.",C000549;C000550,medium
+GT000123,U000273,U000173,call_chain,"Indirect call chain detected: U000273 called U000390, then U000390 called U000173 within the same time window.",C000551;C000552,medium
+GT000124,U000114,U000272,call_chain,"Indirect call chain detected: U000114 called U000176, then U000176 called U000272 within the same time window.",C000553;C000554,medium
+GT000125,U000014,U000331,call_chain,"Indirect call chain detected: U000014 called U000488, then U000488 called U000331 within the same time window.",C000555;C000556,medium
+GT000126,U000148,U000134,call_chain,"Indirect call chain detected: U000148 called U000423, then U000423 called U000134 within the same time window.",C000557;C000558,medium
+GT000127,U000039,U000427,call_chain,"Indirect call chain detected: U000039 called U000475, then U000475 called U000427 within the same time window.",C000559;C000560,medium
+GT000128,U000121,U000407,call_chain,"Indirect call chain detected: U000121 called U000138, then U000138 called U000407 within the same time window.",C000561;C000562,medium
+GT000129,U000056,U000424,call_chain,"Indirect call chain detected: U000056 called U000168, then U000168 called U000424 within the same time window.",C000563;C000564,medium
+GT000130,U000244,U000434,call_chain,"Indirect call chain detected: U000244 called U000373, then U000373 called U000434 within the same time window.",C000565;C000566,medium
+GT000131,U000357,U000330,call_chain,"Indirect call chain detected: U000357 called U000443, then U000443 called U000330 within the same time window.",C000567;C000568,medium
+GT000132,U000271,U000063,call_chain,"Indirect call chain detected: U000271 called U000486, then U000486 called U000063 within the same time window.",C000569;C000570,medium
+GT000133,U000270,U000439,call_chain,"Indirect call chain detected: U000270 called U000286, then U000286 called U000439 within the same time window.",C000571;C000572,medium
+GT000134,U000490,U000443,call_chain,"Indirect call chain detected: U000490 called U000167, then U000167 called U000443 within the same time window.",C000573;C000574,medium
+GT000135,U000173,U000458,call_chain,"Indirect call chain detected: U000173 called U000380, then U000380 called U000458 within the same time window.",C000575;C000576,medium
+GT000136,U000066,U000491,call_chain,"Indirect call chain detected: U000066 called U000156, then U000156 called U000491 within the same time window.",C000577;C000578,medium
+GT000137,U000411,U000191,call_chain,"Indirect call chain detected: U000411 called U000158, then U000158 called U000191 within the same time window.",C000579;C000580,medium
+GT000138,U000107,U000166,call_chain,"Indirect call chain detected: U000107 called U000003, then U000003 called U000166 within the same time window.",C000581;C000582,medium
+GT000139,U000052,U000156,call_chain,"Indirect call chain detected: U000052 called U000146, then U000146 called U000156 within the same time window.",C000583;C000584,medium
+GT000140,U000480,U000217,call_chain,"Indirect call chain detected: U000480 called U000114, then U000114 called U000217 within the same time window.",C000585;C000586,medium
+GT000141,U000451,U000472,burner_contact,"Short-lived phone +15550000451 contacted several related numbers, including U000472.",C000587;C000588;C000589;C000590;C000591,medium
+GT000142,U000141,U000178,burner_contact,"Short-lived phone +15550000641 contacted several related numbers, including U000178.",C000592;C000593;C000594;C000595;C000596,medium
+GT000143,U000447,U000201,burner_contact,"Short-lived phone +15550000447 contacted several related numbers, including U000201.",C000597;C000598;C000599;C000600;C000601,medium
+GT000144,U000210,U000329,burner_contact,"Short-lived phone +15550000210 contacted several related numbers, including U000329.",C000602;C000603;C000604;C000605;C000606,medium
+GT000145,U000180,U000314,burner_contact,"Short-lived phone +15550000680 contacted several related numbers, including U000314.",C000607;C000608;C000609;C000610;C000611,medium
+GT000146,U000078,U000015,burner_contact,"Short-lived phone +15550000078 contacted several related numbers, including U000015.",C000612;C000613;C000614;C000615;C000616,medium
+GT000147,U000044,U000105,burner_contact,"Short-lived phone +15550000044 contacted several related numbers, including U000105.",C000617;C000618;C000619;C000620;C000621,medium
+GT000148,U000423,U000030,burner_contact,"Short-lived phone +15550000423 contacted several related numbers, including U000030.",C000622;C000623;C000624;C000625;C000626,medium
+GT000149,U000075,U000197,burner_contact,"Short-lived phone +15550000075 contacted several related numbers, including U000197.",C000627;C000628;C000629;C000630;C000631,medium
+GT000150,U000489,U000077,burner_contact,"Short-lived phone +15550000489 contacted several related numbers, including U000077.",C000632;C000633;C000634;C000635;C000636,medium
+GT000151,U000141,U000066,burner_contact,"Short-lived phone +15550000641 contacted several related numbers, including U000066.",C000637;C000638;C000639;C000640;C000641,medium
+GT000152,U000075,U000316,burner_contact,"Short-lived phone +15550000575 contacted several related numbers, including U000316.",C000642;C000643;C000644;C000645;C000646,medium
+GT000153,U000039,U000031,burner_contact,"Short-lived phone +15550000039 contacted several related numbers, including U000031.",C000647;C000648;C000649;C000650;C000651,medium
+GT000154,U000367,U000395,burner_contact,"Short-lived phone +15550000367 contacted several related numbers, including U000395.",C000652;C000653;C000654;C000655;C000656,medium
+GT000155,U000447,U000500,burner_contact,"Short-lived phone +15550000447 contacted several related numbers, including U000500.",C000657;C000658;C000659;C000660;C000661,medium
+GT000156,U000133,U000274,burner_contact,"Short-lived phone +15550000633 contacted several related numbers, including U000274.",C000662;C000663;C000664;C000665;C000666,medium
+GT000157,U000426,U000071,co_location,Users U000426 and U000071 were observed at BTS000069 within a 30-minute window.,LE000001;LE000002,high
+GT000158,U000321,U000302,co_location,Users U000321 and U000302 were observed at BTS000115 within a 30-minute window.,LE000003;LE000004,high
+GT000159,U000011,U000384,co_location,Users U000011 and U000384 were observed at BTS000142 within a 30-minute window.,LE000005;LE000006,high
+GT000160,U000128,U000342,co_location,Users U000128 and U000342 were observed at BTS000066 within a 30-minute window.,LE000007;LE000008,high
+GT000161,U000332,U000426,co_location,Users U000332 and U000426 were observed at BTS000127 within a 30-minute window.,LE000009;LE000010,high
+GT000162,U000351,U000062,co_location,Users U000351 and U000062 were observed at BTS000192 within a 30-minute window.,LE000011;LE000012,high
+GT000163,U000111,U000249,co_location,Users U000111 and U000249 were observed at BTS000147 within a 30-minute window.,LE000013;LE000014,high
+GT000164,U000094,U000108,co_location,Users U000094 and U000108 were observed at BTS000004 within a 30-minute window.,LE000015;LE000016,high
+GT000165,U000014,U000110,co_location,Users U000014 and U000110 were observed at BTS000139 within a 30-minute window.,LE000017;LE000018,high
+GT000166,U000339,U000341,co_location,Users U000339 and U000341 were observed at BTS000022 within a 30-minute window.,LE000019;LE000020,high
+GT000167,U000462,U000076,co_location,Users U000462 and U000076 were observed at BTS000188 within a 30-minute window.,LE000021;LE000022,high
+GT000168,U000418,U000421,co_location,Users U000418 and U000421 were observed at BTS000137 within a 30-minute window.,LE000023;LE000024,high
+GT000169,U000263,U000378,co_location,Users U000263 and U000378 were observed at BTS000113 within a 30-minute window.,LE000025;LE000026,high
+GT000170,U000277,U000024,co_location,Users U000277 and U000024 were observed at BTS000171 within a 30-minute window.,LE000027;LE000028,high
+GT000171,U000154,U000305,co_location,Users U000154 and U000305 were observed at BTS000172 within a 30-minute window.,LE000029;LE000030,high
+GT000172,U000406,U000085,co_location,Users U000406 and U000085 were observed at BTS000193 within a 30-minute window.,LE000031;LE000032,high
+GT000173,U000137,U000023,co_location,Users U000137 and U000023 were observed at BTS000067 within a 30-minute window.,LE000033;LE000034,high
+GT000174,U000023,U000254,co_location,Users U000023 and U000254 were observed at BTS000173 within a 30-minute window.,LE000035;LE000036,high
+GT000175,U000182,U000055,co_location,Users U000182 and U000055 were observed at BTS000164 within a 30-minute window.,LE000037;LE000038,high
+GT000176,U000428,U000313,co_location,Users U000428 and U000313 were observed at BTS000185 within a 30-minute window.,LE000039;LE000040,high
+GT000177,U000262,U000160,co_location,Users U000262 and U000160 were observed at BTS000040 within a 30-minute window.,LE000041;LE000042,high
+GT000178,U000478,U000183,co_location,Users U000478 and U000183 were observed at BTS000140 within a 30-minute window.,LE000043;LE000044,high
+GT000179,U000274,U000205,co_location,Users U000274 and U000205 were observed at BTS000067 within a 30-minute window.,LE000045;LE000046,high
+GT000180,U000309,U000295,co_location,Users U000309 and U000295 were observed at BTS000017 within a 30-minute window.,LE000047;LE000048,high
+GT000181,U000184,U000339,co_location,Users U000184 and U000339 were observed at BTS000028 within a 30-minute window.,LE000049;LE000050,high
+GT000182,U000175,U000096,co_location,Users U000175 and U000096 were observed at BTS000143 within a 30-minute window.,LE000051;LE000052,high
+GT000183,U000466,U000085,co_location,Users U000466 and U000085 were observed at BTS000127 within a 30-minute window.,LE000053;LE000054,high
+GT000184,U000163,U000333,co_location,Users U000163 and U000333 were observed at BTS000071 within a 30-minute window.,LE000055;LE000056,high
+GT000185,U000387,U000380,co_location,Users U000387 and U000380 were observed at BTS000033 within a 30-minute window.,LE000057;LE000058,high
+GT000186,U000444,U000206,co_location,Users U000444 and U000206 were observed at BTS000021 within a 30-minute window.,LE000059;LE000060,high
+GT000187,U000430,U000168,co_location,Users U000430 and U000168 were observed at BTS000068 within a 30-minute window.,LE000061;LE000062,high
+GT000188,U000357,U000317,co_location,Users U000357 and U000317 were observed at BTS000146 within a 30-minute window.,LE000063;LE000064,high
+GT000189,U000161,U000412,co_location,Users U000161 and U000412 were observed at BTS000035 within a 30-minute window.,LE000065;LE000066,high
+GT000190,U000185,U000127,co_location,Users U000185 and U000127 were observed at BTS000019 within a 30-minute window.,LE000067;LE000068,high
+GT000191,U000117,U000427,co_location,Users U000117 and U000427 were observed at BTS000064 within a 30-minute window.,LE000069;LE000070,high
+GT000192,U000168,U000191,co_location,Users U000168 and U000191 were observed at BTS000013 within a 30-minute window.,LE000071;LE000072,high
+GT000193,U000498,U000298,co_location,Users U000498 and U000298 were observed at BTS000097 within a 30-minute window.,LE000073;LE000074,high
+GT000194,U000221,U000255,co_location,Users U000221 and U000255 were observed at BTS000068 within a 30-minute window.,LE000075;LE000076,high
+GT000195,U000251,U000388,co_location,Users U000251 and U000388 were observed at BTS000147 within a 30-minute window.,LE000077;LE000078,high
+GT000196,U000413,U000312,co_location,Users U000413 and U000312 were observed at BTS000095 within a 30-minute window.,LE000079;LE000080,high
+GT000197,U000395,U000215,co_location,Users U000395 and U000215 were observed at BTS000102 within a 30-minute window.,LE000081;LE000082,high
+GT000198,U000356,U000478,co_location,Users U000356 and U000478 were observed at BTS000045 within a 30-minute window.,LE000083;LE000084,high
+GT000199,U000494,U000452,co_location,Users U000494 and U000452 were observed at BTS000035 within a 30-minute window.,LE000085;LE000086,high
+GT000200,U000041,U000091,co_location,Users U000041 and U000091 were observed at BTS000129 within a 30-minute window.,LE000087;LE000088,high

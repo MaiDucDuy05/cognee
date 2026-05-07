@@ -1,0 +1,31 @@
+{
+  "scale": "medium",
+  "seed": 42,
+  "created_at": "2025-01-31T00:00:00Z",
+  "date_range_start": "2025-01-01T00:00:00Z",
+  "date_range_end": "2025-01-30T23:59:59Z",
+  "row_counts": {
+    "users.csv": 500,
+    "phone_numbers.csv": 1000,
+    "devices.csv": 800,
+    "sim_device_usage.csv": 2000,
+    "bts_stations.csv": 200,
+    "call_logs.csv": 40000,
+    "location_events.csv": 30000,
+    "wifi_events.csv": 5000,
+    "relationships.csv": 1000,
+    "ground_truth_relationships.csv": 200,
+    "test_queries.csv": 50
+  },
+  "external_number_rate": 0.03,
+  "injected_pattern_counts": {
+    "shared_device": 46,
+    "frequent_contact": 46,
+    "co_location": 44,
+    "call_chain": 32,
+    "sim_swap": 16,
+    "burner_phone": 16,
+    "negative_cases": 10
+  },
+  "synthetic_data_notice": "All records are generated and do not represent real persons, devices, towers, or telecom activity."
+}
