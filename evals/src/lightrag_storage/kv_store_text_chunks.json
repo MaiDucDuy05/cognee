@@ -1,0 +1,1304 @@
+{
+  "chunk-46ba768f866d1e5613fd02fe24e1d53d": {
+    "tokens": 1200,
+    "content": "A sms communication (ID: C000356) was established from caller +15550000610 to callee +15550000554 starting at 2025-01-06T00:01:58Z. The interaction lasted for 671 seconds. A voice communication (ID: C000562) was established from caller +15550000138 to callee +15550000907 starting at 2025-01-11T05:38:03Z. The interaction lasted for 272 seconds. A voice communication (ID: C000249) was established from caller +15550000113 to callee +15550000225 starting at 2025-01-13T18:23:12Z. The interaction lasted for 731 seconds. A voice communication (ID: C000112) was established from caller +15550000293 to callee +15550000342 starting at 2025-01-11T06:08:49Z. The interaction lasted for 316 seconds. The User with phone number +15550000783 was identified using the specific hardware device D000323. This usage session SDU001751 occurred between 2025-01-18T11:43:20Z and 2025-01-23T15:43:20Z. At time 2025-01-09T08:08:41Z, the phone +15550000110 (which was using device D000110) was connected to BTS station BTS000139. This location event is logged as LE000018 with a signal strength of -78 dBm. A voice communication (ID: C000454) was established from caller +15550000337 to callee +15550000960 starting at 2025-01-02T19:38:45Z. The interaction lasted for 874 seconds. The User with phone number +15550000259 was identified using the specific hardware device D000434. This usage session SDU001735 occurred between 2025-01-18T00:09:21Z and 2025-01-23T04:09:21Z. A voice communication (ID: C000487) was established from caller +15550000704 to callee +15550000480 starting at 2025-01-11T10:28:15Z. The interaction lasted for 435 seconds. A voice communication (ID: C000096) was established from caller +15550000976 to callee +15550000486 starting at 2025-01-06T05:42:48Z. The interaction lasted for 627 seconds. A voice communication (ID: C000186) was established from caller +15550000586 to callee +15550000109 starting at 2025-01-05T02:51:41Z. The interaction lasted for 499 seconds. A sms communication (ID: C000183) was established from caller +15550000109 to callee +15550000586 starting at 2025-01-04T17:56:41Z. The interaction lasted for 609 seconds. A voice communication (ID: C000490) was established from caller +15550000480 to callee +15550000704 starting at 2025-01-12T06:36:15Z. The interaction lasted for 105 seconds. A voice communication (ID: C000254) was established from caller +15550000225 to callee +15550000113 starting at 2025-01-14T09:49:12Z. The interaction lasted for 594 seconds. A sms communication (ID: C000451) was established from caller +15550000960 to callee +15550000337 starting at 2025-01-02T14:17:45Z. The interaction lasted for 175 seconds. A voice communication (ID: C000361) was established from caller +15550000554 to callee +15550000610 starting at 2025-01-05T17:55:58Z. The interaction lasted for 771 seconds. A sms communication (ID: C000452) was established from caller +15550000337 to callee +15550000960 starting at 2025-01-02T21:51:45Z. The interaction lasted for 120 seconds. The User with phone number +15550000886 was identified using the specific hardware device D000492. This usage session SDU001812 occurred between 2025-01-14T20:42:25Z and 2025-01-20T16:42:25Z. A sms communication (ID: C000095) was established from caller +15550000486 to callee +15550000976 starting at 2025-01-04T13:32:48Z. The interaction lasted for 523 seconds. The User with phone number +15550000602 was identified using the specific hardware device D000167. This usage session SDU001748 occurred between 2025-01-15T11:38:58Z and 2025-01-21T07:38:58Z. At time 2025-01-13T12:50:41Z, the phone +15550000812 (which was using device D000012) was connected to BTS station BTS000095. This location event is logged as LE000080 with a signal strength of -77 dBm. A sms communication (ID: C000428) was established from caller +15550000979 to callee +15550000509 starting at 2025-01-10T22:32:21Z. The interaction lasted for 663 seconds. A voice communication (ID:",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:4185cef85850ce63b9226020f56286cd",
+      "default:extract:ebb8d62f49ea3b84d0af3c39ce4fc002"
+    ],
+    "create_time": 1778907151,
+    "update_time": 1778907152,
+    "_id": "chunk-46ba768f866d1e5613fd02fe24e1d53d"
+  },
+  "chunk-46f9423a3ca67763478054158a951970": {
+    "tokens": 1200,
+    "content": "+15550000812 (which was using device D000012) was connected to BTS station BTS000095. This location event is logged as LE000080 with a signal strength of -77 dBm. A sms communication (ID: C000428) was established from caller +15550000979 to callee +15550000509 starting at 2025-01-10T22:32:21Z. The interaction lasted for 663 seconds. A voice communication (ID: C000567) was established from caller +15550000357 to callee +15550000943 starting at 2025-01-02T17:00:06Z. The interaction lasted for 273 seconds. At time 2025-01-30T15:21:07Z, the phone +15550000128 (which was using device D000128) was connected to BTS station BTS000066. This location event is logged as LE000007 with a signal strength of -56 dBm. A voice communication (ID: C000251) was established from caller +15550000113 to callee +15550000225 starting at 2025-01-14T08:32:12Z. The interaction lasted for 45 seconds. A sms communication (ID: C000050) was established from caller +15550000162 to callee +15550000250 starting at 2025-01-12T12:38:27Z. The interaction lasted for 754 seconds. A voice communication (ID: C000097) was established from caller +15550000486 to callee +15550000976 starting at 2025-01-04T19:44:48Z. The interaction lasted for 894 seconds. A sms communication (ID: C000179) was established from caller +15550000109 to callee +15550000586 starting at 2025-01-06T00:55:41Z. The interaction lasted for 824 seconds. A sms communication (ID: C000093) was established from caller +15550000486 to callee +15550000976 starting at 2025-01-04T21:26:48Z. The interaction lasted for 449 seconds. A sms communication (ID: C000182) was established from caller +15550000586 to callee +15550000109 starting at 2025-01-06T14:58:41Z. The interaction lasted for 62 seconds. A sms communication (ID: C000099) was established from caller +15550000486 to callee +15550000976 starting at 2025-01-04T15:27:48Z. The interaction lasted for 637 seconds. A voice communication (ID: C000560) was established from caller +15550000975 to callee +15550000927 starting at 2025-01-09T00:51:23Z. The interaction lasted for 337 seconds. A voice communication (ID: C000663) was established from caller +15550000633 to callee +15550000442 starting at 2025-01-22T16:58:58Z. The interaction lasted for 8 seconds. A voice communication (ID: C000486) was established from caller +15550000480 to callee +15550000704 starting at 2025-01-11T10:15:15Z. The interaction lasted for 200 seconds. A voice communication (ID: C000094) was established from caller +15550000976 to callee +15550000486 starting at 2025-01-03T19:38:48Z. The interaction lasted for 404 seconds. A sms communication (ID: C000180) was established from caller +15550000586 to callee +15550000109 starting at 2025-01-05T17:45:41Z. The interaction lasted for 493 seconds. A voice communication (ID: C000561) was established from caller +15550000121 to callee +15550000138 starting at 2025-01-11T04:53:03Z. The interaction lasted for 206 seconds. At time 2025-01-09T07:50:41Z, the phone +15550000514 (which was using device D000514) was connected to BTS station BTS000139. This location event is logged as LE000017 with a signal strength of -83 dBm. At time 2025-01-07T17:22:43Z, the phone +15550000921 (which was using device D000121) was connected to BTS station BTS000137. This location event is logged as LE000024 with a signal strength of -55 dBm. A voice communication (ID: C000461) was established from caller +15550000801 to callee +15550000908 starting at 2025-01-04T23:29:29Z. The interaction lasted for 26 seconds. The User with phone number +15550000152 was identified using the specific hardware device D000537. This usage session SDU001734 occurred between 2025-01-20T15:21:46Z and 2025-01-26T11:21:46Z. A sms communication (ID: C000248) was established from caller +15550000225 to callee +15550000113 starting at 2025-01-12T16:24:12Z. The interaction lasted for 763 seconds. A sms communication (ID: C000363) was established from caller +15550000554 to callee +15550000610 starting at 202",
+    "chunk_order_index": 1,
+    "full_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:b49d2ff9a253eb7c35e1053a7d1f6d00",
+      "default:extract:15934bc4d311aaf2b039c68f40adea28"
+    ],
+    "create_time": 1778907151,
+    "update_time": 1778907253,
+    "_id": "chunk-46f9423a3ca67763478054158a951970"
+  },
+  "chunk-d41f1acf5b2eeb0d94fdfba9fb9a8db8": {
+    "tokens": 1200,
+    "content": "Z and 2025-01-26T11:21:46Z. A sms communication (ID: C000248) was established from caller +15550000225 to callee +15550000113 starting at 2025-01-12T16:24:12Z. The interaction lasted for 763 seconds. A sms communication (ID: C000363) was established from caller +15550000554 to callee +15550000610 starting at 2025-01-05T19:09:58Z. The interaction lasted for 836 seconds. The User with phone number +15550000245 was identified using the specific hardware device D000323. This usage session SDU001752 occurred between 2025-01-18T17:43:20Z and 2025-01-24T13:43:20Z. A voice communication (ID: C000649) was established from caller +15550000039 to callee +15550000509 starting at 2025-01-20T17:01:18Z. The interaction lasted for 62 seconds. A sms communication (ID: C000453) was established from caller +15550000960 to callee +15550000337 starting at 2025-01-02T15:58:45Z. The interaction lasted for 377 seconds. A sms communication (ID: C000492) was established from caller +15550000480 to callee +15550000704 starting at 2025-01-12T11:57:15Z. The interaction lasted for 268 seconds. A sms communication (ID: C000430) was established from caller +15550000979 to callee +15550000509 starting at 2025-01-11T08:45:21Z. The interaction lasted for 697 seconds. A voice communication (ID: C000181) was established from caller +15550000109 to callee +15550000586 starting at 2025-01-05T02:37:41Z. The interaction lasted for 402 seconds. A sms communication (ID: C000659) was established from caller +15550000447 to callee +15550000361 starting at 2025-01-05T02:38:26Z. The interaction lasted for 44 seconds. A voice communication (ID: C000665) was established from caller +15550000633 to callee +15550000848 starting at 2025-01-22T17:31:58Z. The interaction lasted for 63 seconds. A sms communication (ID: C000362) was established from caller +15550000610 to callee +15550000554 starting at 2025-01-06T17:48:58Z. The interaction lasted for 506 seconds. A sms communication (ID: C000464) was established from caller +15550000908 to callee +15550000801 starting at 2025-01-03T02:22:29Z. The interaction lasted for 878 seconds. A voice communication (ID: C000463) was established from caller +15550000801 to callee +15550000908 starting at 2025-01-04T13:40:29Z. The interaction lasted for 423 seconds. At time 2025-01-30T15:27:07Z, the phone +15550000842 (which was using device D000042) was connected to BTS station BTS000066. This location event is logged as LE000008 with a signal strength of -69 dBm. A voice communication (ID: C000580) was established from caller +15550000158 to callee +15550000191 starting at 2025-01-12T12:15:02Z. The interaction lasted for 75 seconds. A voice communication (ID: C000538) was established from caller +15550000840 to callee +15550000999 starting at 2025-01-19T16:59:42Z. The interaction lasted for 298 seconds. A voice communication (ID: C000647) was established from caller +15550000039 to callee +15550000531 starting at 2025-01-20T16:29:18Z. The interaction lasted for 62 seconds. A sms communication (ID: C000433) was established from caller +15550000509 to callee +15550000979 starting at 2025-01-09T10:30:21Z. The interaction lasted for 827 seconds. A voice communication (ID: C000111) was established from caller +15550000342 to callee +15550000293 starting at 2025-01-10T16:22:49Z. The interaction lasted for 563 seconds. At time 2025-01-16T08:27:22Z, the phone +15550000952 (which was using device D000152) was connected to BTS station BTS000035. This location event is logged as LE000086 with a signal strength of -82 dBm. A voice communication (ID: C000048) was established from caller +15550000162 to callee +15550000250 starting at 2025-01-12T02:18:27Z. The interaction lasted for 41 seconds. The User with phone number +15550000249 was identified using the specific hardware device D000612. This usage session SDU001731 occurred between 2025-01-15T16:29:07Z and 2025-01-20T20:29:07Z. A sms communication (ID",
+    "chunk_order_index": 2,
+    "full_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:4eb4b0d62ff2759a47f390818f938651",
+      "default:extract:322d6056b5e9db9c64fa62aeff705bfc"
+    ],
+    "create_time": 1778907151,
+    "update_time": 1778907152,
+    "_id": "chunk-d41f1acf5b2eeb0d94fdfba9fb9a8db8"
+  },
+  "chunk-bc0f2d34220627a26d70eaf589ce288e": {
+    "tokens": 1200,
+    "content": "00162 to callee +15550000250 starting at 2025-01-12T02:18:27Z. The interaction lasted for 41 seconds. The User with phone number +15550000249 was identified using the specific hardware device D000612. This usage session SDU001731 occurred between 2025-01-15T16:29:07Z and 2025-01-20T20:29:07Z. A sms communication (ID: C000605) was established from caller +15550000210 to callee +15550000785 starting at 2025-01-08T00:19:26Z. The interaction lasted for 28 seconds. A voice communication (ID: C000651) was established from caller +15550000039 to callee +15550000687 starting at 2025-01-20T17:49:18Z. The interaction lasted for 8 seconds. At time 2025-01-02T08:55:09Z, the phone +15550000163 (which was using device D000163) was connected to BTS station BTS000071. This location event is logged as LE000055 with a signal strength of -62 dBm. A voice communication (ID: C000491) was established from caller +15550000704 to callee +15550000480 starting at 2025-01-10T11:54:15Z. The interaction lasted for 140 seconds. A voice communication (ID: C000098) was established from caller +15550000976 to callee +15550000486 starting at 2025-01-04T12:32:48Z. The interaction lasted for 650 seconds. At time 2025-01-29T13:40:07Z, the phone +15550000321 (which was using device D000321) was connected to BTS station BTS000115. This location event is logged as LE000003 with a signal strength of -59 dBm. A voice communication (ID: C000100) was established from caller +15550000976 to callee +15550000486 starting at 2025-01-05T07:41:48Z. The interaction lasted for 898 seconds. A voice communication (ID: C000434) was established from caller +15550000979 to callee +15550000509 starting at 2025-01-10T14:20:21Z. The interaction lasted for 677 seconds. At time 2025-01-13T12:41:41Z, the phone +15550000413 (which was using device D000413) was connected to BTS station BTS000095. This location event is logged as LE000079 with a signal strength of -64 dBm. A voice communication (ID: C000579) was established from caller +15550000411 to callee +15550000158 starting at 2025-01-12T11:27:02Z. The interaction lasted for 206 seconds. The User with phone number +15550000176 was identified using the specific hardware device D000411. This usage session SDU001765 occurred between 2025-01-14T05:33:01Z and 2025-01-19T09:33:01Z. A sms communication (ID: C000485) was established from caller +15550000704 to callee +15550000480 starting at 2025-01-11T01:35:15Z. The interaction lasted for 160 seconds. A voice communication (ID: C000185) was established from caller +15550000109 to callee +15550000586 starting at 2025-01-05T08:43:41Z. The interaction lasted for 882 seconds. A voice communication (ID: C000467) was established from caller +15550000801 to callee +15550000908 starting at 2025-01-05T04:07:29Z. The interaction lasted for 899 seconds. At time 2025-01-02T09:12:09Z, the phone +15550000333 (which was using device D000333) was connected to BTS station BTS000071. This location event is logged as LE000056 with a signal strength of -58 dBm. At time 2025-01-20T04:54:40Z, the phone +15550000205 (which was using device D000205) was connected to BTS station BTS000067. This location event is logged as LE000046 with a signal strength of -60 dBm. A voice communication (ID: C000052) was established from caller +15550000162 to callee +15550000250 starting at 2025-01-11T19:35:27Z. The interaction lasted for 77 seconds. At time 2025-01-20T04:25:40Z, the phone +15550000274 (which was using device D000274) was connected to BTS station BTS000067. This location event is logged as LE000045 with a signal strength of -79 dBm. A voice communication (ID: C000559) was established from caller +15550000039 to callee +15550000975 starting at 2025-01-09T00:01:23Z. The interaction lasted for 400 seconds. A voice communication (ID: C000602) was established from caller +15550000210 to callee +15550000329 starting at 2025-01-07T23:37:26Z. The interaction lasted for 91 seconds. A sms communication",
+    "chunk_order_index": 3,
+    "full_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:d362f2b83914e1e78ef4bbf5271d4d3a",
+      "default:extract:07cc52b56f469cd04816b733936949a8"
+    ],
+    "create_time": 1778907151,
+    "update_time": 1778907380,
+    "_id": "chunk-bc0f2d34220627a26d70eaf589ce288e"
+  },
+  "chunk-119bfcb4f0e1345606e82f62e4d7d80b": {
+    "tokens": 1200,
+    "content": "000559) was established from caller +15550000039 to callee +15550000975 starting at 2025-01-09T00:01:23Z. The interaction lasted for 400 seconds. A voice communication (ID: C000602) was established from caller +15550000210 to callee +15550000329 starting at 2025-01-07T23:37:26Z. The interaction lasted for 91 seconds. A sms communication (ID: C000661) was established from caller +15550000447 to callee +15550000238 starting at 2025-01-05T03:14:26Z. The interaction lasted for 11 seconds. A voice communication (ID: C000449) was established from caller +15550000960 to callee +15550000337 starting at 2025-01-02T00:35:45Z. The interaction lasted for 587 seconds. A sms communication (ID: C000110) was established from caller +15550000293 to callee +15550000342 starting at 2025-01-09T06:46:49Z. The interaction lasted for 632 seconds. A sms communication (ID: C000462) was established from caller +15550000908 to callee +15550000801 starting at 2025-01-04T18:09:29Z. The interaction lasted for 551 seconds. A voice communication (ID: C000253) was established from caller +15550000113 to callee +15550000225 starting at 2025-01-14T18:25:12Z. The interaction lasted for 283 seconds. A sms communication (ID: C000357) was established from caller +15550000554 to callee +15550000610 starting at 2025-01-05T10:05:58Z. The interaction lasted for 793 seconds. A voice communication (ID: C000108) was established from caller +15550000293 to callee +15550000342 starting at 2025-01-10T15:29:49Z. The interaction lasted for 866 seconds. A sms communication (ID: C000488) was established from caller +15550000480 to callee +15550000704 starting at 2025-01-11T17:04:15Z. The interaction lasted for 106 seconds. A voice communication (ID: C000527) was established from caller +15550000803 to callee +15550000274 starting at 2025-01-30T13:29:28Z. The interaction lasted for 48 seconds. A voice communication (ID: C000107) was established from caller +15550000342 to callee +15550000293 starting at 2025-01-09T03:06:49Z. The interaction lasted for 109 seconds. A voice communication (ID: C000544) was established from caller +15550000873 to callee +15550000318 starting at 2025-01-02T12:58:28Z. The interaction lasted for 130 seconds. A sms communication (ID: C000448) was established from caller +15550000337 to callee +15550000960 starting at 2025-01-01T10:43:45Z. The interaction lasted for 736 seconds. A sms communication (ID: C000450) was established from caller +15550000337 to callee +15550000960 starting at 2025-01-02T05:11:45Z. The interaction lasted for 806 seconds. A voice communication (ID: C000468) was established from caller +15550000908 to callee +15550000801 starting at 2025-01-03T02:19:29Z. The interaction lasted for 409 seconds. A voice communication (ID: C000252) was established from caller +15550000225 to callee +15550000113 starting at 2025-01-13T22:03:12Z. The interaction lasted for 134 seconds. A voice communication (ID: C000660) was established from caller +15550000447 to callee +15550000532 starting at 2025-01-05T03:10:26Z. The interaction lasted for 33 seconds. A voice communication (ID: C000657) was established from caller +15550000447 to callee +15550000500 starting at 2025-01-05T02:22:26Z. The interaction lasted for 65 seconds. The User with phone number +15550000488 was identified using the specific hardware device D000488. This usage session SDU001833 occurred between 2025-01-01T04:10:40Z and 2025-01-04T04:10:40Z. At time 2025-01-29T13:48:07Z, the phone +15550000302 (which was using device D000302) was connected to BTS station BTS000115. This location event is logged as LE000004 with a signal strength of -86 dBm. A sms communication (ID: C000664) was established from caller +15550000633 to callee +15550000272 starting at 2025-01-22T17:12:58Z. The interaction lasted for 28 seconds. A voice communication (ID: C000360) was established from caller +15550000610 to callee +15550000554 starting at 2025-01-05T21:17:58Z. The interaction",
+    "chunk_order_index": 4,
+    "full_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:be0d11010c9e45240d9b27438ff05f9d",
+      "default:extract:04c66b3e9042b1459ced089d8cccabb2"
+    ],
+    "create_time": 1778907151,
+    "update_time": 1778907253,
+    "_id": "chunk-119bfcb4f0e1345606e82f62e4d7d80b"
+  },
+  "chunk-ea606e6aa18d689feaaae501f2668286": {
+    "tokens": 1200,
+    "content": "Bm. A sms communication (ID: C000664) was established from caller +15550000633 to callee +15550000272 starting at 2025-01-22T17:12:58Z. The interaction lasted for 28 seconds. A voice communication (ID: C000360) was established from caller +15550000610 to callee +15550000554 starting at 2025-01-05T21:17:58Z. The interaction lasted for 724 seconds. The User with phone number +15550000161 was identified using the specific hardware device D000612. This usage session SDU001732 occurred between 2025-01-15T22:29:07Z and 2025-01-21T18:29:07Z. A sms communication (ID: C000648) was established from caller +15550000039 to callee +15550000565 starting at 2025-01-20T16:50:18Z. The interaction lasted for 83 seconds. A voice communication (ID: C000537) was established from caller +15550000822 to callee +15550000840 starting at 2025-01-19T15:56:42Z. The interaction lasted for 334 seconds. At time 2025-01-16T08:10:22Z, the phone +15550000994 (which was using device D000194) was connected to BTS station BTS000035. This location event is logged as LE000085 with a signal strength of -84 dBm. A sms communication (ID: C000250) was established from caller +15550000225 to callee +15550000113 starting at 2025-01-13T03:02:12Z. The interaction lasted for 699 seconds. The User with phone number +15550000642 was identified using the specific hardware device D000167. This usage session SDU001747 occurred between 2025-01-15T05:38:58Z and 2025-01-20T09:38:58Z. At time 2025-01-07T17:03:43Z, the phone +15550000418 (which was using device D000418) was connected to BTS station BTS000137. This location event is logged as LE000023 with a signal strength of -81 dBm. The User with phone number +15550000885 was identified using the specific hardware device D000411. This usage session SDU001766 occurred between 2025-01-14T11:33:01Z and 2025-01-20T07:33:01Z. A voice communication (ID: C000435) was established from caller +15550000509 to callee +15550000979 starting at 2025-01-09T10:17:21Z. The interaction lasted for 603 seconds. The User with phone number +15550000488 was identified using the specific hardware device D000179. This usage session SDU001834 occurred between 2025-01-04T04:15:40Z and 2025-01-15T04:10:40Z. A voice communication (ID: C000528) was established from caller +15550000274 to callee +15550000896 starting at 2025-01-30T13:57:28Z. The interaction lasted for 104 seconds. A voice communication (ID: C000046) was established from caller +15550000162 to callee +15550000250 starting at 2025-01-13T11:18:27Z. The interaction lasted for 485 seconds. A voice communication (ID: C000247) was established from caller +15550000113 to callee +15550000225 starting at 2025-01-12T23:42:12Z. The interaction lasted for 546 seconds. A voice communication (ID: C000666) was established from caller +15550000633 to callee +15550000683 starting at 2025-01-22T18:14:58Z. The interaction lasted for 16 seconds. The User with phone number +15550000666 was identified using the specific hardware device D000523. This usage session SDU001779 occurred between 2025-01-19T13:57:26Z and 2025-01-24T17:57:26Z. A sms communication (ID: C000658) was established from caller +15550000447 to callee +15550000176 starting at 2025-01-05T02:43:26Z. The interaction lasted for 99 seconds. A sms communication (ID: C000184) was established from caller +15550000586 to callee +15550000109 starting at 2025-01-04T07:38:41Z. The interaction lasted for 406 seconds. A sms communication (ID: C000603) was established from caller +15550000210 to callee +15550000156 starting at 2025-01-07T23:54:26Z. The interaction lasted for 79 seconds. The User with phone number +15550000062 was identified using the specific hardware device D000537. This usage session SDU001733 occurred between 2025-01-20T09:21:46Z and 2025-01-25T13:21:46Z. A sms communication (ID: C000606) was established from caller +15550000210 to callee +15550000283 starting at 2025-01-08T00:05",
+    "chunk_order_index": 5,
+    "full_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:c8fe793a6b01c2420f0e7e03707ecde3",
+      "default:extract:6abe0905aecef825eae11623bb863c6b"
+    ],
+    "create_time": 1778907151,
+    "update_time": 1778907324,
+    "_id": "chunk-ea606e6aa18d689feaaae501f2668286"
+  },
+  "chunk-9b4aeffc6d9420affc070e6f86c367a7": {
+    "tokens": 1200,
+    "content": "The User with phone number +15550000062 was identified using the specific hardware device D000537. This usage session SDU001733 occurred between 2025-01-20T09:21:46Z and 2025-01-25T13:21:46Z. A sms communication (ID: C000606) was established from caller +15550000210 to callee +15550000283 starting at 2025-01-08T00:05:26Z. The interaction lasted for 81 seconds. A sms communication (ID: C000455) was established from caller +15550000960 to callee +15550000337 starting at 2025-01-01T04:09:45Z. The interaction lasted for 518 seconds. A voice communication (ID: C000568) was established from caller +15550000943 to callee +15550000330 starting at 2025-01-02T17:57:06Z. The interaction lasted for 355 seconds. The User with phone number +15550000309 was identified using the specific hardware device D000492. This usage session SDU001811 occurred between 2025-01-14T14:42:25Z and 2025-01-19T18:42:25Z. A sms communication (ID: C000466) was established from caller +15550000908 to callee +15550000801 starting at 2025-01-04T17:27:29Z. The interaction lasted for 858 seconds. A voice communication (ID: C000489) was established from caller +15550000704 to callee +15550000480 starting at 2025-01-10T11:43:15Z. The interaction lasted for 894 seconds. A voice communication (ID: C000053) was established from caller +15550000250 to callee +15550000162 starting at 2025-01-13T23:18:27Z. The interaction lasted for 680 seconds. A sms communication (ID: C000432) was established from caller +15550000979 to callee +15550000509 starting at 2025-01-09T06:52:21Z. The interaction lasted for 559 seconds. A sms communication (ID: C000604) was established from caller +15550000210 to callee +15550000621 starting at 2025-01-07T23:57:26Z. The interaction lasted for 70 seconds. A voice communication (ID: C000358) was established from caller +15550000610 to callee +15550000554 starting at 2025-01-07T00:01:58Z. The interaction lasted for 68 seconds. The User with phone number +15550000645 was identified using the specific hardware device D000434. This usage session SDU001736 occurred between 2025-01-18T06:09:21Z and 2025-01-24T02:09:21Z. At time 2025-01-12T10:02:25Z, the phone +15550000339 (which was using device D000339) was connected to BTS station BTS000022. This location event is logged as LE000019 with a signal strength of -56 dBm. A sms communication (ID: C000113) was established from caller +15550000342 to callee +15550000293 starting at 2025-01-09T04:58:49Z. The interaction lasted for 645 seconds. The User with phone number +15550000199 was identified using the specific hardware device D000523. This usage session SDU001780 occurred between 2025-01-19T19:57:26Z and 2025-01-25T15:57:26Z. A sms communication (ID: C000109) was established from caller +15550000342 to callee +15550000293 starting at 2025-01-11T02:39:49Z. The interaction lasted for 425 seconds. A voice communication (ID: C000114) was established from caller +15550000293 to callee +15550000342 starting at 2025-01-09T11:10:49Z. The interaction lasted for 819 seconds. A sms communication (ID: C000051) was established from caller +15550000250 to callee +15550000162 starting at 2025-01-12T11:05:27Z. The interaction lasted for 234 seconds. A sms communication (ID: C000429) was established from caller +15550000509 to callee +15550000979 starting at 2025-01-11T02:35:21Z. The interaction lasted for 611 seconds. A voice communication (ID: C000543) was established from caller +15550000696 to callee +15550000873 starting at 2025-01-02T11:41:28Z. The interaction lasted for 183 seconds. A sms communication (ID: C000650) was established from caller +15550000039 to callee +15550000817 starting at 2025-01-20T17:35:18Z. The interaction lasted for 21 seconds. At time 2025-01-15T04:55:20Z, the phone +15550000851 (which was using device D000051) was connected to BTS station BTS000192. This location event is logged as LE000011 with a signal strength of -62 dBm. A sms communication (ID:",
+    "chunk_order_index": 6,
+    "full_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:74f79e35de2a0d1f8425d98313bae190",
+      "default:extract:2e248836c7d070c9ae7eb03c923392bb"
+    ],
+    "create_time": 1778907151,
+    "update_time": 1778907430,
+    "_id": "chunk-9b4aeffc6d9420affc070e6f86c367a7"
+  },
+  "chunk-c832ce0ffba7d331519f36fd0b7b6f03": {
+    "tokens": 528,
+    "content": "to callee +15550000817 starting at 2025-01-20T17:35:18Z. The interaction lasted for 21 seconds. At time 2025-01-15T04:55:20Z, the phone +15550000851 (which was using device D000051) was connected to BTS station BTS000192. This location event is logged as LE000011 with a signal strength of -62 dBm. A sms communication (ID: C000359) was established from caller +15550000554 to callee +15550000610 starting at 2025-01-06T01:33:58Z. The interaction lasted for 259 seconds. A sms communication (ID: C000047) was established from caller +15550000250 to callee +15550000162 starting at 2025-01-13T04:59:27Z. The interaction lasted for 334 seconds. At time 2025-01-12T10:26:25Z, the phone +15550000841 (which was using device D000041) was connected to BTS station BTS000022. This location event is logged as LE000020 with a signal strength of -60 dBm. At time 2025-01-15T05:12:20Z, the phone +15550000562 (which was using device D000562) was connected to BTS station BTS000192. This location event is logged as LE000012 with a signal strength of -79 dBm. A voice communication (ID: C000662) was established from caller +15550000633 to callee +15550000774 starting at 2025-01-22T16:34:58Z. The interaction lasted for 71 seconds. A sms communication (ID: C000431) was established from caller +15550000509 to callee +15550000979 starting at 2025-01-11T06:31:21Z. The interaction lasted for 682 seconds. A voice communication (ID: C000465) was established from caller +15550000801 to callee +15550000908 starting at 2025-01-04T07:27:29Z. The interaction lasted for 101 seconds. A sms communication (ID: C000049) was established from caller +15550000250 to callee +15550000162 starting at 2025-01-13T20:37:27Z. The interaction lasted for 283 seconds.",
+    "chunk_order_index": 7,
+    "full_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:4b98516dad9581e1803bffd01f09e101",
+      "default:extract:d8765018abf3f42b564c782f3d9b0b37"
+    ],
+    "create_time": 1778907151,
+    "update_time": 1778907425,
+    "_id": "chunk-c832ce0ffba7d331519f36fd0b7b6f03"
+  },
+  "chunk-05117c4a709458ac74cc524954e1c538": {
+    "tokens": 12,
+    "content": "Hardware device D000185 is Delta One running iOS.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-05117c4a709458ac74cc524954e1c538",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:2f70460503bd5c31277e638c562d8bbf",
+      "default:extract:806293d8c0dd96bee7e422b1254180ed"
+    ],
+    "create_time": 1778949478,
+    "update_time": 1778949485,
+    "_id": "chunk-05117c4a709458ac74cc524954e1c538"
+  },
+  "chunk-e160b1b7bc3cec5b9f58e11481d3e9ff": {
+    "tokens": 52,
+    "content": "A sms communication (ID: C000606) was established from caller +15550000210 to callee +15550000283 starting at 2025-01-08T00:05:26Z. The interaction lasted for 81 seconds.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e160b1b7bc3cec5b9f58e11481d3e9ff",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:35a7ebe0ccbc71a56d72771941a17d7a",
+      "default:extract:21f28085bff0590067056eda2b168f3b"
+    ],
+    "create_time": 1778949485,
+    "update_time": 1778949497,
+    "_id": "chunk-e160b1b7bc3cec5b9f58e11481d3e9ff"
+  },
+  "chunk-d16a0cebb3c2313f9b681be6f1675776": {
+    "tokens": 19,
+    "content": "User U000221 is identified as Cala Voss-81 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-d16a0cebb3c2313f9b681be6f1675776",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:967bea6e75d404904d2c3b7c6e7878b7",
+      "default:extract:44427a478205853336aa3ff1261bab1c"
+    ],
+    "create_time": 1778949498,
+    "update_time": 1778949503,
+    "_id": "chunk-d16a0cebb3c2313f9b681be6f1675776"
+  },
+  "chunk-c55284d1967ac8db79da8baf7f2b634e": {
+    "tokens": 20,
+    "content": "User U000347 is identified as Kira Voss-11 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-c55284d1967ac8db79da8baf7f2b634e",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:79525e1094870749af79a922a68d0f19",
+      "default:extract:d42cd2f1b1ca1ef1f7379c531f2d7bcf"
+    ],
+    "create_time": 1778949504,
+    "update_time": 1778949508,
+    "_id": "chunk-c55284d1967ac8db79da8baf7f2b634e"
+  },
+  "chunk-ead3ed8091df34daf1609b1c49c5074f": {
+    "tokens": 30,
+    "content": "Phone number 15550000144 is registered to User U000144 since 2024-04-19T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-ead3ed8091df34daf1609b1c49c5074f",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:07047eb2683054636d0496ad58c27a39",
+      "default:extract:628002953aa02fa14a13053f0e44fef6"
+    ],
+    "create_time": 1778949509,
+    "update_time": 1778949515,
+    "_id": "chunk-ead3ed8091df34daf1609b1c49c5074f"
+  },
+  "chunk-1fd63c7e8badbdc488ff89b0ec6f5cd2": {
+    "tokens": 30,
+    "content": "Phone number 15550000573 is registered to User U000073 since 2024-07-07T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-1fd63c7e8badbdc488ff89b0ec6f5cd2",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:9d20cbfefe417b62cc9f11863f91e897",
+      "default:extract:65188e389c816d04e6a8e8aa90206649"
+    ],
+    "create_time": 1778949516,
+    "update_time": 1778949523,
+    "_id": "chunk-1fd63c7e8badbdc488ff89b0ec6f5cd2"
+  },
+  "chunk-8487b222baad39910e4cfe6b63d50010": {
+    "tokens": 30,
+    "content": "Phone number 15550000732 is registered to User U000232 since 2024-01-28T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-8487b222baad39910e4cfe6b63d50010",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:305208c9d19bae843baea11c5a977ccf",
+      "default:extract:28985d2f05454fe6d732a4585817fd59"
+    ],
+    "create_time": 1778949524,
+    "update_time": 1778949530,
+    "_id": "chunk-8487b222baad39910e4cfe6b63d50010"
+  },
+  "chunk-35a4ba2ef2bd7b4bdd3405629ecdc018": {
+    "tokens": 20,
+    "content": "User U000343 is identified as Elin Rowe-17 with a risk level of medium.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-35a4ba2ef2bd7b4bdd3405629ecdc018",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:e2be8487aed8437860065dec52687407",
+      "default:extract:517317b48a9e723d64cb376993c0d5ed"
+    ],
+    "create_time": 1778949531,
+    "update_time": 1778949537,
+    "_id": "chunk-35a4ba2ef2bd7b4bdd3405629ecdc018"
+  },
+  "chunk-743bcbfded3a354b6c735d097fd4e4d5": {
+    "tokens": 19,
+    "content": "User U000183 is identified as Hana Fenn-53 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-743bcbfded3a354b6c735d097fd4e4d5",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:ec82a480e1a2f1f50d95f08a0ee0a897",
+      "default:extract:90eb927b39dee3ec3e200f985a0b96f6"
+    ],
+    "create_time": 1778949537,
+    "update_time": 1778949543,
+    "_id": "chunk-743bcbfded3a354b6c735d097fd4e4d5"
+  },
+  "chunk-539b82b22590326b4bb8623361c46e95": {
+    "tokens": 12,
+    "content": "Hardware device D000306 is Ember Pro running KaiOS.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-539b82b22590326b4bb8623361c46e95",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:01918a0a733899da6cc1832591ae0aac",
+      "default:extract:39ed17d65163dc23ecbbb7551ffe20fb"
+    ],
+    "create_time": 1778949543,
+    "update_time": 1778949548,
+    "_id": "chunk-539b82b22590326b4bb8623361c46e95"
+  },
+  "chunk-e81c2112b2d9fac6ff0d5c13b82afccd": {
+    "tokens": 52,
+    "content": "A sms communication (ID: C000448) was established from caller +15550000337 to callee +15550000960 starting at 2025-01-01T10:43:45Z. The interaction lasted for 736 seconds.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e81c2112b2d9fac6ff0d5c13b82afccd",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:43d58f6d9efe3f67f811fec51425c70f",
+      "default:extract:d2b758d3d37244e0f601718beb860d91"
+    ],
+    "create_time": 1778949549,
+    "update_time": 1778949560,
+    "_id": "chunk-e81c2112b2d9fac6ff0d5c13b82afccd"
+  },
+  "chunk-a7b7f9521d3cda7687de7104e1141925": {
+    "tokens": 13,
+    "content": "Hardware device D000045 is Aster X2 running Android.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a7b7f9521d3cda7687de7104e1141925",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:ce118563c4628182f3b89220ce2f77b7",
+      "default:extract:d5c491e705064f45478f16b882ff2e6e"
+    ],
+    "create_time": 1778949562,
+    "update_time": 1778949566,
+    "_id": "chunk-a7b7f9521d3cda7687de7104e1141925"
+  },
+  "chunk-23e4742ea43df0e87b3cc64f08d33579": {
+    "tokens": 12,
+    "content": "Hardware device D000309 is Ember Lite running KaiOS.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-23e4742ea43df0e87b3cc64f08d33579",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:402139bb24d405bf1c0befe04e6d5da4",
+      "default:extract:a02404a44dcf018aeea40367d64c859c"
+    ],
+    "create_time": 1778949567,
+    "update_time": 1778949572,
+    "_id": "chunk-23e4742ea43df0e87b3cc64f08d33579"
+  },
+  "chunk-403f441d1b5c84381912f8641286f88e": {
+    "tokens": 35,
+    "content": "BTS Station BTS000116 is named Synthetic Tower 116, Northgate Grid 15 and is located at coordinates (37.836171, -122.541334).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-403f441d1b5c84381912f8641286f88e",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:f0766bc110dac8d81dcefb9e85f7021f",
+      "default:extract:9985f1e5216acbd55d90d1fb1175a0a2"
+    ],
+    "create_time": 1778949572,
+    "update_time": 1778949581,
+    "_id": "chunk-403f441d1b5c84381912f8641286f88e"
+  },
+  "chunk-140e68fc4e5c25c3a9c6c92b827724cf": {
+    "tokens": 13,
+    "content": "Hardware device D000568 is Boreal S10 running Android.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-140e68fc4e5c25c3a9c6c92b827724cf",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:b46c47c0da311d250ecae19f452215dd",
+      "default:extract:166ebd6b8c17c173c8b4e085a5b53443"
+    ],
+    "create_time": 1778949582,
+    "update_time": 1778949587,
+    "_id": "chunk-140e68fc4e5c25c3a9c6c92b827724cf"
+  },
+  "chunk-0957f61ae2a04bc1989e57194467b5c0": {
+    "tokens": 30,
+    "content": "Phone number 15550000534 is registered to User U000034 since 2023-12-27T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-0957f61ae2a04bc1989e57194467b5c0",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:d8010a7e20487beba3a0ad47a92951fa",
+      "default:extract:0aa15b3bdae5484875ee91d633c3335c"
+    ],
+    "create_time": 1778949588,
+    "update_time": 1778949595,
+    "_id": "chunk-0957f61ae2a04bc1989e57194467b5c0"
+  },
+  "chunk-2f83f9a6ab5457457c4ae079d424d5a0": {
+    "tokens": 12,
+    "content": "Hardware device D000394 is Delta Max running KaiOS.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-2f83f9a6ab5457457c4ae079d424d5a0",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:3b88c8a5e58ac252d42060d060d9bdbd",
+      "default:extract:e8f03fd0363a783d278f007dc9b9c262"
+    ],
+    "create_time": 1778949596,
+    "update_time": 1778949602,
+    "_id": "chunk-2f83f9a6ab5457457c4ae079d424d5a0"
+  },
+  "chunk-d0b70b5685446721b1c36f371f76bd7d": {
+    "tokens": 19,
+    "content": "User U000274 is identified as Tavi Dane-82 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-d0b70b5685446721b1c36f371f76bd7d",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:bd4b98298221fba38e88df53912ca2e4",
+      "default:extract:9a43eba89c3274422e17ff93bf772cf2"
+    ],
+    "create_time": 1778949603,
+    "update_time": 1778949609,
+    "_id": "chunk-d0b70b5685446721b1c36f371f76bd7d"
+  },
+  "chunk-a0058f8161688ac574c21d32dec68bbc": {
+    "tokens": 11,
+    "content": "Hardware device D000271 is Ember Pro running Android.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a0058f8161688ac574c21d32dec68bbc",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:5767cf5cfe1d9cbcea2c4dd67197cc14",
+      "default:extract:b1832abf4aeb3c7c3b027fdc5f01ca5e"
+    ],
+    "create_time": 1778949609,
+    "update_time": 1778949614,
+    "_id": "chunk-a0058f8161688ac574c21d32dec68bbc"
+  },
+  "chunk-11c0c9ba6eef1d1fa54b086a24664165": {
+    "tokens": 30,
+    "content": "Phone number 15550000006 is registered to User U000006 since 2024-09-14T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-11c0c9ba6eef1d1fa54b086a24664165",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:2b5acfb0bf440b2643ce4c6437221f9f",
+      "default:extract:e50f26fb3c1df0aba27304d7470f06ea"
+    ],
+    "create_time": 1778949615,
+    "update_time": 1778949621,
+    "_id": "chunk-11c0c9ba6eef1d1fa54b086a24664165"
+  },
+  "chunk-7860d478be4612d24814ab0fce22ed39": {
+    "tokens": 30,
+    "content": "Phone number 15550000177 is registered to User U000177 since 2023-12-14T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-7860d478be4612d24814ab0fce22ed39",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:4f714478751b8b7c4ec595cec9f1aa41",
+      "default:extract:00139f9073f3875f803cba3cf64d605e"
+    ],
+    "create_time": 1778949621,
+    "update_time": 1778949629,
+    "_id": "chunk-7860d478be4612d24814ab0fce22ed39"
+  },
+  "chunk-b09121be1b07ccc5db1dd40983f7dbcb": {
+    "tokens": 13,
+    "content": "Hardware device D000194 is Aster X2 running Android.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-b09121be1b07ccc5db1dd40983f7dbcb",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:4b17739dca0681f49088eba005c3769f",
+      "default:extract:25b13d4d7905c51337d0d37ec0a7f26a"
+    ],
+    "create_time": 1778949630,
+    "update_time": 1778949635,
+    "_id": "chunk-b09121be1b07ccc5db1dd40983f7dbcb"
+  },
+  "chunk-14aea97e746d7b86d6583fe59d1c85d9": {
+    "tokens": 30,
+    "content": "Phone number 15550000851 is registered to User U000351 since 2024-06-27T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-14aea97e746d7b86d6583fe59d1c85d9",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:2a199a08fc59685a9a6645c8a27bc1a0",
+      "default:extract:8705818a1a8b1ae0f33a707b82d8fa43"
+    ],
+    "create_time": 1778949635,
+    "update_time": 1778949643,
+    "_id": "chunk-14aea97e746d7b86d6583fe59d1c85d9"
+  },
+  "chunk-85bd89948b677507a0dea0b72986ef82": {
+    "tokens": 30,
+    "content": "Phone number 15550000669 is registered to User U000169 since 2024-03-02T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-85bd89948b677507a0dea0b72986ef82",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:5b284e858c8aec3c4b6dc6e4e8939312",
+      "default:extract:d75aa5091d8fbd88a621e2a71df42c0a"
+    ],
+    "create_time": 1778949644,
+    "update_time": 1778949651,
+    "_id": "chunk-85bd89948b677507a0dea0b72986ef82"
+  },
+  "chunk-158962d15c98a15ab7b7ab5d57be714b": {
+    "tokens": 13,
+    "content": "Hardware device D000789 is Boreal S11 running Android.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-158962d15c98a15ab7b7ab5d57be714b",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:ee537fa739a285a41b61504ec2a64209",
+      "default:extract:9d13f3287b51dd940d388a58ccbeb118"
+    ],
+    "create_time": 1778949652,
+    "update_time": 1778949657,
+    "_id": "chunk-158962d15c98a15ab7b7ab5d57be714b"
+  },
+  "chunk-a3b085ad7b48817354292d7d7f77e449": {
+    "tokens": 30,
+    "content": "Phone number 15550000466 is registered to User U000466 since 2024-09-21T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a3b085ad7b48817354292d7d7f77e449",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:bcf2b77fc99e60f0b61412016afa70df",
+      "default:extract:4c8f4f83de7482780fbdfd67e89b77cc"
+    ],
+    "create_time": 1778949657,
+    "update_time": 1778949665,
+    "_id": "chunk-a3b085ad7b48817354292d7d7f77e449"
+  },
+  "chunk-35904c42390b01c487853e3ebebe3fe0": {
+    "tokens": 9,
+    "content": "Hardware device D000535 is Delta Max.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-35904c42390b01c487853e3ebebe3fe0",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:1174c4934a5f11196f1d4d98408b260d",
+      "default:extract:4c5958ad7dcc59e1d516ba38f3aef52c"
+    ],
+    "create_time": 1778949666,
+    "update_time": 1778949668,
+    "_id": "chunk-35904c42390b01c487853e3ebebe3fe0"
+  },
+  "chunk-d304600f528cc2d31526a4db6008b625": {
+    "tokens": 30,
+    "content": "Phone number 15550000020 is registered to User U000020 since 2024-08-07T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-d304600f528cc2d31526a4db6008b625",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:405171c7f67549369d9dfc3f3f0c758e",
+      "default:extract:802b976baf7f63ef035eb7c6a3eafffe"
+    ],
+    "create_time": 1778949668,
+    "update_time": 1778949675,
+    "_id": "chunk-d304600f528cc2d31526a4db6008b625"
+  },
+  "chunk-ac5d4490f35e1d5944ec467e86bc48f4": {
+    "tokens": 12,
+    "content": "Hardware device D000428 is Ember Pro running iOS.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-ac5d4490f35e1d5944ec467e86bc48f4",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:f49237e7c65d70a029db4795da350d58",
+      "default:extract:b03a48aadddcdf596499dfde38223227"
+    ],
+    "create_time": 1778949680,
+    "update_time": 1778949685,
+    "_id": "chunk-ac5d4490f35e1d5944ec467e86bc48f4"
+  },
+  "chunk-d7fa326519a8537985b5ce05b00bec7b": {
+    "tokens": 11,
+    "content": "Hardware device D000527 is Delta Max running Android.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-d7fa326519a8537985b5ce05b00bec7b",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:5dd298166fb948b853b37ef55a92bcf8",
+      "default:extract:3fe8ea0eb55ec88cee400c47001b286f"
+    ],
+    "create_time": 1778949686,
+    "update_time": 1778949690,
+    "_id": "chunk-d7fa326519a8537985b5ce05b00bec7b"
+  },
+  "chunk-49dbcbdcf40979aaf5289fffced5009c": {
+    "tokens": 19,
+    "content": "User U000168 is identified as Pia Mott-62 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-49dbcbdcf40979aaf5289fffced5009c",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:c67b315a5cc76320a72275172bb4d490",
+      "default:extract:9110437a9318d6d637f42a148eab1c4a"
+    ],
+    "create_time": 1778949690,
+    "update_time": 1778949695,
+    "_id": "chunk-49dbcbdcf40979aaf5289fffced5009c"
+  },
+  "chunk-c0ef56c788e5ea85d6ef74e9a7bf8e8b": {
+    "tokens": 30,
+    "content": "Phone number 15550000578 is registered to User U000078 since 2023-08-22T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-c0ef56c788e5ea85d6ef74e9a7bf8e8b",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:dff69c14cbf586ce947d907b2c39b357",
+      "default:extract:7567613dc46cc94ff0f1b24e353aa412"
+    ],
+    "create_time": 1778949696,
+    "update_time": 1778949702,
+    "_id": "chunk-c0ef56c788e5ea85d6ef74e9a7bf8e8b"
+  },
+  "chunk-e5c0f22cc9167f14a5be70967974dfad": {
+    "tokens": 30,
+    "content": "Phone number 15550000723 is registered to User U000223 since 2024-09-02T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e5c0f22cc9167f14a5be70967974dfad",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:0a521895ff23ec26618bd9bccd7562ab",
+      "default:extract:7249e54699bae86481b9b308b192a093"
+    ],
+    "create_time": 1778949703,
+    "update_time": 1778949710,
+    "_id": "chunk-e5c0f22cc9167f14a5be70967974dfad"
+  },
+  "chunk-7b99c0ea3968e6125c9a1056e5d6369a": {
+    "tokens": 19,
+    "content": "User U000124 is identified as Yuri Kest-70 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-7b99c0ea3968e6125c9a1056e5d6369a",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:e06a72226a76623f839e4c663270a3c3",
+      "default:extract:c52baaa7daeb7799a775b235603b05e2"
+    ],
+    "create_time": 1778949710,
+    "update_time": 1778949715,
+    "_id": "chunk-7b99c0ea3968e6125c9a1056e5d6369a"
+  },
+  "chunk-556d13fca91be79ef3b243a7baede062": {
+    "tokens": 35,
+    "content": "BTS Station BTS000044 is named Synthetic Tower 44, Lakeside Grid 58 and is located at coordinates (37.919123, -122.397951).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-556d13fca91be79ef3b243a7baede062",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:66f0b2755c2f0b34fa5483e560d223c7",
+      "default:extract:3326a3ede1832413f306f23a37cc07d3"
+    ],
+    "create_time": 1778949716,
+    "update_time": 1778949724,
+    "_id": "chunk-556d13fca91be79ef3b243a7baede062"
+  },
+  "chunk-44f1f96c121c1d1a3f0fec10f8ed3079": {
+    "tokens": 14,
+    "content": "Hardware device D000450 is Aster X2 running iOS.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-44f1f96c121c1d1a3f0fec10f8ed3079",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:a37283ed0b6f3e3ada6054a27c20749b",
+      "default:extract:25d6a3e84d54e1c527f8427fd537d1e0"
+    ],
+    "create_time": 1778949726,
+    "update_time": 1778949732,
+    "_id": "chunk-44f1f96c121c1d1a3f0fec10f8ed3079"
+  },
+  "chunk-86530153ee89c26634344b1186821636": {
+    "tokens": 30,
+    "content": "Phone number 15550000495 is registered to User U000495 since 2023-11-21T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-86530153ee89c26634344b1186821636",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:28bfbd1ca5265b6cd055bc090736e22d",
+      "default:extract:1522afc6f81e7dac94aaa7a0da4bc74f"
+    ],
+    "create_time": 1778949739,
+    "update_time": 1778949745,
+    "_id": "chunk-86530153ee89c26634344b1186821636"
+  },
+  "chunk-a9c6465cf9d1405c7afa9f1a177f200a": {
+    "tokens": 30,
+    "content": "Phone number 15550000979 is registered to User U000479 since 2023-08-24T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a9c6465cf9d1405c7afa9f1a177f200a",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:8adf26931dcedbc538a742cb7bf1e214",
+      "default:extract:cdc19008572ff46295a0f7ba4c3b7c06"
+    ],
+    "create_time": 1778949746,
+    "update_time": 1778949753,
+    "_id": "chunk-a9c6465cf9d1405c7afa9f1a177f200a"
+  },
+  "chunk-73e0cbcd849b57ffe269eae6652ed887": {
+    "tokens": 35,
+    "content": "BTS Station BTS000178 is named Synthetic Tower 178, Old Mill Grid 62 and is located at coordinates (37.708101, -122.593013).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-73e0cbcd849b57ffe269eae6652ed887",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:b468a1bbcaef0dadfcd47f78236533c8",
+      "default:extract:76e17808b541ffe160bf5eb1d4aedf9e"
+    ],
+    "create_time": 1778949754,
+    "update_time": 1778949762,
+    "_id": "chunk-73e0cbcd849b57ffe269eae6652ed887"
+  },
+  "chunk-21bd45ee890b4bad3f3fa9157c2f9457": {
+    "tokens": 30,
+    "content": "Phone number 15550000450 is registered to User U000450 since 2024-12-09T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-21bd45ee890b4bad3f3fa9157c2f9457",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:9483307ee0ff8720e619fd2472c300c8",
+      "default:extract:f0b6f83d86f4c299590c295132132b45"
+    ],
+    "create_time": 1778949763,
+    "update_time": 1778949770,
+    "_id": "chunk-21bd45ee890b4bad3f3fa9157c2f9457"
+  },
+  "chunk-de084fe11cec763dd2c5d6f7d6634553": {
+    "tokens": 30,
+    "content": "Phone number 15550000563 is registered to User U000063 since 2024-03-21T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-de084fe11cec763dd2c5d6f7d6634553",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:f92200e526c952351a74a959fdfae8f0",
+      "default:extract:00af49bba0b1a445b6617f26c1a74e72"
+    ],
+    "create_time": 1778949771,
+    "update_time": 1778949778,
+    "_id": "chunk-de084fe11cec763dd2c5d6f7d6634553"
+  },
+  "chunk-51b581cc5b78c600ee71827016d11d35": {
+    "tokens": 30,
+    "content": "Phone number 15550000656 is registered to User U000156 since 2023-11-16T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-51b581cc5b78c600ee71827016d11d35",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:de9a34306042ff89d961c0a9630290ba",
+      "default:extract:09f09e87b1df56ea6097fc546981a192"
+    ],
+    "create_time": 1778949779,
+    "update_time": 1778949785,
+    "_id": "chunk-51b581cc5b78c600ee71827016d11d35"
+  },
+  "chunk-39df5c41b048701a55a81fc374c7925c": {
+    "tokens": 30,
+    "content": "Phone number 15550000386 is registered to User U000386 since 2024-06-08T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-39df5c41b048701a55a81fc374c7925c",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:06be1f96884dfcfb36fb51e7b729da7b",
+      "default:extract:b705389ae809046c5799d51dafdef88f"
+    ],
+    "create_time": 1778949786,
+    "update_time": 1778949793,
+    "_id": "chunk-39df5c41b048701a55a81fc374c7925c"
+  },
+  "chunk-b1c2c4dfab30e94e69df204eeb0f9730": {
+    "tokens": 30,
+    "content": "Phone number 15550000247 is registered to User U000247 since 2024-02-09T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-b1c2c4dfab30e94e69df204eeb0f9730",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:7e2e1a406eb90bd96fe4037d480a5e08",
+      "default:extract:4e4e186190c3eb9d29a7bdf5030dbe06"
+    ],
+    "create_time": 1778949799,
+    "update_time": 1778949806,
+    "_id": "chunk-b1c2c4dfab30e94e69df204eeb0f9730"
+  },
+  "chunk-8cbed6a2c10344b7a17d77a1b213947f": {
+    "tokens": 30,
+    "content": "Phone number 15550000243 is registered to User U000243 since 2024-02-29T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-8cbed6a2c10344b7a17d77a1b213947f",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:7ca5b9eddec05384ce26adada4258a0a",
+      "default:extract:70920342126acbfc9b54c88af85cc4a0"
+    ],
+    "create_time": 1778949807,
+    "update_time": 1778949813,
+    "_id": "chunk-8cbed6a2c10344b7a17d77a1b213947f"
+  },
+  "chunk-e94b1929e95267a95c97191c8f621bd5": {
+    "tokens": 30,
+    "content": "Phone number 15550000027 is registered to User U000027 since 2024-09-20T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e94b1929e95267a95c97191c8f621bd5",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:713f5968fed63d02f17fdddaaea41f21",
+      "default:extract:4446bcc54328c436c87ea410c5a811b4"
+    ],
+    "create_time": 1778949814,
+    "update_time": 1778949822,
+    "_id": "chunk-e94b1929e95267a95c97191c8f621bd5"
+  },
+  "chunk-bbb2c2da15d37bd2150f4cdc213c7624": {
+    "tokens": 30,
+    "content": "Phone number 15550000219 is registered to User U000219 since 2023-08-29T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-bbb2c2da15d37bd2150f4cdc213c7624",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:a5d9963a88a8e10387dedaee5762ca7e",
+      "default:extract:97974fb27951f3af292bd9daa5268d1a"
+    ],
+    "create_time": 1778949823,
+    "update_time": 1778949829,
+    "_id": "chunk-bbb2c2da15d37bd2150f4cdc213c7624"
+  },
+  "chunk-5492c9807cf89ade26cee726b5446a2f": {
+    "tokens": 30,
+    "content": "Phone number 15550000561 is registered to User U000061 since 2023-12-15T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-5492c9807cf89ade26cee726b5446a2f",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:31be418fc13ae8a2135b47d7b40dd594",
+      "default:extract:3f48623fe5e4791f1f7406eb305f1590"
+    ],
+    "create_time": 1778949830,
+    "update_time": 1778949837,
+    "_id": "chunk-5492c9807cf89ade26cee726b5446a2f"
+  },
+  "chunk-8983bd00ea65fffe6f32b35c9c08a3e0": {
+    "tokens": 30,
+    "content": "Phone number 15550000957 is registered to User U000457 since 2024-02-01T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-8983bd00ea65fffe6f32b35c9c08a3e0",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:dcbac06aa5a94fc726d400f21e0eb925",
+      "default:extract:861b65d7fba6925a48118e8a26db9cfa"
+    ],
+    "create_time": 1778949838,
+    "update_time": 1778949844,
+    "_id": "chunk-8983bd00ea65fffe6f32b35c9c08a3e0"
+  },
+  "chunk-5c6ef7c3f3b1f1cdf6457b0f0075ce19": {
+    "tokens": 30,
+    "content": "Phone number 15550000527 is registered to User U000027 since 2024-02-03T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-5c6ef7c3f3b1f1cdf6457b0f0075ce19",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:51beb4f169b9329a7730f008b05fce71",
+      "default:extract:be5307b98ac0a76d50363a077f49539e"
+    ],
+    "create_time": 1778949845,
+    "update_time": 1778949852,
+    "_id": "chunk-5c6ef7c3f3b1f1cdf6457b0f0075ce19"
+  },
+  "chunk-8e4ea8adf8f0119a391d6f6d3f0c826b": {
+    "tokens": 34,
+    "content": "BTS Station BTS000028 is named Synthetic Tower 28, Harbor Grid 70 and is located at coordinates (37.797075, -122.215765).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-8e4ea8adf8f0119a391d6f6d3f0c826b",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:baa237145dcac24a01d815dd98fe04cc",
+      "default:extract:a5c8bedb62bcdad367514704ffe97a60"
+    ],
+    "create_time": 1778949859,
+    "update_time": 1778949869,
+    "_id": "chunk-8e4ea8adf8f0119a391d6f6d3f0c826b"
+  },
+  "chunk-5fffbbd5a8d00e7a14de9c5a7c594dd2": {
+    "tokens": 12,
+    "content": "Hardware device D000367 is Delta Max running iOS.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-5fffbbd5a8d00e7a14de9c5a7c594dd2",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:edc59f23a7eaf9d304e77ee37446c9a9",
+      "default:extract:8982955945f22f63e9e34499ae82ced3"
+    ],
+    "create_time": 1778949870,
+    "update_time": 1778949876,
+    "_id": "chunk-5fffbbd5a8d00e7a14de9c5a7c594dd2"
+  },
+  "chunk-075f8e54d207f4a9d656bf0fae9441b2": {
+    "tokens": 30,
+    "content": "Phone number 15550000574 is registered to User U000074 since 2024-04-30T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-075f8e54d207f4a9d656bf0fae9441b2",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:6f00afb267144ea1f6a9da2b513a10d5",
+      "default:extract:c8e67772a8c4c22ae050c69d06cb2db0"
+    ],
+    "create_time": 1778949877,
+    "update_time": 1778949885,
+    "_id": "chunk-075f8e54d207f4a9d656bf0fae9441b2"
+  },
+  "chunk-df3aa15f45ff7d53635b214bddad33eb": {
+    "tokens": 12,
+    "content": "Hardware device D000242 is Falcon 8 running Android.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-df3aa15f45ff7d53635b214bddad33eb",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:40ffa1133d3c063322049d3b938f8828",
+      "default:extract:1f1c87af75efeb397a9e69d0d19f353b"
+    ],
+    "create_time": 1778949886,
+    "update_time": 1778949890,
+    "_id": "chunk-df3aa15f45ff7d53635b214bddad33eb"
+  },
+  "chunk-fad2187c7f9c9a97652be33676ab3473": {
+    "tokens": 30,
+    "content": "Phone number 15550000868 is registered to User U000368 since 2024-08-04T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-fad2187c7f9c9a97652be33676ab3473",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:d681d14d263f8508c8d620f65309333c",
+      "default:extract:a829a482b914c7280d8ea16e3e7e389b"
+    ],
+    "create_time": 1778949891,
+    "update_time": 1778949897,
+    "_id": "chunk-fad2187c7f9c9a97652be33676ab3473"
+  },
+  "chunk-bfed2d00f52b5c20292b1819445afe54": {
+    "tokens": 19,
+    "content": "User U000334 is identified as Hana Sable-68 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-bfed2d00f52b5c20292b1819445afe54",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:a1c395dc1217cc9bc14082e3a02bdb7f",
+      "default:extract:16f313c59e5fd204244f84faf35a370f"
+    ],
+    "create_time": 1778949898,
+    "update_time": 1778949905,
+    "_id": "chunk-bfed2d00f52b5c20292b1819445afe54"
+  },
+  "chunk-685f9390b190e34720b2cbaaa25fc0ab": {
+    "tokens": 20,
+    "content": "User U000068 is identified as Galen Briar-70 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-685f9390b190e34720b2cbaaa25fc0ab",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:e5e2df44ad3a743c7d8163a7eecfe7f0",
+      "default:extract:131cc5e824f42168d405bf76f1fad7f5"
+    ],
+    "create_time": 1778949910,
+    "update_time": 1778949917,
+    "_id": "chunk-685f9390b190e34720b2cbaaa25fc0ab"
+  },
+  "chunk-5d8a2122ca918327bb01896897f46aea": {
+    "tokens": 20,
+    "content": "User U000090 is identified as Tavi Mott-24 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-5d8a2122ca918327bb01896897f46aea",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:c630a9383c60ed897ea76ff409e89427",
+      "default:extract:bb127644c2ed7bcb23b7d516c02596d0"
+    ],
+    "create_time": 1778949918,
+    "update_time": 1778949924,
+    "_id": "chunk-5d8a2122ca918327bb01896897f46aea"
+  },
+  "chunk-6805b49194eafd1b63ebd766b376a4d2": {
+    "tokens": 18,
+    "content": "User U000315 is identified as Faro Vale-53 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-6805b49194eafd1b63ebd766b376a4d2",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:6e193ab3fad96751a76b39f2e26f7ee7",
+      "default:extract:0cc2bc576c3457a69811ff85e117a1e3"
+    ],
+    "create_time": 1778949925,
+    "update_time": 1778949931,
+    "_id": "chunk-6805b49194eafd1b63ebd766b376a4d2"
+  },
+  "chunk-ee77ae20f901dabfa07c5cd22683d7e9": {
+    "tokens": 30,
+    "content": "Phone number 15550000394 is registered to User U000394 since 2023-08-20T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-ee77ae20f901dabfa07c5cd22683d7e9",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:8794c3786b5cb88cc40e14ee7f9aee2e",
+      "default:extract:2c822e8ca09707951771dfd9ba6183e7"
+    ],
+    "create_time": 1778949932,
+    "update_time": 1778949938,
+    "_id": "chunk-ee77ae20f901dabfa07c5cd22683d7e9"
+  },
+  "chunk-91b95bee5578f4a85c3e50d313577958": {
+    "tokens": 9,
+    "content": "Hardware device D000361 is Delta Max.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-91b95bee5578f4a85c3e50d313577958",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:c41554e0106869bb791c169c9a766bd5",
+      "default:extract:066435fa481811e13a5a4810266f6876"
+    ],
+    "create_time": 1778949939,
+    "update_time": 1778949942,
+    "_id": "chunk-91b95bee5578f4a85c3e50d313577958"
+  },
+  "chunk-8b3f3b4c5f2e9d2240d25a664beed53d": {
+    "tokens": 30,
+    "content": "Phone number 15550000160 is registered to User U000160 since 2024-05-30T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-8b3f3b4c5f2e9d2240d25a664beed53d",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:25108a756b41d668deccb12efa411b83",
+      "default:extract:74a4fa7416af1c28f74be652c2d645e9"
+    ],
+    "create_time": 1778949942,
+    "update_time": 1778949949,
+    "_id": "chunk-8b3f3b4c5f2e9d2240d25a664beed53d"
+  },
+  "chunk-34cedf55a2c053eb0e6a3f6e31558b87": {
+    "tokens": 30,
+    "content": "Phone number 15550000541 is registered to User U000041 since 2024-07-12T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-34cedf55a2c053eb0e6a3f6e31558b87",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:c5da3d2ea463f69bb0a033723c329448",
+      "default:extract:e059cad977065e967e8ba15a1dcfbb58"
+    ],
+    "create_time": 1778949950,
+    "update_time": 1778949956,
+    "_id": "chunk-34cedf55a2c053eb0e6a3f6e31558b87"
+  },
+  "chunk-9471c36fc82f2195b657bd273b97274e": {
+    "tokens": 34,
+    "content": "BTS Station BTS000193 is named Synthetic Tower 193, Ridge Grid 35 and is located at coordinates (37.84344, -122.246317).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-9471c36fc82f2195b657bd273b97274e",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:e7fdd202f21043d3b5c18f84c104dbc1",
+      "default:extract:c4cfc278e0a323bcf661b19b5bebf856"
+    ],
+    "create_time": 1778949957,
+    "update_time": 1778949967,
+    "_id": "chunk-9471c36fc82f2195b657bd273b97274e"
+  },
+  "chunk-a904bcf023666fb0966cb32ac966832d": {
+    "tokens": 30,
+    "content": "Phone number 15550000095 is registered to User U000095 since 2024-11-09T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a904bcf023666fb0966cb32ac966832d",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:3295becbfcd678085d48b524fc70eb29",
+      "default:extract:196dfdc05d1d8fe3d0b095a6ad7ce2d8"
+    ],
+    "create_time": 1778949968,
+    "update_time": 1778949976,
+    "_id": "chunk-a904bcf023666fb0966cb32ac966832d"
+  },
+  "chunk-9895e2ced0c9ff77b328840609945705": {
+    "tokens": 14,
+    "content": "Hardware device D000236 is Boreal S10 running KaiOS.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-9895e2ced0c9ff77b328840609945705",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:91364c4b39b87644f0b269ce0c3dc351",
+      "default:extract:20b0c61d825533e5dbd48f3db695f181"
+    ],
+    "create_time": 1778949977,
+    "update_time": 1778949982,
+    "_id": "chunk-9895e2ced0c9ff77b328840609945705"
+  },
+  "chunk-a3c4204039faa3405c186f139bb10d1c": {
+    "tokens": 18,
+    "content": "User U000425 is identified as Hana Novi-51 with a risk level of medium.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a3c4204039faa3405c186f139bb10d1c",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:50e84658576ff16fef0df1245187abd4",
+      "default:extract:0947e1897aa3529551c9a3a69ef9caf7"
+    ],
+    "create_time": 1778949983,
+    "update_time": 1778949989,
+    "_id": "chunk-a3c4204039faa3405c186f139bb10d1c"
+  },
+  "chunk-6dc363f3cc8fd59f570d5d4f00d16878": {
+    "tokens": 19,
+    "content": "User U000026 is identified as Kira Vale-85 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-6dc363f3cc8fd59f570d5d4f00d16878",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:e28eb0d363e21ad9605801a44d5ef00e",
+      "default:extract:d4eedb01ab099de19514856d7da2ac87"
+    ],
+    "create_time": 1778949990,
+    "update_time": 1778949996,
+    "_id": "chunk-6dc363f3cc8fd59f570d5d4f00d16878"
+  },
+  "chunk-5af1a18d8129b4a98efd7e0d7fee8fe5": {
+    "tokens": 30,
+    "content": "Phone number 15550000449 is registered to User U000449 since 2024-02-21T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-5af1a18d8129b4a98efd7e0d7fee8fe5",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:312138e982522a0cdb37e415fb838090",
+      "default:extract:8bab2055e1fb0b1ec0f3009098c96538"
+    ],
+    "create_time": 1778949997,
+    "update_time": 1778950004,
+    "_id": "chunk-5af1a18d8129b4a98efd7e0d7fee8fe5"
+  },
+  "chunk-81d8ac6e0740cda257a305756a207d3e": {
+    "tokens": 30,
+    "content": "Phone number 15550000358 is registered to User U000358 since 2024-02-01T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-81d8ac6e0740cda257a305756a207d3e",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:60de77e24b760cd48620dcdcd8f9f9b8",
+      "default:extract:40abba204b1d000f8fe15a891cbc9985"
+    ],
+    "create_time": 1778950004,
+    "update_time": 1778950011,
+    "_id": "chunk-81d8ac6e0740cda257a305756a207d3e"
+  },
+  "chunk-e696fe2de6b380bbb9bcb669d3f43ed1": {
+    "tokens": 30,
+    "content": "Phone number 15550000258 is registered to User U000258 since 2024-11-19T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e696fe2de6b380bbb9bcb669d3f43ed1",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:38803a0a31dc30f55749ba7f92a0f52b",
+      "default:extract:270a166bf30406395c53fc91e8263c01"
+    ],
+    "create_time": 1778950012,
+    "update_time": 1778950019,
+    "_id": "chunk-e696fe2de6b380bbb9bcb669d3f43ed1"
+  },
+  "chunk-391f72319c7ac0f2407be7a317c6f18c": {
+    "tokens": 30,
+    "content": "Phone number 15550000950 is registered to User U000450 since 2024-11-07T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-391f72319c7ac0f2407be7a317c6f18c",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:e09a4ac43b3dab7a36353be90a8531b3",
+      "default:extract:4f1580ebc8eca782f2018b0f1d9c8fa7"
+    ],
+    "create_time": 1778950026,
+    "update_time": 1778950035,
+    "_id": "chunk-391f72319c7ac0f2407be7a317c6f18c"
+  },
+  "chunk-dc52f3f42922ce55548606a27d03b054": {
+    "tokens": 30,
+    "content": "Phone number 15550000330 is registered to User U000330 since 2024-08-29T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-dc52f3f42922ce55548606a27d03b054",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:ccf17c1bd100afbd9595530fc3553add",
+      "default:extract:eed0ac8f14b218bb7bb9940c3a1e855e"
+    ],
+    "create_time": 1778950036,
+    "update_time": 1778950043,
+    "_id": "chunk-dc52f3f42922ce55548606a27d03b054"
+  },
+  "chunk-5993abb9dfd7b9719bdaf296098ec5f1": {
+    "tokens": 30,
+    "content": "Phone number 15550000676 is registered to User U000176 since 2024-01-11T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-5993abb9dfd7b9719bdaf296098ec5f1",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:8738be14057787a943b9abab0ca50563",
+      "default:extract:551703c9e0c4085d3b4aec7c4382d5f9"
+    ],
+    "create_time": 1778950044,
+    "update_time": 1778950050,
+    "_id": "chunk-5993abb9dfd7b9719bdaf296098ec5f1"
+  },
+  "chunk-077b4de0aebf5606eb6647b7acb39bdd": {
+    "tokens": 9,
+    "content": "Hardware device D000735 is Ember Lite.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-077b4de0aebf5606eb6647b7acb39bdd",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:1e78479afe08cd467bdd92c11a3c3a87",
+      "default:extract:9d8a6c10e8d7a69613aac4f2efe13ef4"
+    ],
+    "create_time": 1778950051,
+    "update_time": 1778950054,
+    "_id": "chunk-077b4de0aebf5606eb6647b7acb39bdd"
+  },
+  "chunk-36fe4cb050b2926055692a188736393a": {
+    "tokens": 13,
+    "content": "Hardware device D000044 is Falcon 8 running KaiOS.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-36fe4cb050b2926055692a188736393a",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:01ba49de03550e12dc89ab31ace9ce3a",
+      "default:extract:29e37c0779ad02f4cdc6bfac86ad902f"
+    ],
+    "create_time": 1778950054,
+    "update_time": 1778950060,
+    "_id": "chunk-36fe4cb050b2926055692a188736393a"
+  },
+  "chunk-72ea634ee2e1dff3943df6dcf581f834": {
+    "tokens": 30,
+    "content": "Phone number 15550000356 is registered to User U000356 since 2024-08-26T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-72ea634ee2e1dff3943df6dcf581f834",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:3dd2ca01721c9f09d92507c44893fc2d",
+      "default:extract:3bf5a6e29dffcfd9ef831b7c64c1eb07"
+    ],
+    "create_time": 1778950061,
+    "update_time": 1778950068,
+    "_id": "chunk-72ea634ee2e1dff3943df6dcf581f834"
+  },
+  "chunk-346d5e2a6bb6c66f1d2aadd206914d05": {
+    "tokens": 14,
+    "content": "Hardware device D000324 is Boreal S11 running iOS.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-346d5e2a6bb6c66f1d2aadd206914d05",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:1551688335171b798f64538f158b21ec",
+      "default:extract:5a82ffd99fe63a6a42cebba98149f1db"
+    ],
+    "create_time": 1778950069,
+    "update_time": 1778950075,
+    "_id": "chunk-346d5e2a6bb6c66f1d2aadd206914d05"
+  },
+  "chunk-9159777a9f02ce26ae2bd9fc49b77623": {
+    "tokens": 30,
+    "content": "Phone number 15550000784 is registered to User U000284 since 2024-02-03T00:00:00Z.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-9159777a9f02ce26ae2bd9fc49b77623",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:2d0d1535fca644ec9fe78ceb6ea26a96",
+      "default:extract:4806b634ed2a20b37e4f7708cf447f54"
+    ],
+    "create_time": 1778950078,
+    "update_time": 1778950083,
+    "_id": "chunk-9159777a9f02ce26ae2bd9fc49b77623"
+  },
+  "chunk-a7ea33265b09698ed1f8be7549939810": {
+    "tokens": 19,
+    "content": "User U000422 is identified as Bren Keir-54 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a7ea33265b09698ed1f8be7549939810",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:4d4d7378c4ba0c95d06715525c671fee",
+      "default:extract:3490f86928f88784b1fee0e978c7ab7e"
+    ],
+    "create_time": 1778950086,
+    "update_time": 1778950092,
+    "_id": "chunk-a7ea33265b09698ed1f8be7549939810"
+  },
+  "chunk-1a8a594fd9c8a1feb7ae60930735b8eb": {
+    "tokens": 19,
+    "content": "User U000137 is identified as Vera Talon-29 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-1a8a594fd9c8a1feb7ae60930735b8eb",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:d36ff638a192c049afe5b33d167d9095",
+      "default:extract:79e5886b16fc9690c059a4dd016f5c20"
+    ],
+    "create_time": 1778950093,
+    "update_time": 1778950098,
+    "_id": "chunk-1a8a594fd9c8a1feb7ae60930735b8eb"
+  },
+  "chunk-d71483106cf8a9f077f02d0151d7e261": {
+    "tokens": 20,
+    "content": "User U000424 is identified as Zane Fenn-17 with a risk level of high.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-d71483106cf8a9f077f02d0151d7e261",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:4e01bd37e1fe3fd2a6faffd2131fd86a",
+      "default:extract:457dfb9bf6d3238da91ef31009d049cb"
+    ],
+    "create_time": 1778950104,
+    "update_time": 1778950111,
+    "_id": "chunk-d71483106cf8a9f077f02d0151d7e261"
+  },
+  "chunk-be6827e2e44fd61591d7947fee2ae5fb": {
+    "tokens": 52,
+    "content": "A sms communication (ID: C000430) was established from caller +15550000979 to callee +15550000509 starting at 2025-01-11T08:45:21Z. The interaction lasted for 697 seconds.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-be6827e2e44fd61591d7947fee2ae5fb",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:8e1f5dc00a229b670e48b9fd51e0c464",
+      "default:extract:374efa730e6d6af1970d0430fe546f14"
+    ],
+    "create_time": 1778950112,
+    "update_time": 1778950123,
+    "_id": "chunk-be6827e2e44fd61591d7947fee2ae5fb"
+  },
+  "chunk-ec0983ae92229ab41020c14ee97b385a": {
+    "tokens": 11,
+    "content": "Hardware device D000188 is Delta Max running Android.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-ec0983ae92229ab41020c14ee97b385a",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:b124009a010cc6d1f3009a79a737d251",
+      "default:extract:f50b5bb28b1b7233af3bac74083ac119"
+    ],
+    "create_time": 1778950124,
+    "update_time": 1778950129,
+    "_id": "chunk-ec0983ae92229ab41020c14ee97b385a"
+  },
+  "chunk-a214a824d7f2771719c7c2ea74042cc1": {
+    "tokens": 20,
+    "content": "User U000280 is identified as Kira Sable-69 with a risk level of low.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a214a824d7f2771719c7c2ea74042cc1",
+    "file_path": "unknown_source",
+    "llm_cache_list": [
+      "default:extract:07081250ca8b807d17d8c2986201271f",
+      "default:extract:2c4530c10836467be246f5332f099561"
+    ],
+    "create_time": 1778950135,
+    "update_time": 1778950142,
+    "_id": "chunk-a214a824d7f2771719c7c2ea74042cc1"
+  }
+}

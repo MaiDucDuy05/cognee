@@ -1,0 +1,611 @@
+{
+  "doc-0206bb3ed769f7e7d28468558ce299c3": {
+    "content": "A sms communication (ID: C000356) was established from caller +15550000610 to callee +15550000554 starting at 2025-01-06T00:01:58Z. The interaction lasted for 671 seconds. A voice communication (ID: C000562) was established from caller +15550000138 to callee +15550000907 starting at 2025-01-11T05:38:03Z. The interaction lasted for 272 seconds. A voice communication (ID: C000249) was established from caller +15550000113 to callee +15550000225 starting at 2025-01-13T18:23:12Z. The interaction lasted for 731 seconds. A voice communication (ID: C000112) was established from caller +15550000293 to callee +15550000342 starting at 2025-01-11T06:08:49Z. The interaction lasted for 316 seconds. The User with phone number +15550000783 was identified using the specific hardware device D000323. This usage session SDU001751 occurred between 2025-01-18T11:43:20Z and 2025-01-23T15:43:20Z. At time 2025-01-09T08:08:41Z, the phone +15550000110 (which was using device D000110) was connected to BTS station BTS000139. This location event is logged as LE000018 with a signal strength of -78 dBm. A voice communication (ID: C000454) was established from caller +15550000337 to callee +15550000960 starting at 2025-01-02T19:38:45Z. The interaction lasted for 874 seconds. The User with phone number +15550000259 was identified using the specific hardware device D000434. This usage session SDU001735 occurred between 2025-01-18T00:09:21Z and 2025-01-23T04:09:21Z. A voice communication (ID: C000487) was established from caller +15550000704 to callee +15550000480 starting at 2025-01-11T10:28:15Z. The interaction lasted for 435 seconds. A voice communication (ID: C000096) was established from caller +15550000976 to callee +15550000486 starting at 2025-01-06T05:42:48Z. The interaction lasted for 627 seconds. A voice communication (ID: C000186) was established from caller +15550000586 to callee +15550000109 starting at 2025-01-05T02:51:41Z. The interaction lasted for 499 seconds. A sms communication (ID: C000183) was established from caller +15550000109 to callee +15550000586 starting at 2025-01-04T17:56:41Z. The interaction lasted for 609 seconds. A voice communication (ID: C000490) was established from caller +15550000480 to callee +15550000704 starting at 2025-01-12T06:36:15Z. The interaction lasted for 105 seconds. A voice communication (ID: C000254) was established from caller +15550000225 to callee +15550000113 starting at 2025-01-14T09:49:12Z. The interaction lasted for 594 seconds. A sms communication (ID: C000451) was established from caller +15550000960 to callee +15550000337 starting at 2025-01-02T14:17:45Z. The interaction lasted for 175 seconds. A voice communication (ID: C000361) was established from caller +15550000554 to callee +15550000610 starting at 2025-01-05T17:55:58Z. The interaction lasted for 771 seconds. A sms communication (ID: C000452) was established from caller +15550000337 to callee +15550000960 starting at 2025-01-02T21:51:45Z. The interaction lasted for 120 seconds. The User with phone number +15550000886 was identified using the specific hardware device D000492. This usage session SDU001812 occurred between 2025-01-14T20:42:25Z and 2025-01-20T16:42:25Z. A sms communication (ID: C000095) was established from caller +15550000486 to callee +15550000976 starting at 2025-01-04T13:32:48Z. The interaction lasted for 523 seconds. The User with phone number +15550000602 was identified using the specific hardware device D000167. This usage session SDU001748 occurred between 2025-01-15T11:38:58Z and 2025-01-21T07:38:58Z. At time 2025-01-13T12:50:41Z, the phone +15550000812 (which was using device D000012) was connected to BTS station BTS000095. This location event is logged as LE000080 with a signal strength of -77 dBm. A sms communication (ID: C000428) was established from caller +15550000979 to callee +15550000509 starting at 2025-01-10T22:32:21Z. The interaction lasted for 663 seconds. A voice communication (ID: C000567) was established from caller +15550000357 to callee +15550000943 starting at 2025-01-02T17:00:06Z. The interaction lasted for 273 seconds. At time 2025-01-30T15:21:07Z, the phone +15550000128 (which was using device D000128) was connected to BTS station BTS000066. This location event is logged as LE000007 with a signal strength of -56 dBm. A voice communication (ID: C000251) was established from caller +15550000113 to callee +15550000225 starting at 2025-01-14T08:32:12Z. The interaction lasted for 45 seconds. A sms communication (ID: C000050) was established from caller +15550000162 to callee +15550000250 starting at 2025-01-12T12:38:27Z. The interaction lasted for 754 seconds. A voice communication (ID: C000097) was established from caller +15550000486 to callee +15550000976 starting at 2025-01-04T19:44:48Z. The interaction lasted for 894 seconds. A sms communication (ID: C000179) was established from caller +15550000109 to callee +15550000586 starting at 2025-01-06T00:55:41Z. The interaction lasted for 824 seconds. A sms communication (ID: C000093) was established from caller +15550000486 to callee +15550000976 starting at 2025-01-04T21:26:48Z. The interaction lasted for 449 seconds. A sms communication (ID: C000182) was established from caller +15550000586 to callee +15550000109 starting at 2025-01-06T14:58:41Z. The interaction lasted for 62 seconds. A sms communication (ID: C000099) was established from caller +15550000486 to callee +15550000976 starting at 2025-01-04T15:27:48Z. The interaction lasted for 637 seconds. A voice communication (ID: C000560) was established from caller +15550000975 to callee +15550000927 starting at 2025-01-09T00:51:23Z. The interaction lasted for 337 seconds. A voice communication (ID: C000663) was established from caller +15550000633 to callee +15550000442 starting at 2025-01-22T16:58:58Z. The interaction lasted for 8 seconds. A voice communication (ID: C000486) was established from caller +15550000480 to callee +15550000704 starting at 2025-01-11T10:15:15Z. The interaction lasted for 200 seconds. A voice communication (ID: C000094) was established from caller +15550000976 to callee +15550000486 starting at 2025-01-03T19:38:48Z. The interaction lasted for 404 seconds. A sms communication (ID: C000180) was established from caller +15550000586 to callee +15550000109 starting at 2025-01-05T17:45:41Z. The interaction lasted for 493 seconds. A voice communication (ID: C000561) was established from caller +15550000121 to callee +15550000138 starting at 2025-01-11T04:53:03Z. The interaction lasted for 206 seconds. At time 2025-01-09T07:50:41Z, the phone +15550000514 (which was using device D000514) was connected to BTS station BTS000139. This location event is logged as LE000017 with a signal strength of -83 dBm. At time 2025-01-07T17:22:43Z, the phone +15550000921 (which was using device D000121) was connected to BTS station BTS000137. This location event is logged as LE000024 with a signal strength of -55 dBm. A voice communication (ID: C000461) was established from caller +15550000801 to callee +15550000908 starting at 2025-01-04T23:29:29Z. The interaction lasted for 26 seconds. The User with phone number +15550000152 was identified using the specific hardware device D000537. This usage session SDU001734 occurred between 2025-01-20T15:21:46Z and 2025-01-26T11:21:46Z. A sms communication (ID: C000248) was established from caller +15550000225 to callee +15550000113 starting at 2025-01-12T16:24:12Z. The interaction lasted for 763 seconds. A sms communication (ID: C000363) was established from caller +15550000554 to callee +15550000610 starting at 2025-01-05T19:09:58Z. The interaction lasted for 836 seconds. The User with phone number +15550000245 was identified using the specific hardware device D000323. This usage session SDU001752 occurred between 2025-01-18T17:43:20Z and 2025-01-24T13:43:20Z. A voice communication (ID: C000649) was established from caller +15550000039 to callee +15550000509 starting at 2025-01-20T17:01:18Z. The interaction lasted for 62 seconds. A sms communication (ID: C000453) was established from caller +15550000960 to callee +15550000337 starting at 2025-01-02T15:58:45Z. The interaction lasted for 377 seconds. A sms communication (ID: C000492) was established from caller +15550000480 to callee +15550000704 starting at 2025-01-12T11:57:15Z. The interaction lasted for 268 seconds. A sms communication (ID: C000430) was established from caller +15550000979 to callee +15550000509 starting at 2025-01-11T08:45:21Z. The interaction lasted for 697 seconds. A voice communication (ID: C000181) was established from caller +15550000109 to callee +15550000586 starting at 2025-01-05T02:37:41Z. The interaction lasted for 402 seconds. A sms communication (ID: C000659) was established from caller +15550000447 to callee +15550000361 starting at 2025-01-05T02:38:26Z. The interaction lasted for 44 seconds. A voice communication (ID: C000665) was established from caller +15550000633 to callee +15550000848 starting at 2025-01-22T17:31:58Z. The interaction lasted for 63 seconds. A sms communication (ID: C000362) was established from caller +15550000610 to callee +15550000554 starting at 2025-01-06T17:48:58Z. The interaction lasted for 506 seconds. A sms communication (ID: C000464) was established from caller +15550000908 to callee +15550000801 starting at 2025-01-03T02:22:29Z. The interaction lasted for 878 seconds. A voice communication (ID: C000463) was established from caller +15550000801 to callee +15550000908 starting at 2025-01-04T13:40:29Z. The interaction lasted for 423 seconds. At time 2025-01-30T15:27:07Z, the phone +15550000842 (which was using device D000042) was connected to BTS station BTS000066. This location event is logged as LE000008 with a signal strength of -69 dBm. A voice communication (ID: C000580) was established from caller +15550000158 to callee +15550000191 starting at 2025-01-12T12:15:02Z. The interaction lasted for 75 seconds. A voice communication (ID: C000538) was established from caller +15550000840 to callee +15550000999 starting at 2025-01-19T16:59:42Z. The interaction lasted for 298 seconds. A voice communication (ID: C000647) was established from caller +15550000039 to callee +15550000531 starting at 2025-01-20T16:29:18Z. The interaction lasted for 62 seconds. A sms communication (ID: C000433) was established from caller +15550000509 to callee +15550000979 starting at 2025-01-09T10:30:21Z. The interaction lasted for 827 seconds. A voice communication (ID: C000111) was established from caller +15550000342 to callee +15550000293 starting at 2025-01-10T16:22:49Z. The interaction lasted for 563 seconds. At time 2025-01-16T08:27:22Z, the phone +15550000952 (which was using device D000152) was connected to BTS station BTS000035. This location event is logged as LE000086 with a signal strength of -82 dBm. A voice communication (ID: C000048) was established from caller +15550000162 to callee +15550000250 starting at 2025-01-12T02:18:27Z. The interaction lasted for 41 seconds. The User with phone number +15550000249 was identified using the specific hardware device D000612. This usage session SDU001731 occurred between 2025-01-15T16:29:07Z and 2025-01-20T20:29:07Z. A sms communication (ID: C000605) was established from caller +15550000210 to callee +15550000785 starting at 2025-01-08T00:19:26Z. The interaction lasted for 28 seconds. A voice communication (ID: C000651) was established from caller +15550000039 to callee +15550000687 starting at 2025-01-20T17:49:18Z. The interaction lasted for 8 seconds. At time 2025-01-02T08:55:09Z, the phone +15550000163 (which was using device D000163) was connected to BTS station BTS000071. This location event is logged as LE000055 with a signal strength of -62 dBm. A voice communication (ID: C000491) was established from caller +15550000704 to callee +15550000480 starting at 2025-01-10T11:54:15Z. The interaction lasted for 140 seconds. A voice communication (ID: C000098) was established from caller +15550000976 to callee +15550000486 starting at 2025-01-04T12:32:48Z. The interaction lasted for 650 seconds. At time 2025-01-29T13:40:07Z, the phone +15550000321 (which was using device D000321) was connected to BTS station BTS000115. This location event is logged as LE000003 with a signal strength of -59 dBm. A voice communication (ID: C000100) was established from caller +15550000976 to callee +15550000486 starting at 2025-01-05T07:41:48Z. The interaction lasted for 898 seconds. A voice communication (ID: C000434) was established from caller +15550000979 to callee +15550000509 starting at 2025-01-10T14:20:21Z. The interaction lasted for 677 seconds. At time 2025-01-13T12:41:41Z, the phone +15550000413 (which was using device D000413) was connected to BTS station BTS000095. This location event is logged as LE000079 with a signal strength of -64 dBm. A voice communication (ID: C000579) was established from caller +15550000411 to callee +15550000158 starting at 2025-01-12T11:27:02Z. The interaction lasted for 206 seconds. The User with phone number +15550000176 was identified using the specific hardware device D000411. This usage session SDU001765 occurred between 2025-01-14T05:33:01Z and 2025-01-19T09:33:01Z. A sms communication (ID: C000485) was established from caller +15550000704 to callee +15550000480 starting at 2025-01-11T01:35:15Z. The interaction lasted for 160 seconds. A voice communication (ID: C000185) was established from caller +15550000109 to callee +15550000586 starting at 2025-01-05T08:43:41Z. The interaction lasted for 882 seconds. A voice communication (ID: C000467) was established from caller +15550000801 to callee +15550000908 starting at 2025-01-05T04:07:29Z. The interaction lasted for 899 seconds. At time 2025-01-02T09:12:09Z, the phone +15550000333 (which was using device D000333) was connected to BTS station BTS000071. This location event is logged as LE000056 with a signal strength of -58 dBm. At time 2025-01-20T04:54:40Z, the phone +15550000205 (which was using device D000205) was connected to BTS station BTS000067. This location event is logged as LE000046 with a signal strength of -60 dBm. A voice communication (ID: C000052) was established from caller +15550000162 to callee +15550000250 starting at 2025-01-11T19:35:27Z. The interaction lasted for 77 seconds. At time 2025-01-20T04:25:40Z, the phone +15550000274 (which was using device D000274) was connected to BTS station BTS000067. This location event is logged as LE000045 with a signal strength of -79 dBm. A voice communication (ID: C000559) was established from caller +15550000039 to callee +15550000975 starting at 2025-01-09T00:01:23Z. The interaction lasted for 400 seconds. A voice communication (ID: C000602) was established from caller +15550000210 to callee +15550000329 starting at 2025-01-07T23:37:26Z. The interaction lasted for 91 seconds. A sms communication (ID: C000661) was established from caller +15550000447 to callee +15550000238 starting at 2025-01-05T03:14:26Z. The interaction lasted for 11 seconds. A voice communication (ID: C000449) was established from caller +15550000960 to callee +15550000337 starting at 2025-01-02T00:35:45Z. The interaction lasted for 587 seconds. A sms communication (ID: C000110) was established from caller +15550000293 to callee +15550000342 starting at 2025-01-09T06:46:49Z. The interaction lasted for 632 seconds. A sms communication (ID: C000462) was established from caller +15550000908 to callee +15550000801 starting at 2025-01-04T18:09:29Z. The interaction lasted for 551 seconds. A voice communication (ID: C000253) was established from caller +15550000113 to callee +15550000225 starting at 2025-01-14T18:25:12Z. The interaction lasted for 283 seconds. A sms communication (ID: C000357) was established from caller +15550000554 to callee +15550000610 starting at 2025-01-05T10:05:58Z. The interaction lasted for 793 seconds. A voice communication (ID: C000108) was established from caller +15550000293 to callee +15550000342 starting at 2025-01-10T15:29:49Z. The interaction lasted for 866 seconds. A sms communication (ID: C000488) was established from caller +15550000480 to callee +15550000704 starting at 2025-01-11T17:04:15Z. The interaction lasted for 106 seconds. A voice communication (ID: C000527) was established from caller +15550000803 to callee +15550000274 starting at 2025-01-30T13:29:28Z. The interaction lasted for 48 seconds. A voice communication (ID: C000107) was established from caller +15550000342 to callee +15550000293 starting at 2025-01-09T03:06:49Z. The interaction lasted for 109 seconds. A voice communication (ID: C000544) was established from caller +15550000873 to callee +15550000318 starting at 2025-01-02T12:58:28Z. The interaction lasted for 130 seconds. A sms communication (ID: C000448) was established from caller +15550000337 to callee +15550000960 starting at 2025-01-01T10:43:45Z. The interaction lasted for 736 seconds. A sms communication (ID: C000450) was established from caller +15550000337 to callee +15550000960 starting at 2025-01-02T05:11:45Z. The interaction lasted for 806 seconds. A voice communication (ID: C000468) was established from caller +15550000908 to callee +15550000801 starting at 2025-01-03T02:19:29Z. The interaction lasted for 409 seconds. A voice communication (ID: C000252) was established from caller +15550000225 to callee +15550000113 starting at 2025-01-13T22:03:12Z. The interaction lasted for 134 seconds. A voice communication (ID: C000660) was established from caller +15550000447 to callee +15550000532 starting at 2025-01-05T03:10:26Z. The interaction lasted for 33 seconds. A voice communication (ID: C000657) was established from caller +15550000447 to callee +15550000500 starting at 2025-01-05T02:22:26Z. The interaction lasted for 65 seconds. The User with phone number +15550000488 was identified using the specific hardware device D000488. This usage session SDU001833 occurred between 2025-01-01T04:10:40Z and 2025-01-04T04:10:40Z. At time 2025-01-29T13:48:07Z, the phone +15550000302 (which was using device D000302) was connected to BTS station BTS000115. This location event is logged as LE000004 with a signal strength of -86 dBm. A sms communication (ID: C000664) was established from caller +15550000633 to callee +15550000272 starting at 2025-01-22T17:12:58Z. The interaction lasted for 28 seconds. A voice communication (ID: C000360) was established from caller +15550000610 to callee +15550000554 starting at 2025-01-05T21:17:58Z. The interaction lasted for 724 seconds. The User with phone number +15550000161 was identified using the specific hardware device D000612. This usage session SDU001732 occurred between 2025-01-15T22:29:07Z and 2025-01-21T18:29:07Z. A sms communication (ID: C000648) was established from caller +15550000039 to callee +15550000565 starting at 2025-01-20T16:50:18Z. The interaction lasted for 83 seconds. A voice communication (ID: C000537) was established from caller +15550000822 to callee +15550000840 starting at 2025-01-19T15:56:42Z. The interaction lasted for 334 seconds. At time 2025-01-16T08:10:22Z, the phone +15550000994 (which was using device D000194) was connected to BTS station BTS000035. This location event is logged as LE000085 with a signal strength of -84 dBm. A sms communication (ID: C000250) was established from caller +15550000225 to callee +15550000113 starting at 2025-01-13T03:02:12Z. The interaction lasted for 699 seconds. The User with phone number +15550000642 was identified using the specific hardware device D000167. This usage session SDU001747 occurred between 2025-01-15T05:38:58Z and 2025-01-20T09:38:58Z. At time 2025-01-07T17:03:43Z, the phone +15550000418 (which was using device D000418) was connected to BTS station BTS000137. This location event is logged as LE000023 with a signal strength of -81 dBm. The User with phone number +15550000885 was identified using the specific hardware device D000411. This usage session SDU001766 occurred between 2025-01-14T11:33:01Z and 2025-01-20T07:33:01Z. A voice communication (ID: C000435) was established from caller +15550000509 to callee +15550000979 starting at 2025-01-09T10:17:21Z. The interaction lasted for 603 seconds. The User with phone number +15550000488 was identified using the specific hardware device D000179. This usage session SDU001834 occurred between 2025-01-04T04:15:40Z and 2025-01-15T04:10:40Z. A voice communication (ID: C000528) was established from caller +15550000274 to callee +15550000896 starting at 2025-01-30T13:57:28Z. The interaction lasted for 104 seconds. A voice communication (ID: C000046) was established from caller +15550000162 to callee +15550000250 starting at 2025-01-13T11:18:27Z. The interaction lasted for 485 seconds. A voice communication (ID: C000247) was established from caller +15550000113 to callee +15550000225 starting at 2025-01-12T23:42:12Z. The interaction lasted for 546 seconds. A voice communication (ID: C000666) was established from caller +15550000633 to callee +15550000683 starting at 2025-01-22T18:14:58Z. The interaction lasted for 16 seconds. The User with phone number +15550000666 was identified using the specific hardware device D000523. This usage session SDU001779 occurred between 2025-01-19T13:57:26Z and 2025-01-24T17:57:26Z. A sms communication (ID: C000658) was established from caller +15550000447 to callee +15550000176 starting at 2025-01-05T02:43:26Z. The interaction lasted for 99 seconds. A sms communication (ID: C000184) was established from caller +15550000586 to callee +15550000109 starting at 2025-01-04T07:38:41Z. The interaction lasted for 406 seconds. A sms communication (ID: C000603) was established from caller +15550000210 to callee +15550000156 starting at 2025-01-07T23:54:26Z. The interaction lasted for 79 seconds. The User with phone number +15550000062 was identified using the specific hardware device D000537. This usage session SDU001733 occurred between 2025-01-20T09:21:46Z and 2025-01-25T13:21:46Z. A sms communication (ID: C000606) was established from caller +15550000210 to callee +15550000283 starting at 2025-01-08T00:05:26Z. The interaction lasted for 81 seconds. A sms communication (ID: C000455) was established from caller +15550000960 to callee +15550000337 starting at 2025-01-01T04:09:45Z. The interaction lasted for 518 seconds. A voice communication (ID: C000568) was established from caller +15550000943 to callee +15550000330 starting at 2025-01-02T17:57:06Z. The interaction lasted for 355 seconds. The User with phone number +15550000309 was identified using the specific hardware device D000492. This usage session SDU001811 occurred between 2025-01-14T14:42:25Z and 2025-01-19T18:42:25Z. A sms communication (ID: C000466) was established from caller +15550000908 to callee +15550000801 starting at 2025-01-04T17:27:29Z. The interaction lasted for 858 seconds. A voice communication (ID: C000489) was established from caller +15550000704 to callee +15550000480 starting at 2025-01-10T11:43:15Z. The interaction lasted for 894 seconds. A voice communication (ID: C000053) was established from caller +15550000250 to callee +15550000162 starting at 2025-01-13T23:18:27Z. The interaction lasted for 680 seconds. A sms communication (ID: C000432) was established from caller +15550000979 to callee +15550000509 starting at 2025-01-09T06:52:21Z. The interaction lasted for 559 seconds. A sms communication (ID: C000604) was established from caller +15550000210 to callee +15550000621 starting at 2025-01-07T23:57:26Z. The interaction lasted for 70 seconds. A voice communication (ID: C000358) was established from caller +15550000610 to callee +15550000554 starting at 2025-01-07T00:01:58Z. The interaction lasted for 68 seconds. The User with phone number +15550000645 was identified using the specific hardware device D000434. This usage session SDU001736 occurred between 2025-01-18T06:09:21Z and 2025-01-24T02:09:21Z. At time 2025-01-12T10:02:25Z, the phone +15550000339 (which was using device D000339) was connected to BTS station BTS000022. This location event is logged as LE000019 with a signal strength of -56 dBm. A sms communication (ID: C000113) was established from caller +15550000342 to callee +15550000293 starting at 2025-01-09T04:58:49Z. The interaction lasted for 645 seconds. The User with phone number +15550000199 was identified using the specific hardware device D000523. This usage session SDU001780 occurred between 2025-01-19T19:57:26Z and 2025-01-25T15:57:26Z. A sms communication (ID: C000109) was established from caller +15550000342 to callee +15550000293 starting at 2025-01-11T02:39:49Z. The interaction lasted for 425 seconds. A voice communication (ID: C000114) was established from caller +15550000293 to callee +15550000342 starting at 2025-01-09T11:10:49Z. The interaction lasted for 819 seconds. A sms communication (ID: C000051) was established from caller +15550000250 to callee +15550000162 starting at 2025-01-12T11:05:27Z. The interaction lasted for 234 seconds. A sms communication (ID: C000429) was established from caller +15550000509 to callee +15550000979 starting at 2025-01-11T02:35:21Z. The interaction lasted for 611 seconds. A voice communication (ID: C000543) was established from caller +15550000696 to callee +15550000873 starting at 2025-01-02T11:41:28Z. The interaction lasted for 183 seconds. A sms communication (ID: C000650) was established from caller +15550000039 to callee +15550000817 starting at 2025-01-20T17:35:18Z. The interaction lasted for 21 seconds. At time 2025-01-15T04:55:20Z, the phone +15550000851 (which was using device D000051) was connected to BTS station BTS000192. This location event is logged as LE000011 with a signal strength of -62 dBm. A sms communication (ID: C000359) was established from caller +15550000554 to callee +15550000610 starting at 2025-01-06T01:33:58Z. The interaction lasted for 259 seconds. A sms communication (ID: C000047) was established from caller +15550000250 to callee +15550000162 starting at 2025-01-13T04:59:27Z. The interaction lasted for 334 seconds. At time 2025-01-12T10:26:25Z, the phone +15550000841 (which was using device D000041) was connected to BTS station BTS000022. This location event is logged as LE000020 with a signal strength of -60 dBm. At time 2025-01-15T05:12:20Z, the phone +15550000562 (which was using device D000562) was connected to BTS station BTS000192. This location event is logged as LE000012 with a signal strength of -79 dBm. A voice communication (ID: C000662) was established from caller +15550000633 to callee +15550000774 starting at 2025-01-22T16:34:58Z. The interaction lasted for 71 seconds. A sms communication (ID: C000431) was established from caller +15550000509 to callee +15550000979 starting at 2025-01-11T06:31:21Z. The interaction lasted for 682 seconds. A voice communication (ID: C000465) was established from caller +15550000801 to callee +15550000908 starting at 2025-01-04T07:27:29Z. The interaction lasted for 101 seconds. A sms communication (ID: C000049) was established from caller +15550000250 to callee +15550000162 starting at 2025-01-13T20:37:27Z. The interaction lasted for 283 seconds.",
+    "file_path": "unknown_source",
+    "create_time": 1778906039,
+    "update_time": 1778906039,
+    "_id": "doc-0206bb3ed769f7e7d28468558ce299c3"
+  },
+  "doc-05117c4a709458ac74cc524954e1c538": {
+    "content": "Hardware device D000185 is Delta One running iOS.",
+    "file_path": "unknown_source",
+    "create_time": 1778949478,
+    "update_time": 1778949478,
+    "_id": "doc-05117c4a709458ac74cc524954e1c538"
+  },
+  "doc-e160b1b7bc3cec5b9f58e11481d3e9ff": {
+    "content": "A sms communication (ID: C000606) was established from caller +15550000210 to callee +15550000283 starting at 2025-01-08T00:05:26Z. The interaction lasted for 81 seconds.",
+    "file_path": "unknown_source",
+    "create_time": 1778949485,
+    "update_time": 1778949485,
+    "_id": "doc-e160b1b7bc3cec5b9f58e11481d3e9ff"
+  },
+  "doc-d16a0cebb3c2313f9b681be6f1675776": {
+    "content": "User U000221 is identified as Cala Voss-81 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778949498,
+    "update_time": 1778949498,
+    "_id": "doc-d16a0cebb3c2313f9b681be6f1675776"
+  },
+  "doc-c55284d1967ac8db79da8baf7f2b634e": {
+    "content": "User U000347 is identified as Kira Voss-11 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778949504,
+    "update_time": 1778949504,
+    "_id": "doc-c55284d1967ac8db79da8baf7f2b634e"
+  },
+  "doc-ead3ed8091df34daf1609b1c49c5074f": {
+    "content": "Phone number 15550000144 is registered to User U000144 since 2024-04-19T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949509,
+    "update_time": 1778949509,
+    "_id": "doc-ead3ed8091df34daf1609b1c49c5074f"
+  },
+  "doc-1fd63c7e8badbdc488ff89b0ec6f5cd2": {
+    "content": "Phone number 15550000573 is registered to User U000073 since 2024-07-07T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949516,
+    "update_time": 1778949516,
+    "_id": "doc-1fd63c7e8badbdc488ff89b0ec6f5cd2"
+  },
+  "doc-8487b222baad39910e4cfe6b63d50010": {
+    "content": "Phone number 15550000732 is registered to User U000232 since 2024-01-28T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949524,
+    "update_time": 1778949524,
+    "_id": "doc-8487b222baad39910e4cfe6b63d50010"
+  },
+  "doc-35a4ba2ef2bd7b4bdd3405629ecdc018": {
+    "content": "User U000343 is identified as Elin Rowe-17 with a risk level of medium.",
+    "file_path": "unknown_source",
+    "create_time": 1778949531,
+    "update_time": 1778949531,
+    "_id": "doc-35a4ba2ef2bd7b4bdd3405629ecdc018"
+  },
+  "doc-743bcbfded3a354b6c735d097fd4e4d5": {
+    "content": "User U000183 is identified as Hana Fenn-53 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778949537,
+    "update_time": 1778949537,
+    "_id": "doc-743bcbfded3a354b6c735d097fd4e4d5"
+  },
+  "doc-539b82b22590326b4bb8623361c46e95": {
+    "content": "Hardware device D000306 is Ember Pro running KaiOS.",
+    "file_path": "unknown_source",
+    "create_time": 1778949543,
+    "update_time": 1778949543,
+    "_id": "doc-539b82b22590326b4bb8623361c46e95"
+  },
+  "doc-e81c2112b2d9fac6ff0d5c13b82afccd": {
+    "content": "A sms communication (ID: C000448) was established from caller +15550000337 to callee +15550000960 starting at 2025-01-01T10:43:45Z. The interaction lasted for 736 seconds.",
+    "file_path": "unknown_source",
+    "create_time": 1778949549,
+    "update_time": 1778949549,
+    "_id": "doc-e81c2112b2d9fac6ff0d5c13b82afccd"
+  },
+  "doc-a7b7f9521d3cda7687de7104e1141925": {
+    "content": "Hardware device D000045 is Aster X2 running Android.",
+    "file_path": "unknown_source",
+    "create_time": 1778949562,
+    "update_time": 1778949562,
+    "_id": "doc-a7b7f9521d3cda7687de7104e1141925"
+  },
+  "doc-23e4742ea43df0e87b3cc64f08d33579": {
+    "content": "Hardware device D000309 is Ember Lite running KaiOS.",
+    "file_path": "unknown_source",
+    "create_time": 1778949567,
+    "update_time": 1778949567,
+    "_id": "doc-23e4742ea43df0e87b3cc64f08d33579"
+  },
+  "doc-403f441d1b5c84381912f8641286f88e": {
+    "content": "BTS Station BTS000116 is named Synthetic Tower 116, Northgate Grid 15 and is located at coordinates (37.836171, -122.541334).",
+    "file_path": "unknown_source",
+    "create_time": 1778949572,
+    "update_time": 1778949572,
+    "_id": "doc-403f441d1b5c84381912f8641286f88e"
+  },
+  "doc-140e68fc4e5c25c3a9c6c92b827724cf": {
+    "content": "Hardware device D000568 is Boreal S10 running Android.",
+    "file_path": "unknown_source",
+    "create_time": 1778949582,
+    "update_time": 1778949582,
+    "_id": "doc-140e68fc4e5c25c3a9c6c92b827724cf"
+  },
+  "doc-0957f61ae2a04bc1989e57194467b5c0": {
+    "content": "Phone number 15550000534 is registered to User U000034 since 2023-12-27T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949588,
+    "update_time": 1778949588,
+    "_id": "doc-0957f61ae2a04bc1989e57194467b5c0"
+  },
+  "doc-2f83f9a6ab5457457c4ae079d424d5a0": {
+    "content": "Hardware device D000394 is Delta Max running KaiOS.",
+    "file_path": "unknown_source",
+    "create_time": 1778949596,
+    "update_time": 1778949596,
+    "_id": "doc-2f83f9a6ab5457457c4ae079d424d5a0"
+  },
+  "doc-d0b70b5685446721b1c36f371f76bd7d": {
+    "content": "User U000274 is identified as Tavi Dane-82 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778949603,
+    "update_time": 1778949603,
+    "_id": "doc-d0b70b5685446721b1c36f371f76bd7d"
+  },
+  "doc-a0058f8161688ac574c21d32dec68bbc": {
+    "content": "Hardware device D000271 is Ember Pro running Android.",
+    "file_path": "unknown_source",
+    "create_time": 1778949609,
+    "update_time": 1778949609,
+    "_id": "doc-a0058f8161688ac574c21d32dec68bbc"
+  },
+  "doc-11c0c9ba6eef1d1fa54b086a24664165": {
+    "content": "Phone number 15550000006 is registered to User U000006 since 2024-09-14T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949615,
+    "update_time": 1778949615,
+    "_id": "doc-11c0c9ba6eef1d1fa54b086a24664165"
+  },
+  "doc-7860d478be4612d24814ab0fce22ed39": {
+    "content": "Phone number 15550000177 is registered to User U000177 since 2023-12-14T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949621,
+    "update_time": 1778949621,
+    "_id": "doc-7860d478be4612d24814ab0fce22ed39"
+  },
+  "doc-b09121be1b07ccc5db1dd40983f7dbcb": {
+    "content": "Hardware device D000194 is Aster X2 running Android.",
+    "file_path": "unknown_source",
+    "create_time": 1778949630,
+    "update_time": 1778949630,
+    "_id": "doc-b09121be1b07ccc5db1dd40983f7dbcb"
+  },
+  "doc-14aea97e746d7b86d6583fe59d1c85d9": {
+    "content": "Phone number 15550000851 is registered to User U000351 since 2024-06-27T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949635,
+    "update_time": 1778949635,
+    "_id": "doc-14aea97e746d7b86d6583fe59d1c85d9"
+  },
+  "doc-85bd89948b677507a0dea0b72986ef82": {
+    "content": "Phone number 15550000669 is registered to User U000169 since 2024-03-02T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949644,
+    "update_time": 1778949644,
+    "_id": "doc-85bd89948b677507a0dea0b72986ef82"
+  },
+  "doc-158962d15c98a15ab7b7ab5d57be714b": {
+    "content": "Hardware device D000789 is Boreal S11 running Android.",
+    "file_path": "unknown_source",
+    "create_time": 1778949652,
+    "update_time": 1778949652,
+    "_id": "doc-158962d15c98a15ab7b7ab5d57be714b"
+  },
+  "doc-a3b085ad7b48817354292d7d7f77e449": {
+    "content": "Phone number 15550000466 is registered to User U000466 since 2024-09-21T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949657,
+    "update_time": 1778949657,
+    "_id": "doc-a3b085ad7b48817354292d7d7f77e449"
+  },
+  "doc-35904c42390b01c487853e3ebebe3fe0": {
+    "content": "Hardware device D000535 is Delta Max.",
+    "file_path": "unknown_source",
+    "create_time": 1778949666,
+    "update_time": 1778949666,
+    "_id": "doc-35904c42390b01c487853e3ebebe3fe0"
+  },
+  "doc-d304600f528cc2d31526a4db6008b625": {
+    "content": "Phone number 15550000020 is registered to User U000020 since 2024-08-07T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949668,
+    "update_time": 1778949668,
+    "_id": "doc-d304600f528cc2d31526a4db6008b625"
+  },
+  "doc-ac5d4490f35e1d5944ec467e86bc48f4": {
+    "content": "Hardware device D000428 is Ember Pro running iOS.",
+    "file_path": "unknown_source",
+    "create_time": 1778949680,
+    "update_time": 1778949680,
+    "_id": "doc-ac5d4490f35e1d5944ec467e86bc48f4"
+  },
+  "doc-d7fa326519a8537985b5ce05b00bec7b": {
+    "content": "Hardware device D000527 is Delta Max running Android.",
+    "file_path": "unknown_source",
+    "create_time": 1778949686,
+    "update_time": 1778949686,
+    "_id": "doc-d7fa326519a8537985b5ce05b00bec7b"
+  },
+  "doc-49dbcbdcf40979aaf5289fffced5009c": {
+    "content": "User U000168 is identified as Pia Mott-62 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778949690,
+    "update_time": 1778949690,
+    "_id": "doc-49dbcbdcf40979aaf5289fffced5009c"
+  },
+  "doc-c0ef56c788e5ea85d6ef74e9a7bf8e8b": {
+    "content": "Phone number 15550000578 is registered to User U000078 since 2023-08-22T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949696,
+    "update_time": 1778949696,
+    "_id": "doc-c0ef56c788e5ea85d6ef74e9a7bf8e8b"
+  },
+  "doc-e5c0f22cc9167f14a5be70967974dfad": {
+    "content": "Phone number 15550000723 is registered to User U000223 since 2024-09-02T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949703,
+    "update_time": 1778949703,
+    "_id": "doc-e5c0f22cc9167f14a5be70967974dfad"
+  },
+  "doc-7b99c0ea3968e6125c9a1056e5d6369a": {
+    "content": "User U000124 is identified as Yuri Kest-70 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778949710,
+    "update_time": 1778949710,
+    "_id": "doc-7b99c0ea3968e6125c9a1056e5d6369a"
+  },
+  "doc-556d13fca91be79ef3b243a7baede062": {
+    "content": "BTS Station BTS000044 is named Synthetic Tower 44, Lakeside Grid 58 and is located at coordinates (37.919123, -122.397951).",
+    "file_path": "unknown_source",
+    "create_time": 1778949716,
+    "update_time": 1778949716,
+    "_id": "doc-556d13fca91be79ef3b243a7baede062"
+  },
+  "doc-44f1f96c121c1d1a3f0fec10f8ed3079": {
+    "content": "Hardware device D000450 is Aster X2 running iOS.",
+    "file_path": "unknown_source",
+    "create_time": 1778949726,
+    "update_time": 1778949726,
+    "_id": "doc-44f1f96c121c1d1a3f0fec10f8ed3079"
+  },
+  "doc-86530153ee89c26634344b1186821636": {
+    "content": "Phone number 15550000495 is registered to User U000495 since 2023-11-21T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949739,
+    "update_time": 1778949739,
+    "_id": "doc-86530153ee89c26634344b1186821636"
+  },
+  "doc-a9c6465cf9d1405c7afa9f1a177f200a": {
+    "content": "Phone number 15550000979 is registered to User U000479 since 2023-08-24T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949746,
+    "update_time": 1778949746,
+    "_id": "doc-a9c6465cf9d1405c7afa9f1a177f200a"
+  },
+  "doc-73e0cbcd849b57ffe269eae6652ed887": {
+    "content": "BTS Station BTS000178 is named Synthetic Tower 178, Old Mill Grid 62 and is located at coordinates (37.708101, -122.593013).",
+    "file_path": "unknown_source",
+    "create_time": 1778949754,
+    "update_time": 1778949754,
+    "_id": "doc-73e0cbcd849b57ffe269eae6652ed887"
+  },
+  "doc-21bd45ee890b4bad3f3fa9157c2f9457": {
+    "content": "Phone number 15550000450 is registered to User U000450 since 2024-12-09T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949763,
+    "update_time": 1778949763,
+    "_id": "doc-21bd45ee890b4bad3f3fa9157c2f9457"
+  },
+  "doc-de084fe11cec763dd2c5d6f7d6634553": {
+    "content": "Phone number 15550000563 is registered to User U000063 since 2024-03-21T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949771,
+    "update_time": 1778949771,
+    "_id": "doc-de084fe11cec763dd2c5d6f7d6634553"
+  },
+  "doc-51b581cc5b78c600ee71827016d11d35": {
+    "content": "Phone number 15550000656 is registered to User U000156 since 2023-11-16T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949779,
+    "update_time": 1778949779,
+    "_id": "doc-51b581cc5b78c600ee71827016d11d35"
+  },
+  "doc-39df5c41b048701a55a81fc374c7925c": {
+    "content": "Phone number 15550000386 is registered to User U000386 since 2024-06-08T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949786,
+    "update_time": 1778949786,
+    "_id": "doc-39df5c41b048701a55a81fc374c7925c"
+  },
+  "doc-b1c2c4dfab30e94e69df204eeb0f9730": {
+    "content": "Phone number 15550000247 is registered to User U000247 since 2024-02-09T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949799,
+    "update_time": 1778949799,
+    "_id": "doc-b1c2c4dfab30e94e69df204eeb0f9730"
+  },
+  "doc-8cbed6a2c10344b7a17d77a1b213947f": {
+    "content": "Phone number 15550000243 is registered to User U000243 since 2024-02-29T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949807,
+    "update_time": 1778949807,
+    "_id": "doc-8cbed6a2c10344b7a17d77a1b213947f"
+  },
+  "doc-e94b1929e95267a95c97191c8f621bd5": {
+    "content": "Phone number 15550000027 is registered to User U000027 since 2024-09-20T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949814,
+    "update_time": 1778949814,
+    "_id": "doc-e94b1929e95267a95c97191c8f621bd5"
+  },
+  "doc-bbb2c2da15d37bd2150f4cdc213c7624": {
+    "content": "Phone number 15550000219 is registered to User U000219 since 2023-08-29T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949823,
+    "update_time": 1778949823,
+    "_id": "doc-bbb2c2da15d37bd2150f4cdc213c7624"
+  },
+  "doc-5492c9807cf89ade26cee726b5446a2f": {
+    "content": "Phone number 15550000561 is registered to User U000061 since 2023-12-15T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949830,
+    "update_time": 1778949830,
+    "_id": "doc-5492c9807cf89ade26cee726b5446a2f"
+  },
+  "doc-8983bd00ea65fffe6f32b35c9c08a3e0": {
+    "content": "Phone number 15550000957 is registered to User U000457 since 2024-02-01T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949838,
+    "update_time": 1778949838,
+    "_id": "doc-8983bd00ea65fffe6f32b35c9c08a3e0"
+  },
+  "doc-5c6ef7c3f3b1f1cdf6457b0f0075ce19": {
+    "content": "Phone number 15550000527 is registered to User U000027 since 2024-02-03T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949845,
+    "update_time": 1778949845,
+    "_id": "doc-5c6ef7c3f3b1f1cdf6457b0f0075ce19"
+  },
+  "doc-8e4ea8adf8f0119a391d6f6d3f0c826b": {
+    "content": "BTS Station BTS000028 is named Synthetic Tower 28, Harbor Grid 70 and is located at coordinates (37.797075, -122.215765).",
+    "file_path": "unknown_source",
+    "create_time": 1778949859,
+    "update_time": 1778949859,
+    "_id": "doc-8e4ea8adf8f0119a391d6f6d3f0c826b"
+  },
+  "doc-5fffbbd5a8d00e7a14de9c5a7c594dd2": {
+    "content": "Hardware device D000367 is Delta Max running iOS.",
+    "file_path": "unknown_source",
+    "create_time": 1778949870,
+    "update_time": 1778949870,
+    "_id": "doc-5fffbbd5a8d00e7a14de9c5a7c594dd2"
+  },
+  "doc-075f8e54d207f4a9d656bf0fae9441b2": {
+    "content": "Phone number 15550000574 is registered to User U000074 since 2024-04-30T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949877,
+    "update_time": 1778949877,
+    "_id": "doc-075f8e54d207f4a9d656bf0fae9441b2"
+  },
+  "doc-df3aa15f45ff7d53635b214bddad33eb": {
+    "content": "Hardware device D000242 is Falcon 8 running Android.",
+    "file_path": "unknown_source",
+    "create_time": 1778949886,
+    "update_time": 1778949886,
+    "_id": "doc-df3aa15f45ff7d53635b214bddad33eb"
+  },
+  "doc-fad2187c7f9c9a97652be33676ab3473": {
+    "content": "Phone number 15550000868 is registered to User U000368 since 2024-08-04T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949891,
+    "update_time": 1778949891,
+    "_id": "doc-fad2187c7f9c9a97652be33676ab3473"
+  },
+  "doc-bfed2d00f52b5c20292b1819445afe54": {
+    "content": "User U000334 is identified as Hana Sable-68 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778949898,
+    "update_time": 1778949898,
+    "_id": "doc-bfed2d00f52b5c20292b1819445afe54"
+  },
+  "doc-685f9390b190e34720b2cbaaa25fc0ab": {
+    "content": "User U000068 is identified as Galen Briar-70 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778949910,
+    "update_time": 1778949910,
+    "_id": "doc-685f9390b190e34720b2cbaaa25fc0ab"
+  },
+  "doc-5d8a2122ca918327bb01896897f46aea": {
+    "content": "User U000090 is identified as Tavi Mott-24 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778949918,
+    "update_time": 1778949918,
+    "_id": "doc-5d8a2122ca918327bb01896897f46aea"
+  },
+  "doc-6805b49194eafd1b63ebd766b376a4d2": {
+    "content": "User U000315 is identified as Faro Vale-53 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778949925,
+    "update_time": 1778949925,
+    "_id": "doc-6805b49194eafd1b63ebd766b376a4d2"
+  },
+  "doc-ee77ae20f901dabfa07c5cd22683d7e9": {
+    "content": "Phone number 15550000394 is registered to User U000394 since 2023-08-20T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949932,
+    "update_time": 1778949932,
+    "_id": "doc-ee77ae20f901dabfa07c5cd22683d7e9"
+  },
+  "doc-91b95bee5578f4a85c3e50d313577958": {
+    "content": "Hardware device D000361 is Delta Max.",
+    "file_path": "unknown_source",
+    "create_time": 1778949939,
+    "update_time": 1778949939,
+    "_id": "doc-91b95bee5578f4a85c3e50d313577958"
+  },
+  "doc-8b3f3b4c5f2e9d2240d25a664beed53d": {
+    "content": "Phone number 15550000160 is registered to User U000160 since 2024-05-30T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949942,
+    "update_time": 1778949942,
+    "_id": "doc-8b3f3b4c5f2e9d2240d25a664beed53d"
+  },
+  "doc-34cedf55a2c053eb0e6a3f6e31558b87": {
+    "content": "Phone number 15550000541 is registered to User U000041 since 2024-07-12T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949950,
+    "update_time": 1778949950,
+    "_id": "doc-34cedf55a2c053eb0e6a3f6e31558b87"
+  },
+  "doc-9471c36fc82f2195b657bd273b97274e": {
+    "content": "BTS Station BTS000193 is named Synthetic Tower 193, Ridge Grid 35 and is located at coordinates (37.84344, -122.246317).",
+    "file_path": "unknown_source",
+    "create_time": 1778949957,
+    "update_time": 1778949957,
+    "_id": "doc-9471c36fc82f2195b657bd273b97274e"
+  },
+  "doc-a904bcf023666fb0966cb32ac966832d": {
+    "content": "Phone number 15550000095 is registered to User U000095 since 2024-11-09T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949968,
+    "update_time": 1778949968,
+    "_id": "doc-a904bcf023666fb0966cb32ac966832d"
+  },
+  "doc-9895e2ced0c9ff77b328840609945705": {
+    "content": "Hardware device D000236 is Boreal S10 running KaiOS.",
+    "file_path": "unknown_source",
+    "create_time": 1778949977,
+    "update_time": 1778949977,
+    "_id": "doc-9895e2ced0c9ff77b328840609945705"
+  },
+  "doc-a3c4204039faa3405c186f139bb10d1c": {
+    "content": "User U000425 is identified as Hana Novi-51 with a risk level of medium.",
+    "file_path": "unknown_source",
+    "create_time": 1778949983,
+    "update_time": 1778949983,
+    "_id": "doc-a3c4204039faa3405c186f139bb10d1c"
+  },
+  "doc-6dc363f3cc8fd59f570d5d4f00d16878": {
+    "content": "User U000026 is identified as Kira Vale-85 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778949990,
+    "update_time": 1778949990,
+    "_id": "doc-6dc363f3cc8fd59f570d5d4f00d16878"
+  },
+  "doc-5af1a18d8129b4a98efd7e0d7fee8fe5": {
+    "content": "Phone number 15550000449 is registered to User U000449 since 2024-02-21T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778949997,
+    "update_time": 1778949997,
+    "_id": "doc-5af1a18d8129b4a98efd7e0d7fee8fe5"
+  },
+  "doc-81d8ac6e0740cda257a305756a207d3e": {
+    "content": "Phone number 15550000358 is registered to User U000358 since 2024-02-01T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778950004,
+    "update_time": 1778950004,
+    "_id": "doc-81d8ac6e0740cda257a305756a207d3e"
+  },
+  "doc-e696fe2de6b380bbb9bcb669d3f43ed1": {
+    "content": "Phone number 15550000258 is registered to User U000258 since 2024-11-19T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778950012,
+    "update_time": 1778950012,
+    "_id": "doc-e696fe2de6b380bbb9bcb669d3f43ed1"
+  },
+  "doc-391f72319c7ac0f2407be7a317c6f18c": {
+    "content": "Phone number 15550000950 is registered to User U000450 since 2024-11-07T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778950026,
+    "update_time": 1778950026,
+    "_id": "doc-391f72319c7ac0f2407be7a317c6f18c"
+  },
+  "doc-dc52f3f42922ce55548606a27d03b054": {
+    "content": "Phone number 15550000330 is registered to User U000330 since 2024-08-29T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778950036,
+    "update_time": 1778950036,
+    "_id": "doc-dc52f3f42922ce55548606a27d03b054"
+  },
+  "doc-5993abb9dfd7b9719bdaf296098ec5f1": {
+    "content": "Phone number 15550000676 is registered to User U000176 since 2024-01-11T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778950044,
+    "update_time": 1778950044,
+    "_id": "doc-5993abb9dfd7b9719bdaf296098ec5f1"
+  },
+  "doc-077b4de0aebf5606eb6647b7acb39bdd": {
+    "content": "Hardware device D000735 is Ember Lite.",
+    "file_path": "unknown_source",
+    "create_time": 1778950051,
+    "update_time": 1778950051,
+    "_id": "doc-077b4de0aebf5606eb6647b7acb39bdd"
+  },
+  "doc-36fe4cb050b2926055692a188736393a": {
+    "content": "Hardware device D000044 is Falcon 8 running KaiOS.",
+    "file_path": "unknown_source",
+    "create_time": 1778950054,
+    "update_time": 1778950054,
+    "_id": "doc-36fe4cb050b2926055692a188736393a"
+  },
+  "doc-72ea634ee2e1dff3943df6dcf581f834": {
+    "content": "Phone number 15550000356 is registered to User U000356 since 2024-08-26T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778950061,
+    "update_time": 1778950061,
+    "_id": "doc-72ea634ee2e1dff3943df6dcf581f834"
+  },
+  "doc-346d5e2a6bb6c66f1d2aadd206914d05": {
+    "content": "Hardware device D000324 is Boreal S11 running iOS.",
+    "file_path": "unknown_source",
+    "create_time": 1778950069,
+    "update_time": 1778950069,
+    "_id": "doc-346d5e2a6bb6c66f1d2aadd206914d05"
+  },
+  "doc-9159777a9f02ce26ae2bd9fc49b77623": {
+    "content": "Phone number 15550000784 is registered to User U000284 since 2024-02-03T00:00:00Z.",
+    "file_path": "unknown_source",
+    "create_time": 1778950078,
+    "update_time": 1778950078,
+    "_id": "doc-9159777a9f02ce26ae2bd9fc49b77623"
+  },
+  "doc-a7ea33265b09698ed1f8be7549939810": {
+    "content": "User U000422 is identified as Bren Keir-54 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778950086,
+    "update_time": 1778950086,
+    "_id": "doc-a7ea33265b09698ed1f8be7549939810"
+  },
+  "doc-1a8a594fd9c8a1feb7ae60930735b8eb": {
+    "content": "User U000137 is identified as Vera Talon-29 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778950093,
+    "update_time": 1778950093,
+    "_id": "doc-1a8a594fd9c8a1feb7ae60930735b8eb"
+  },
+  "doc-d71483106cf8a9f077f02d0151d7e261": {
+    "content": "User U000424 is identified as Zane Fenn-17 with a risk level of high.",
+    "file_path": "unknown_source",
+    "create_time": 1778950104,
+    "update_time": 1778950104,
+    "_id": "doc-d71483106cf8a9f077f02d0151d7e261"
+  },
+  "doc-be6827e2e44fd61591d7947fee2ae5fb": {
+    "content": "A sms communication (ID: C000430) was established from caller +15550000979 to callee +15550000509 starting at 2025-01-11T08:45:21Z. The interaction lasted for 697 seconds.",
+    "file_path": "unknown_source",
+    "create_time": 1778950111,
+    "update_time": 1778950111,
+    "_id": "doc-be6827e2e44fd61591d7947fee2ae5fb"
+  },
+  "doc-ec0983ae92229ab41020c14ee97b385a": {
+    "content": "Hardware device D000188 is Delta Max running Android.",
+    "file_path": "unknown_source",
+    "create_time": 1778950124,
+    "update_time": 1778950124,
+    "_id": "doc-ec0983ae92229ab41020c14ee97b385a"
+  },
+  "doc-a214a824d7f2771719c7c2ea74042cc1": {
+    "content": "User U000280 is identified as Kira Sable-69 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778950135,
+    "update_time": 1778950135,
+    "_id": "doc-a214a824d7f2771719c7c2ea74042cc1"
+  },
+  "doc-1eaff1dc81d78751076767cbc3c88843": {
+    "content": "User U000400 is identified as Wynn Rowe-50 with a risk level of low.",
+    "file_path": "unknown_source",
+    "create_time": 1778950149,
+    "update_time": 1778950149,
+    "_id": "doc-1eaff1dc81d78751076767cbc3c88843"
+  }
+}

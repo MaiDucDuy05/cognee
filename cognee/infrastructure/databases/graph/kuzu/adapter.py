@@ -1508,11 +1508,20 @@ class KuzuAdapter(GraphDBInterface):
             WHERE seed.id IN $node_ids{" AND ALL(rel IN r WHERE rel.relationship_name IN $edge_types)" if edge_types else ""}
             RETURN DISTINCT neighbor.id
             """
-            params = {"node_ids": node_ids}
-            if edge_types:
-                params["edge_types"] = edge_types
+            
+            # KuzuDB can crash or return None if the IN parameter list is too large.
+            # Chunk the node_ids into batches of 50 to be safe.
+            chunk_size = 50
+            neighbor_rows = []
+            for i in range(0, len(node_ids), chunk_size):
+                chunk_node_ids = node_ids[i:i + chunk_size]
+                params = {"node_ids": chunk_node_ids}
+                if edge_types:
+                    params["edge_types"] = edge_types
+                res = await self.query(path_query, params)
+                if res:
+                    neighbor_rows.extend(res)
 
-            neighbor_rows = await self.query(path_query, params)
             neighbor_ids = [row[0] for row in neighbor_rows if row[0]]
 
             # Combine seed nodes and neighbor nodes

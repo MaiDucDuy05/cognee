@@ -1,0 +1,252 @@
+[
+  {
+    "question": "Do users U000062 and U000152 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Yes, users U000062 and U000152 share the same hardware device D000537. This is supported by the following relationships: Entity user with phone number +15550000152 has relationship 'used_device' with Entity d000537 and Entity user with phone number +15550000062 has relationship 'used_device' with Entity d000537.",
+    "golden_answer": "Users U000062 and U000152 are linked by shared device D000537 used by +15550000062 and +15550000152."
+  },
+  {
+    "question": "Were users U000163 and U000333 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Yes, users U000163 and U000333 were co-located at a BTS within 30 minutes. Event IDs: le000055 and le000056.",
+    "golden_answer": "Users U000163 and U000333 were observed at BTS000071 within a 30-minute window."
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000342 and U000293 during the 30-day window?",
+    "answer": "The evidence showing frequent contact between users U000342 and U000293 includes multiple voice and SMS communications. Specifically, there are three voice calls (IDs: C000114, C000112, C000111, C000108, C000107) and three SMS messages (IDs: C000110, C000109, C000113) exchanged between them within the 30-day window.",
+    "golden_answer": "Users U000342 and U000293 have frequent reciprocal contact between +15550000342 and +15550000293."
+  },
+  {
+    "question": "Is there an indirect call chain from U000411 to U000191? Identify the intermediary and calls.",
+    "answer": "Yes, there is an indirect call chain from U000411 to U000191. The intermediary is U000158. The calls are C000579 (U000411 to U000158) and C000580 (U000158 to U000191).",
+    "golden_answer": "Indirect call chain detected: U000411 called U000158, then U000158 called U000191 within the same time window."
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000204 and U000480 during the 30-day window?",
+    "answer": "The evidence showing frequent contact between users U000204 and U000480 includes multiple voice and SMS communications between their registered phone numbers. Specifically, there are several call records (IDs: C000486, C000487, C000489, C000490, C000491) and SMS records (IDs: C000485, C000488, C000492) between the numbers +15550000704 (U000204) and +15550000480 (U000480). These interactions indicate a pattern of frequent communication within the 30-day window.",
+    "golden_answer": "Users U000204 and U000480 have frequent reciprocal contact between +15550000704 and +15550000480."
+  },
+  {
+    "question": "Were users U000351 and U000062 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Yes, users U000351 and U000062 were co-located at a BTS within 30 minutes. The event IDs for their connections are 2025-01-15T04:55:20Z (for U000351) and 2025-01-15T05:12:20Z (for U000062).",
+    "golden_answer": "Users U000351 and U000062 were observed at BTS000192 within a 30-minute window."
+  },
+  {
+    "question": "Were users U000128 and U000342 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Yes, users U000128 and U000342 were co-located at a BTS within 30 minutes. The location events for both users occurred at times 2025-01-30T15:21:07Z (Event ID: le000007) and 2025-01-30T15:27:07Z (Event ID: le000008), which are within a 6-minute window.",
+    "golden_answer": "Users U000128 and U000342 were observed at BTS000066 within a 30-minute window."
+  },
+  {
+    "question": "Do users U000176 and U000385 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Yes, users U000176 and U000385 share a device. Both users are associated with the hardware device D000411. This is indicated by the relationships: 'Entity +15550000176 has relationship 'identified_using' with Entity d000411' and 'Entity +15550000885 has relationship 'identified_using' with Entity d000411'. Additionally, both users have relationships indicating they used the same hardware device: 'Entity user with phone number +15550000176 has relationship 'used_device' with Entity d000411' and 'Entity user with phone number +15550000176 has relationship 'used_hardware_device' with Entity d000411'.",
+    "golden_answer": "Users U000176 and U000385 are linked by shared device D000411 used by +15550000176 and +15550000885."
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000109 and U000086 during the 30-day window?",
+    "answer": "The following evidence shows frequent contact between users U000109 and U000086 during the 30-day window:\n\n1. Multiple SMS communications between the users:\n   - SMS ID: C000179\n   - SMS ID: C000180\n   - SMS ID: C000182\n   - SMS ID: C000183\n   - SMS ID: C000184\n\n2. Multiple voice communications between the users:\n   - Voice ID: C000181\n   - Voice ID: C000185\n   - Voice ID: C000186\n\nThese communications indicate a pattern of frequent interaction between the two users.",
+    "golden_answer": "Users U000109 and U000086 have frequent reciprocal contact between +15550000109 and +15550000586."
+  },
+  {
+    "question": "Is there an indirect call chain from U000357 to U000330? Identify the intermediary and calls.",
+    "answer": "Yes, there is an indirect call chain from U000357 to U000330. The intermediary is U000443. The calls involved are C000567 (from +15550000357 to +15550000943) and C000568 (from +15550000943 to +15550000330).",
+    "golden_answer": "Indirect call chain detected: U000357 called U000443, then U000443 called U000330 within the same time window."
+  },
+  {
+    "question": "Does user U000447 show burner-phone contact with user U000500 or related numbers?",
+    "answer": "Yes, user U000447 shows burner-phone contact with user U000500. The phone number 15550000447 is registered to user U000447 and has called user U000500's phone number 15550000500 (Event ID: C000657). Additionally, there is a voice communication (ID: C000660) and SMS communication (ID: C000659) between these users.",
+    "golden_answer": "Short-lived phone +15550000447 contacted several related numbers, including U000500."
+  },
+  {
+    "question": "Were users U000274 and U000205 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Yes, users U000274 and U000205 were co-located at BTS station 'Synthetic Tower 67, Ridge Grid 10' at times 2025-01-20T04:25:40Z (Event ID: +15550000274) and 2025-01-20T04:54:40Z (Event ID: +15550000205), respectively, within a 30-minute window.",
+    "golden_answer": "Users U000274 and U000205 were observed at BTS000067 within a 30-minute window."
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000479 and U000009 during the 30-day window?",
+    "answer": "Multiple SMS and voice communications between users U000479 and U000009 are recorded, including SMS (C000430, C000432, C000429, C000433) and voice calls (C000435, C000434). These interactions occurred on various dates within the 30-day window.",
+    "golden_answer": "Users U000479 and U000009 have frequent reciprocal contact between +15550000979 and +15550000509."
+  },
+  {
+    "question": "Do users U000142 and U000102 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Based on the provided information, users U000142 and U000102 do not share a device or IMEI. Each user is associated with their own unique phone numbers and hardware devices. For example, user U000142 is associated with phone number +15550000642 and hardware device D000167, while user U000102 is associated with phone number +15550000602 and hardware device D000167 is also used by another user with phone number +15550000642. There is no indication that these users share the same device or IMEI.",
+    "golden_answer": "Users U000142 and U000102 are linked by shared device D000167 used by +15550000642 and +15550000602."
+  },
+  {
+    "question": "Were users U000014 and U000110 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Yes, users U000014 and U000110 were co-located at a BTS within 30 minutes. The location events le000017 and le000018 indicate that both users were connected to the same BTS station (Synthetic Tower 139, Market Grid 33) at times 2025-01-09T07:50:41Z and 2025-01-09T08:08:41Z, respectively, which are within a 30-minute window.",
+    "golden_answer": "Users U000014 and U000110 were observed at BTS000139 within a 30-minute window."
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000337 and U000460 during the 30-day window?",
+    "answer": "The evidence shows frequent contact between users U000337 and U000460 during the 30-day window. This is supported by multiple SMS communications (IDs: C000448, C000450, C000451, C000452, C000453, C000455) and a voice communication (ID: C000449, C000454) between the phone numbers 15550000337 and 15550000960, which are registered to users U000337 and U000460 respectively.",
+    "golden_answer": "Users U000337 and U000460 have frequent reciprocal contact between +15550000337 and +15550000960."
+  },
+  {
+    "question": "Were users U000418 and U000421 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Yes, users U000418 and U000421 were co-located at a BTS station within 30 minutes. The event IDs involved are le000024 for both users, indicating they were connected to the same BTS station 'synthetic tower 137, northgate grid 67' at times 2025-01-07T17:03:43Z and 2025-01-07T17:22:43Z, respectively.",
+    "golden_answer": "Users U000418 and U000421 were observed at BTS000137 within a 30-minute window."
+  },
+  {
+    "question": "Do users U000259 and U000145 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Based on the provided information, there is no direct indication that users U000259 and U000145 share a device or IMEI. The information provided only mentions that user U000259 has a registered phone number 15550000259 and user U000145 has registered phone numbers 15550000145 and 15550000645. There is no mention of a shared device or IMEI between these two users.",
+    "golden_answer": "Users U000259 and U000145 are linked by shared device D000434 used by +15550000259 and +15550000645."
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000162 and U000250 during the 30-day window?",
+    "answer": "Multiple communications between users U000162 and U000250 were recorded during the 30-day window. Specifically, there were three voice calls (IDs: C000046, C000048, C000052, C000053) and four SMS messages (IDs: C000047, C000049, C000050, C000051) exchanged between them. These interactions indicate frequent contact between the two users.",
+    "golden_answer": "Users U000162 and U000250 have frequent reciprocal contact between +15550000162 and +15550000250."
+  },
+  {
+    "question": "Were users U000494 and U000452 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Yes, users U000494 and U000452 were co-located at BTS Station BTS000035 (Synthetic Tower 35, Tech Park Grid 70) within 30 minutes. The event IDs are LE000085 and LE000086.",
+    "golden_answer": "Users U000494 and U000452 were observed at BTS000035 within a 30-minute window."
+  },
+  {
+    "question": "Were users U000413 and U000312 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Yes, users U000413 and U000312 were co-located at BTS Station Synthetic Tower 95, Ridge Grid 73 (BTS000095) within 30 minutes. The event IDs are le000079 for U000413 at 2025-01-13T12:41:41Z and le000080 for U000312 at 2025-01-13T12:50:41Z.",
+    "golden_answer": "Users U000413 and U000312 were observed at BTS000095 within a 30-minute window."
+  },
+  {
+    "question": "Is there an indirect call chain from U000196 to U000318? Identify the intermediary and calls.",
+    "answer": "Yes, there is an indirect call chain from U000196 to U000318. The intermediary is U000373. U000196 called U000373 (Call ID: C000543), and U000373 called U000318 (Call ID: C000544).",
+    "golden_answer": "Indirect call chain detected: U000196 called U000373, then U000373 called U000318 within the same time window."
+  },
+  {
+    "question": "Is there an indirect call chain from U000121 to U000407? Identify the intermediary and calls.",
+    "answer": "Yes, there is an indirect call chain from U000121 to U000407. The intermediary is U000138. U000121 called U000138 (Call ID: C000561), and U000138 called U000407 (Call ID: C000562).",
+    "golden_answer": "Indirect call chain detected: U000121 called U000138, then U000138 called U000407 within the same time window."
+  },
+  {
+    "question": "Were users U000339 and U000341 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Yes, users U000339 and U000341 were co-located at a BTS station within 30 minutes. The event IDs for their location events are le000019 and le000020.",
+    "golden_answer": "Users U000339 and U000341 were observed at BTS000022 within a 30-minute window."
+  },
+  {
+    "question": "Were users U000321 and U000302 co-located at a BTS within 30 minutes? Provide event IDs.",
+    "answer": "Yes, users U000321 and U000302 were co-located at a BTS within 30 minutes. Event IDs: le000003, le000004.",
+    "golden_answer": "Users U000321 and U000302 were observed at BTS000115 within a 30-minute window."
+  },
+  {
+    "question": "Does user U000133 show burner-phone contact with user U000274 or related numbers?",
+    "answer": "Yes, user U000133 (phone number 15550000633) has called user U000274 (phone number 15550000274) directly (Call ID: C000662). Additionally, there is an indirect call chain from U000133 to U000396 via U000274 (Call IDs: C000662, C000528).",
+    "golden_answer": "Short-lived phone +15550000633 contacted several related numbers, including U000274."
+  },
+  {
+    "question": "Do users U000249 and U000161 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Yes, users U000249 and U000161 share the same hardware device D000612. This is supported by the following relationships:\n\n1. Entity user u000249 has relationship 'identified_using' with Entity d000612.\n2. Entity +15550000161 has relationship 'identified_using' with Entity d000612.\n\nThis indicates that both users are associated with the same hardware device D000612.",
+    "golden_answer": "Users U000249 and U000161 are linked by shared device D000612 used by +15550000249 and +15550000161."
+  },
+  {
+    "question": "Is there an indirect call chain from U000039 to U000427? Identify the intermediary and calls.",
+    "answer": "Yes, there is an indirect call chain from U000039 to U000427. The intermediary is U000475. U000039 called U000475 (Call ID: C000649), and U000475 called U000427 (Call ID: C000559).",
+    "golden_answer": "Indirect call chain detected: U000039 called U000475, then U000475 called U000427 within the same time window."
+  },
+  {
+    "question": "Is there an indirect call chain from U000322 to U000499? Identify the intermediary and calls.",
+    "answer": "Yes, there is an indirect call chain from U000322 to U000499. The intermediary is U000340. The call from U000322 to U000340 is C000537, and the call from U000340 to U000499 is C000538.",
+    "golden_answer": "Indirect call chain detected: U000322 called U000340, then U000340 called U000499 within the same time window."
+  },
+  {
+    "question": "Is there an indirect call chain from U000303 to U000396? Identify the intermediary and calls.",
+    "answer": "Yes, there is an indirect call chain from U000303 to U000396. The intermediary is U000274. U000303 called U000274 (Call ID: C000527), and U000274 called U000396 (Call ID: C000528).",
+    "golden_answer": "Indirect call chain detected: U000303 called U000274, then U000274 called U000396 within the same time window."
+  },
+  {
+    "question": "Do users U000309 and U000386 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Based on the provided information, there is no direct indication that users U000309 and U000386 share a device or IMEI. The data shows that U000309 is associated with phone number 15550000809 and possibly device D000492, while U000386 is associated with phone numbers 15550000386 and 15550000886, and possibly device D000492 as well. However, there is no explicit statement that these users share the same hardware device or IMEI.",
+    "golden_answer": "Users U000309 and U000386 are linked by shared device D000492 used by +15550000309 and +15550000886."
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000486 and U000476 during the 30-day window?",
+    "answer": "The evidence shows that there were multiple voice and SMS communications between users U000486 and U000476 during the 30-day window. Specifically, there were three voice communications (IDs: C000094, C000096, C000100) and three SMS communications (IDs: C000093, C000095, C000099) between these users.",
+    "golden_answer": "Users U000486 and U000476 have frequent reciprocal contact between +15550000486 and +15550000976."
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000113 and U000225 during the 30-day window?",
+    "answer": "The evidence showing frequent contact between users U000113 and U000225 includes multiple voice communications (IDs: C000247, C000249, C000251, C000252, C000253) and SMS communications (IDs: C000248, C000250) between their phone numbers +15550000113 and +15550000225 within the 30-day window.",
+    "golden_answer": "Users U000113 and U000225 have frequent reciprocal contact between +15550000113 and +15550000225."
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000301 and U000408 during the 30-day window?",
+    "answer": "The evidence showing frequent contact between users U000301 and U000408 includes multiple voice and SMS communications. Specifically, there are four voice calls (IDs: C000461, C000463, C000465, C000467, C000468) and three SMS messages (IDs: C000462, C000464, C000466) exchanged between the phone numbers associated with these users within the 30-day window.",
+    "golden_answer": "Users U000301 and U000408 have frequent reciprocal contact between +15550000801 and +15550000908."
+  },
+  {
+    "question": "Does user U000039 show burner-phone contact with user U000031 or related numbers?",
+    "answer": "Yes, user U000039 (phone number 15550000539) has called user U000031 (phone number 15550000531) directly (call ID: C000647). Additionally, user U000039 has called other numbers that may be related to user U000031, such as 15550000975 (call ID: C000559) and 15550000687 (call ID: C000651).",
+    "golden_answer": "Short-lived phone +15550000039 contacted several related numbers, including U000031."
+  },
+  {
+    "question": "Did any phone for user U000488 change devices over time? Cite SIM-device usage evidence.",
+    "answer": "Yes, the phone for user U000488 changed devices over time. The user was identified using hardware device D000488 and later using hardware device D000179.",
+    "golden_answer": "Phone +15550000488 for U000488 moved from D000488 to D000179 after 2025-01-04T04:10:40Z."
+  },
+  {
+    "question": "Do users U000166 and U000199 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Based on the provided data, users U000166 and U000199 do not share a device or IMEI. The hardware device associated with U000166 is D000523, while U000199 is associated with the same hardware device D000523. However, this does not indicate that they share the device, as it could be that U000199 is using the device associated with U000166 for some reason. There is no direct indication that they share the same device or IMEI.",
+    "golden_answer": "Users U000166 and U000199 are linked by shared device D000523 used by +15550000666 and +15550000199."
+  },
+  {
+    "question": "Does user U000210 show burner-phone contact with user U000329 or related numbers?",
+    "answer": "Yes, user U000210 has direct contact with user U000329 through multiple communications. There are SMS and voice calls between them, including a voice call (ID: C000602) from +15550000210 to +15550000329.",
+    "golden_answer": "Short-lived phone +15550000210 contacted several related numbers, including U000329."
+  },
+  {
+    "question": "Do users U000283 and U000245 share a device or IMEI? Cite the supporting usage records.",
+    "answer": "Yes, users U000283 and U000245 share the same hardware device D000323. This is supported by the following relationships: Entity +15550000245 has relationship 'used_device' with Entity hardware device d000323 and Entity +15550000783 has relationship 'identified_using' with Entity hardware device d000323. Additionally, Entity user with phone number +15550000245 has relationship 'used_device' with Entity hardware device d000323.",
+    "golden_answer": "Users U000283 and U000245 are linked by shared device D000323 used by +15550000783 and +15550000245."
+  },
+  {
+    "question": "Which evidence shows frequent contact between users U000110 and U000054 during the 30-day window?",
+    "answer": "The evidence shows frequent contact between users U000110 and U000054 during the 30-day window through multiple call and SMS communications. Specifically, there are several instances of SMS and voice communications between the phone numbers associated with these users. For example, there are SMS communications with IDs C000356, C000357, C000359, and C000363, as well as voice communications with IDs C000358, C000360, and C000361. These communications indicate a pattern of interaction between the two users.",
+    "golden_answer": "Users U000110 and U000054 have frequent reciprocal contact between +15550000610 and +15550000554."
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000489 and U000328?",
+    "answer": "There is no direct evidence of an investigation relationship between users U000489 and U000328. The provided information only shows their respective phone numbers and registration dates.",
+    "golden_answer": "No relationship found or insufficient evidence in the provided records."
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000310 and U000065?",
+    "answer": "There is no direct evidence of an investigation relationship between users U000310 and U000065. However, there is a call chain between them through other users, which could indicate some level of interaction or investigation.",
+    "golden_answer": "No relationship found or insufficient evidence in the provided records."
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000372 and U000248?",
+    "answer": "Based on the provided data, there is no direct evidence of an investigation relationship between users U000372 and U000248. The data only shows that both users have registered phone numbers and are associated with specific hardware devices, but there is no indication of any interaction or investigation between them.",
+    "golden_answer": "No relationship found or insufficient evidence in the provided records."
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000193 and U000490?",
+    "answer": "Based on the provided information, there is no direct evidence of an investigation relationship between users U000193 and U000490. The data only shows their respective phone numbers and registration dates, but no indication of any interaction or investigation between them.",
+    "golden_answer": "No relationship found or insufficient evidence in the provided records."
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000169 and U000162?",
+    "answer": "Based on the provided data, there is no direct evidence of an investigation relationship between users U000169 and U000162. The data only shows that both users have registered phone numbers and have made or received calls to the same number (+15550000250), but there is no indication of any investigative activity or connection between these two users.",
+    "golden_answer": "No relationship found or insufficient evidence in the provided records."
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000421 and U000367?",
+    "answer": "Based on the provided data, there is no direct evidence of an investigation relationship between users U000421 and U000367. The information available only shows their respective phone numbers and registration dates, but no indication of any interaction or investigation between them.",
+    "golden_answer": "No relationship found or insufficient evidence in the provided records."
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000229 and U000380?",
+    "answer": "There is no direct evidence of an investigation relationship between users U000229 and U000380. The provided information only shows that both users have registered phone numbers and are associated with specific hardware devices.",
+    "golden_answer": "No relationship found or insufficient evidence in the provided records."
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000019 and U000113?",
+    "answer": "There is no direct evidence of an investigation relationship between users U000019 and U000113. However, there are multiple instances of communication between the phone numbers associated with these users, which could indicate some level of interaction or relationship.",
+    "golden_answer": "No relationship found or insufficient evidence in the provided records."
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000309 and U000490?",
+    "answer": "Based on the provided information, there is no direct evidence of an investigation relationship between users U000309 and U000490. The data only shows their registered phone numbers and some hardware device associations, but no indication of any investigative activity or connection between these two users.",
+    "golden_answer": "No relationship found or insufficient evidence in the provided records."
+  },
+  {
+    "question": "Is there strong evidence of an investigation relationship between users U000429 and U000486?",
+    "answer": "Yes, there is strong evidence of an investigation relationship between users U000429 and U000486. The evidence includes multiple voice and SMS communications between their phone numbers (+15550000976 and +15550000486), indicating frequent interaction. Additionally, both users are associated with specific hardware devices (D000167 and D000488), suggesting they may be using different devices but maintaining contact. The registration dates and phone number associations further support the existence of a relationship between these users.",
+    "golden_answer": "No relationship found or insufficient evidence in the provided records."
+  }
+]

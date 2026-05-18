@@ -30,6 +30,8 @@ class GraphSummaryCompletionRetriever(GraphCompletionRetriever):
         triplet_distance_penalty: Optional[float] = 6.5,
         feedback_influence: float = 0.0,
         session_id: Optional[str] = None,
+        neighborhood_depth: Optional[int] = None,
+        neighborhood_seed_top_k: Optional[int] = 10,
     ):
         """Initialize retriever with default prompt paths and search parameters."""
         super().__init__(
@@ -44,6 +46,8 @@ class GraphSummaryCompletionRetriever(GraphCompletionRetriever):
             triplet_distance_penalty=triplet_distance_penalty,
             feedback_influence=feedback_influence,
             session_id=session_id,
+            neighborhood_depth=neighborhood_depth,
+            neighborhood_seed_top_k=neighborhood_seed_top_k,
         )
         self.summarize_prompt_path = summarize_prompt_path
 

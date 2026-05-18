@@ -1,0 +1,1396 @@
+{
+  "doc-0206bb3ed769f7e7d28468558ce299c3": {
+    "entity_names": [
+      "C000093",
+      "C000651",
+      "+15550000841",
+      "SMS Communication C000250",
+      "2025-01-04T17:56:41Z",
+      "+15550000979",
+      "+15550000333",
+      "+15550000249",
+      "+15550000683",
+      "SDU001735",
+      "2025-01-05T04:07:29Z",
+      "Phone +15550000418",
+      "C000455",
+      "+15550000480",
+      "402",
+      "SDU001780",
+      "BTS000071",
+      "771 seconds",
+      "2025-01-20T20:29:07Z",
+      "272 seconds",
+      "D000537",
+      "2025-01-12T06:36:15Z",
+      "+15550000128",
+      "+15550000921",
+      "-79 dBm",
+      "563",
+      "LE000020",
+      "2025-01-06T05:42:48Z",
+      "2025-01-20T17:01:18Z",
+      "2025-01-02T19:38:45Z",
+      "BTS000115",
+      "2025-01-19T09:33:01Z",
+      "2025-01-26T11:21:46Z",
+      "D000488",
+      "C000429",
+      "+15550000554",
+      "+15550000952",
+      "+15550000633",
+      "2025-01-05T07:41:48Z",
+      "+15550000199",
+      "-62 dBm",
+      "878",
+      "400 seconds",
+      "C000099",
+      "SMS Communication C000184",
+      "+15550000342",
+      "+15550000109",
+      "594 seconds",
+      "LE000080",
+      "2025-01-09T10:30:21Z",
+      "+15550000645",
+      "SMS Communication C000664",
+      "LE000012",
+      "+15550000158",
+      "2025-01-05T08:43:41Z",
+      "C000561",
+      "+15550000943",
+      "+15550000586",
+      "423",
+      "+15550000447",
+      "D000163",
+      "827",
+      "Voice Communication C000537",
+      "BTS000067",
+      "SMS Communication C000603",
+      "C000363",
+      "User +15550000666",
+      "2025-01-11T08:45:21Z",
+      "SMS Communication C000648",
+      "+15550000500",
+      "C000485",
+      "C000432",
+      "D000121",
+      "298",
+      "D000051",
+      "C000358",
+      "C000559",
+      "Voice Communication C000435",
+      "LE000008",
+      "+15550000822",
+      "+15550000245",
+      "LE000011",
+      "C000359",
+      "C000109",
+      "+15550000330",
+      "2025-01-30T15:27:07Z",
+      "+15550000176",
+      "+15550000896",
+      "650 seconds",
+      "2025-01-05T19:09:58Z",
+      "2025-01-20T16:29:18Z",
+      "+15550000238",
+      "+15550000999",
+      "D000110",
+      "D000042",
+      "Voice Communication C000360",
+      "2025-01-20T04:25:40Z",
+      "C000097",
+      "+15550000250",
+      "2025-01-05T17:55:58Z",
+      "2025-01-18T11:43:20Z",
+      "User +15550000885",
+      "D000562",
+      "+15550000927",
+      "2025-01-12T16:24:12Z",
+      "435 seconds",
+      "D000413",
+      "C000180",
+      "C000560",
+      "+15550000152",
+      "-60 dBm",
+      "2025-01-14T09:49:12Z",
+      "+15550000293",
+      "LE000055",
+      "899 seconds",
+      "SMS Communication C000658",
+      "2025-01-13T18:23:12Z",
+      "2025-01-06T00:01:58Z",
+      "91 seconds",
+      "2025-01-10T22:32:21Z",
+      "+15550000509",
+      "2025-01-11T06:08:49Z",
+      "41 seconds",
+      "882 seconds",
+      "2025-01-16T08:27:22Z",
+      "8 seconds",
+      "627 seconds",
+      "SDU001736",
+      "C000185",
+      "+15550000801",
+      "C000248",
+      "D000514",
+      "731 seconds",
+      "+15550000339",
+      "+15550000318",
+      "D000167",
+      "User +15550000642",
+      "C000604",
+      "BTS000192",
+      "2025-01-04T13:40:29Z",
+      "+15550000785",
+      "+15550000886",
+      "+15550000840",
+      "2025-01-15T16:29:07Z",
+      "2025-01-13T12:50:41Z",
+      "2025-01-02T08:55:09Z",
+      "377",
+      "C000568",
+      "D000434",
+      "D000302",
+      "SDU001752",
+      "2025-01-10T16:22:49Z",
+      "LE000045",
+      "+15550000565",
+      "D000323",
+      "105 seconds",
+      "2025-01-09T00:01:23Z",
+      "SDU001748",
+      "-77 dBm",
+      "2025-01-02T14:17:45Z",
+      "+15550000337",
+      "D000523",
+      "2025-01-11T10:28:15Z",
+      "Voice Communication C000247",
+      "D000179",
+      "+15550000514",
+      "C000605",
+      "C000179",
+      "+15550000162",
+      "2025-01-14T20:42:25Z",
+      "C000579",
+      "268",
+      "2025-01-11T19:35:27Z",
+      "+15550000361",
+      "C000094",
+      "+15550000704",
+      "2025-01-13T12:41:41Z",
+      "+15550000062",
+      "663 seconds",
+      "C000251",
+      "BTS000137",
+      "LE000086",
+      "C000486",
+      "2025-01-04T13:32:48Z",
+      "160 seconds",
+      "2025-01-05T02:37:41Z",
+      "Phone +15550000994",
+      "D000012",
+      "763",
+      "C000662",
+      "+15550000848",
+      "C000461",
+      "+15550000210",
+      "+15550000191",
+      "User +15550000161",
+      "C000053",
+      "+15550000562",
+      "C000428",
+      "2025-01-02T09:12:09Z",
+      "671 seconds",
+      "+15550000110",
+      "SDU001833",
+      "+15550000321",
+      "D000411",
+      "C000051",
+      "+15550000803",
+      "+15550000283",
+      "C000650",
+      "SDU001765",
+      "2025-01-14T05:33:01Z",
+      "C000050",
+      "C000465",
+      "Voice Communication C000046",
+      "-78 dBm",
+      "+15550000329",
+      "+15550000610",
+      "120 seconds",
+      "+15550000272",
+      "C000491",
+      "316 seconds",
+      "SDU001812",
+      "206 seconds",
+      "C000602",
+      "2025-01-20T16:42:25Z",
+      "677 seconds",
+      "LE000018",
+      "2025-01-18T00:09:21Z",
+      "2025-01-04T12:32:48Z",
+      "2025-01-09T08:08:41Z",
+      "2025-01-12T12:15:02Z",
+      "C000489",
+      "+15550000687",
+      "C000113",
+      "2025-01-08T00:19:26Z",
+      "+15550000842",
+      "C000434",
+      "2025-01-10T14:20:21Z",
+      "2025-01-12T11:27:02Z",
+      "BTS000066",
+      "+15550000413",
+      "C000606",
+      "SDU001731",
+      "+15550000532",
+      "LE000003",
+      "2025-01-02T21:51:45Z",
+      "506",
+      "+15550000357",
+      "BTS000139",
+      "+15550000163",
+      "BTS000095",
+      "BTS000022",
+      "2025-01-12T02:18:27Z",
+      "D000128",
+      "D000321",
+      "BTS000035",
+      "+15550000259",
+      "+15550000908",
+      "+15550000907",
+      "-58 dBm",
+      "-64 dBm",
+      "+15550000783",
+      "+15550000486",
+      "2025-01-12T11:57:15Z",
+      "SDU001733",
+      "SMS Communication C000606",
+      "+15550000774",
+      "+15550000812",
+      "+15550000138",
+      "+15550000225",
+      "LE000046",
+      "LE000024",
+      "2025-01-06T17:48:58Z",
+      "28 seconds",
+      "+15550000975",
+      "+15550000411",
+      "-82",
+      "+15550000274",
+      "898 seconds",
+      "499 seconds",
+      "2025-01-20T17:49:18Z",
+      "2025-01-19T16:59:42Z",
+      "2025-01-20T04:54:40Z",
+      "2025-01-18T17:43:20Z",
+      "SDU001734",
+      "2025-01-24T13:43:20Z",
+      "LE000017",
+      "+15550000602",
+      "2025-01-10T11:54:15Z",
+      "C000098",
+      "D000612",
+      "C000466",
+      "+15550000531",
+      "LE000056",
+      "+15550000488",
+      "+15550000621",
+      "836",
+      "C000052",
+      "C000431",
+      "2025-01-02T15:58:45Z",
+      "77 seconds",
+      "C000543",
+      "609 seconds",
+      "2025-01-03T02:22:29Z",
+      "2025-01-05T02:51:41Z",
+      "D000492",
+      "D000205",
+      "2025-01-23T15:43:20Z",
+      "User +15550000488",
+      "2025-01-11T01:35:15Z",
+      "C000182",
+      "2025-01-05T02:38:26Z",
+      "+15550000121",
+      "+15550000873",
+      "LE000079",
+      "00162",
+      "2025-01-23T04:09:21Z",
+      "SDU001751",
+      "+15550000696",
+      "D000152",
+      "-69",
+      "2025-01-11T05:38:03Z",
+      "+15550000442",
+      "D000339",
+      "D000041",
+      "D000333",
+      "+15550000960",
+      "LE000004",
+      "-59 dBm",
+      "2025-01-29T13:40:07Z",
+      "C000049",
+      "D000274",
+      "+15550000976",
+      "C000047",
+      "+15550000309",
+      "2025-01-07T23:37:26Z",
+      "SDU001811",
+      "LE000007",
+      "+15550000156",
+      "C000114",
+      "+15550000817",
+      "+15550000205",
+      "User +15550000062",
+      "LE000019",
+      "+15550000851",
+      "523 seconds",
+      "140 seconds",
+      "C000567",
+      "C000663",
+      "697",
+      "+15550000039",
+      "2025-01-15T11:38:58Z",
+      "Voice Communication C000528",
+      "C000467",
+      "+15550000302",
+      "874 seconds",
+      "2025-01-22T17:31:58Z",
+      "2025-01-21T07:38:58Z",
+      "C000100",
+      "Voice Communication C000666",
+      "+15550000113",
+      "175 seconds"
+    ],
+    "count": 361,
+    "create_time": 1778907463,
+    "update_time": 1778907463,
+    "_id": "doc-0206bb3ed769f7e7d28468558ce299c3"
+  },
+  "doc-05117c4a709458ac74cc524954e1c538": {
+    "entity_names": [
+      "Hardware Device",
+      "iOS",
+      "D000185",
+      "Delta One"
+    ],
+    "count": 4,
+    "create_time": 1778949485,
+    "update_time": 1778949485,
+    "_id": "doc-05117c4a709458ac74cc524954e1c538"
+  },
+  "doc-e160b1b7bc3cec5b9f58e11481d3e9ff": {
+    "entity_names": [
+      "C000606",
+      "+15550000210",
+      "Sms Communication",
+      "+15550000283",
+      "81 Seconds",
+      "2025-01-08T00:05:26Z",
+      "Caller",
+      "Callee"
+    ],
+    "count": 8,
+    "create_time": 1778949498,
+    "update_time": 1778949498,
+    "_id": "doc-e160b1b7bc3cec5b9f58e11481d3e9ff"
+  },
+  "doc-d16a0cebb3c2313f9b681be6f1675776": {
+    "entity_names": [
+      "User U000221",
+      "Risk Level",
+      "Cala Voss-81"
+    ],
+    "count": 3,
+    "create_time": 1778949504,
+    "update_time": 1778949504,
+    "_id": "doc-d16a0cebb3c2313f9b681be6f1675776"
+  },
+  "doc-c55284d1967ac8db79da8baf7f2b634e": {
+    "entity_names": [
+      "Kira Voss-11",
+      "Risk Level",
+      "User U000347"
+    ],
+    "count": 3,
+    "create_time": 1778949509,
+    "update_time": 1778949509,
+    "_id": "doc-c55284d1967ac8db79da8baf7f2b634e"
+  },
+  "doc-ead3ed8091df34daf1609b1c49c5074f": {
+    "entity_names": [
+      "User U000144",
+      "Phone Number",
+      "2024-04-19T00:00:00Z",
+      "15550000144"
+    ],
+    "count": 4,
+    "create_time": 1778949516,
+    "update_time": 1778949516,
+    "_id": "doc-ead3ed8091df34daf1609b1c49c5074f"
+  },
+  "doc-1fd63c7e8badbdc488ff89b0ec6f5cd2": {
+    "entity_names": [
+      "Phone Number",
+      "15550000573",
+      "User U000073",
+      "2024-07-07T00:00:00Z"
+    ],
+    "count": 4,
+    "create_time": 1778949524,
+    "update_time": 1778949524,
+    "_id": "doc-1fd63c7e8badbdc488ff89b0ec6f5cd2"
+  },
+  "doc-8487b222baad39910e4cfe6b63d50010": {
+    "entity_names": [
+      "2024-01-28T00:00:00Z",
+      "User U000232",
+      "Phone Number",
+      "15550000732"
+    ],
+    "count": 4,
+    "create_time": 1778949531,
+    "update_time": 1778949531,
+    "_id": "doc-8487b222baad39910e4cfe6b63d50010"
+  },
+  "doc-35a4ba2ef2bd7b4bdd3405629ecdc018": {
+    "entity_names": [
+      "Medium",
+      "User U000343",
+      "Elin Rowe-17",
+      "Risk Level"
+    ],
+    "count": 4,
+    "create_time": 1778949537,
+    "update_time": 1778949537,
+    "_id": "doc-35a4ba2ef2bd7b4bdd3405629ecdc018"
+  },
+  "doc-743bcbfded3a354b6c735d097fd4e4d5": {
+    "entity_names": [
+      "User U000183",
+      "Risk Level",
+      "Hana Fenn-53",
+      "Low"
+    ],
+    "count": 4,
+    "create_time": 1778949543,
+    "update_time": 1778949543,
+    "_id": "doc-743bcbfded3a354b6c735d097fd4e4d5"
+  },
+  "doc-539b82b22590326b4bb8623361c46e95": {
+    "entity_names": [
+      "Ember Pro",
+      "KaiOS",
+      "Hardware Device",
+      "D000306"
+    ],
+    "count": 4,
+    "create_time": 1778949549,
+    "update_time": 1778949549,
+    "_id": "doc-539b82b22590326b4bb8623361c46e95"
+  },
+  "doc-e81c2112b2d9fac6ff0d5c13b82afccd": {
+    "entity_names": [
+      "Sms Communication",
+      "2025-01-01T10:43:45Z",
+      "736 Seconds",
+      "+15550000960",
+      "Caller",
+      "C000448",
+      "+15550000337",
+      "Callee"
+    ],
+    "count": 8,
+    "create_time": 1778949562,
+    "update_time": 1778949562,
+    "_id": "doc-e81c2112b2d9fac6ff0d5c13b82afccd"
+  },
+  "doc-a7b7f9521d3cda7687de7104e1141925": {
+    "entity_names": [
+      "Aster X2",
+      "Android",
+      "D000045"
+    ],
+    "count": 3,
+    "create_time": 1778949567,
+    "update_time": 1778949567,
+    "_id": "doc-a7b7f9521d3cda7687de7104e1141925"
+  },
+  "doc-23e4742ea43df0e87b3cc64f08d33579": {
+    "entity_names": [
+      "Hardware Device",
+      "KaiOS",
+      "D000309",
+      "Ember Lite"
+    ],
+    "count": 4,
+    "create_time": 1778949572,
+    "update_time": 1778949572,
+    "_id": "doc-23e4742ea43df0e87b3cc64f08d33579"
+  },
+  "doc-403f441d1b5c84381912f8641286f88e": {
+    "entity_names": [
+      "Synthetic Tower 116",
+      "Bts Station Bts000116",
+      "Northgate Grid 15",
+      "Coordinates (37.836171, -122.541334)",
+      "BTS",
+      "BTS Station Bts000116"
+    ],
+    "count": 6,
+    "create_time": 1778949582,
+    "update_time": 1778949582,
+    "_id": "doc-403f441d1b5c84381912f8641286f88e"
+  },
+  "doc-140e68fc4e5c25c3a9c6c92b827724cf": {
+    "entity_names": [
+      "Android",
+      "Boreal S10",
+      "D000568"
+    ],
+    "count": 3,
+    "create_time": 1778949588,
+    "update_time": 1778949588,
+    "_id": "doc-140e68fc4e5c25c3a9c6c92b827724cf"
+  },
+  "doc-0957f61ae2a04bc1989e57194467b5c0": {
+    "entity_names": [
+      "15550000534",
+      "2023-12-27T00:00:00Z",
+      "User U000034",
+      "Phone Number"
+    ],
+    "count": 4,
+    "create_time": 1778949596,
+    "update_time": 1778949596,
+    "_id": "doc-0957f61ae2a04bc1989e57194467b5c0"
+  },
+  "doc-2f83f9a6ab5457457c4ae079d424d5a0": {
+    "entity_names": [
+      "D000394",
+      "KaiOS",
+      "Delta Max",
+      "Hardware Device"
+    ],
+    "count": 4,
+    "create_time": 1778949603,
+    "update_time": 1778949603,
+    "_id": "doc-2f83f9a6ab5457457c4ae079d424d5a0"
+  },
+  "doc-d0b70b5685446721b1c36f371f76bd7d": {
+    "entity_names": [
+      "Tavi Dane-82",
+      "U000274",
+      "Risk Level",
+      "Low"
+    ],
+    "count": 4,
+    "create_time": 1778949609,
+    "update_time": 1778949609,
+    "_id": "doc-d0b70b5685446721b1c36f371f76bd7d"
+  },
+  "doc-a0058f8161688ac574c21d32dec68bbc": {
+    "entity_names": [
+      "Ember Pro",
+      "D000271",
+      "Android",
+      "Hardware Device"
+    ],
+    "count": 4,
+    "create_time": 1778949615,
+    "update_time": 1778949615,
+    "_id": "doc-a0058f8161688ac574c21d32dec68bbc"
+  },
+  "doc-11c0c9ba6eef1d1fa54b086a24664165": {
+    "entity_names": [
+      "2024-09-14T00:00:00Z",
+      "User U000006",
+      "15550000006"
+    ],
+    "count": 3,
+    "create_time": 1778949621,
+    "update_time": 1778949621,
+    "_id": "doc-11c0c9ba6eef1d1fa54b086a24664165"
+  },
+  "doc-7860d478be4612d24814ab0fce22ed39": {
+    "entity_names": [
+      "15550000177",
+      "Phone Number",
+      "2023-12-14T00:00:00Z",
+      "User U000177"
+    ],
+    "count": 4,
+    "create_time": 1778949630,
+    "update_time": 1778949630,
+    "_id": "doc-7860d478be4612d24814ab0fce22ed39"
+  },
+  "doc-b09121be1b07ccc5db1dd40983f7dbcb": {
+    "entity_names": [
+      "Hardware Device",
+      "Android",
+      "Aster X2",
+      "D000194"
+    ],
+    "count": 4,
+    "create_time": 1778949635,
+    "update_time": 1778949635,
+    "_id": "doc-b09121be1b07ccc5db1dd40983f7dbcb"
+  },
+  "doc-14aea97e746d7b86d6583fe59d1c85d9": {
+    "entity_names": [
+      "Registration",
+      "User U000351",
+      "2024-06-27T00:00:00Z",
+      "15550000851"
+    ],
+    "count": 4,
+    "create_time": 1778949644,
+    "update_time": 1778949644,
+    "_id": "doc-14aea97e746d7b86d6583fe59d1c85d9"
+  },
+  "doc-85bd89948b677507a0dea0b72986ef82": {
+    "entity_names": [
+      "Phone Number",
+      "15550000669",
+      "2024-03-02T00:00:00Z",
+      "User U000169"
+    ],
+    "count": 4,
+    "create_time": 1778949652,
+    "update_time": 1778949652,
+    "_id": "doc-85bd89948b677507a0dea0b72986ef82"
+  },
+  "doc-158962d15c98a15ab7b7ab5d57be714b": {
+    "entity_names": [
+      "Android",
+      "Boreal S11",
+      "D000789"
+    ],
+    "count": 3,
+    "create_time": 1778949657,
+    "update_time": 1778949657,
+    "_id": "doc-158962d15c98a15ab7b7ab5d57be714b"
+  },
+  "doc-a3b085ad7b48817354292d7d7f77e449": {
+    "entity_names": [
+      "15550000466",
+      "User U000466",
+      "Phone Number",
+      "2024-09-21T00:00:00Z"
+    ],
+    "count": 4,
+    "create_time": 1778949665,
+    "update_time": 1778949665,
+    "_id": "doc-a3b085ad7b48817354292d7d7f77e449"
+  },
+  "doc-35904c42390b01c487853e3ebebe3fe0": {
+    "entity_names": [
+      "Delta Max",
+      "D000535"
+    ],
+    "count": 2,
+    "create_time": 1778949668,
+    "update_time": 1778949668,
+    "_id": "doc-35904c42390b01c487853e3ebebe3fe0"
+  },
+  "doc-d304600f528cc2d31526a4db6008b625": {
+    "entity_names": [
+      "Phone Number",
+      "User U000020",
+      "2024-08-07T00:00:00Z",
+      "15550000020"
+    ],
+    "count": 4,
+    "create_time": 1778949680,
+    "update_time": 1778949680,
+    "_id": "doc-d304600f528cc2d31526a4db6008b625"
+  },
+  "doc-ac5d4490f35e1d5944ec467e86bc48f4": {
+    "entity_names": [
+      "Hardware Device",
+      "D000428",
+      "iOS",
+      "Ember Pro"
+    ],
+    "count": 4,
+    "create_time": 1778949686,
+    "update_time": 1778949686,
+    "_id": "doc-ac5d4490f35e1d5944ec467e86bc48f4"
+  },
+  "doc-d7fa326519a8537985b5ce05b00bec7b": {
+    "entity_names": [
+      "Android",
+      "D000527",
+      "Delta Max"
+    ],
+    "count": 3,
+    "create_time": 1778949690,
+    "update_time": 1778949690,
+    "_id": "doc-d7fa326519a8537985b5ce05b00bec7b"
+  },
+  "doc-49dbcbdcf40979aaf5289fffced5009c": {
+    "entity_names": [
+      "Pia Mott-62",
+      "User U000168",
+      "Risk Level"
+    ],
+    "count": 3,
+    "create_time": 1778949695,
+    "update_time": 1778949695,
+    "_id": "doc-49dbcbdcf40979aaf5289fffced5009c"
+  },
+  "doc-c0ef56c788e5ea85d6ef74e9a7bf8e8b": {
+    "entity_names": [
+      "User U000078",
+      "2023-08-22T00:00:00Z",
+      "15550000578",
+      "Phone Number"
+    ],
+    "count": 4,
+    "create_time": 1778949703,
+    "update_time": 1778949703,
+    "_id": "doc-c0ef56c788e5ea85d6ef74e9a7bf8e8b"
+  },
+  "doc-e5c0f22cc9167f14a5be70967974dfad": {
+    "entity_names": [
+      "User U000223",
+      "15550000723",
+      "2024-09-02T00:00:00Z",
+      "Phone Number"
+    ],
+    "count": 4,
+    "create_time": 1778949710,
+    "update_time": 1778949710,
+    "_id": "doc-e5c0f22cc9167f14a5be70967974dfad"
+  },
+  "doc-7b99c0ea3968e6125c9a1056e5d6369a": {
+    "entity_names": [
+      "Yuri Kest-70",
+      "Risk Level",
+      "User U000124"
+    ],
+    "count": 3,
+    "create_time": 1778949716,
+    "update_time": 1778949716,
+    "_id": "doc-7b99c0ea3968e6125c9a1056e5d6369a"
+  },
+  "doc-556d13fca91be79ef3b243a7baede062": {
+    "entity_names": [
+      "Synthetic Tower 44",
+      "BTS Station BTS000044",
+      "Coordinates (37.919123, -122.397951)",
+      "BTS",
+      "Lakeside Grid 58",
+      "Bts Station Bts000044"
+    ],
+    "count": 6,
+    "create_time": 1778949725,
+    "update_time": 1778949725,
+    "_id": "doc-556d13fca91be79ef3b243a7baede062"
+  },
+  "doc-44f1f96c121c1d1a3f0fec10f8ed3079": {
+    "entity_names": [
+      "Aster X2",
+      "Hardware Device",
+      "iOS",
+      "D000450"
+    ],
+    "count": 4,
+    "create_time": 1778949738,
+    "update_time": 1778949738,
+    "_id": "doc-44f1f96c121c1d1a3f0fec10f8ed3079"
+  },
+  "doc-86530153ee89c26634344b1186821636": {
+    "entity_names": [
+      "15550000495",
+      "2023-11-21T00:00:00Z",
+      "Phone Number",
+      "User U000495"
+    ],
+    "count": 4,
+    "create_time": 1778949746,
+    "update_time": 1778949746,
+    "_id": "doc-86530153ee89c26634344b1186821636"
+  },
+  "doc-a9c6465cf9d1405c7afa9f1a177f200a": {
+    "entity_names": [
+      "15550000979",
+      "2023-08-24T00:00:00Z",
+      "Phone Number",
+      "User U000479"
+    ],
+    "count": 4,
+    "create_time": 1778949754,
+    "update_time": 1778949754,
+    "_id": "doc-a9c6465cf9d1405c7afa9f1a177f200a"
+  },
+  "doc-73e0cbcd849b57ffe269eae6652ed887": {
+    "entity_names": [
+      "Coordinates (37.708101, -122.593013)",
+      "Synthetic Tower 178",
+      "Old Mill Grid 62",
+      "BTS",
+      "BTS Station Bts000178",
+      "Bts Station Bts000178"
+    ],
+    "count": 6,
+    "create_time": 1778949763,
+    "update_time": 1778949763,
+    "_id": "doc-73e0cbcd849b57ffe269eae6652ed887"
+  },
+  "doc-21bd45ee890b4bad3f3fa9157c2f9457": {
+    "entity_names": [
+      "Registration",
+      "User U000450",
+      "15550000450",
+      "2024-12-09T00:00:00Z"
+    ],
+    "count": 4,
+    "create_time": 1778949771,
+    "update_time": 1778949771,
+    "_id": "doc-21bd45ee890b4bad3f3fa9157c2f9457"
+  },
+  "doc-de084fe11cec763dd2c5d6f7d6634553": {
+    "entity_names": [
+      "2024-03-21T00:00:00Z",
+      "Phone Number",
+      "15550000563",
+      "User U000063"
+    ],
+    "count": 4,
+    "create_time": 1778949779,
+    "update_time": 1778949779,
+    "_id": "doc-de084fe11cec763dd2c5d6f7d6634553"
+  },
+  "doc-51b581cc5b78c600ee71827016d11d35": {
+    "entity_names": [
+      "2023-11-16T00:00:00Z",
+      "User U000156",
+      "15550000656",
+      "Phone Number"
+    ],
+    "count": 4,
+    "create_time": 1778949786,
+    "update_time": 1778949786,
+    "_id": "doc-51b581cc5b78c600ee71827016d11d35"
+  },
+  "doc-39df5c41b048701a55a81fc374c7925c": {
+    "entity_names": [
+      "User U000386",
+      "Phone Number",
+      "2024-06-08T00:00:00Z",
+      "15550000386"
+    ],
+    "count": 4,
+    "create_time": 1778949799,
+    "update_time": 1778949799,
+    "_id": "doc-39df5c41b048701a55a81fc374c7925c"
+  },
+  "doc-b1c2c4dfab30e94e69df204eeb0f9730": {
+    "entity_names": [
+      "15550000247",
+      "Phone Number",
+      "2024-02-09T00:00:00Z",
+      "User U000247"
+    ],
+    "count": 4,
+    "create_time": 1778949807,
+    "update_time": 1778949807,
+    "_id": "doc-b1c2c4dfab30e94e69df204eeb0f9730"
+  },
+  "doc-8cbed6a2c10344b7a17d77a1b213947f": {
+    "entity_names": [
+      "Phone Number",
+      "User U000243",
+      "2024-02-29T00:00:00Z",
+      "15550000243"
+    ],
+    "count": 4,
+    "create_time": 1778949814,
+    "update_time": 1778949814,
+    "_id": "doc-8cbed6a2c10344b7a17d77a1b213947f"
+  },
+  "doc-e94b1929e95267a95c97191c8f621bd5": {
+    "entity_names": [
+      "15550000027",
+      "Phone Number",
+      "2024-09-20T00:00:00Z",
+      "User U000027"
+    ],
+    "count": 4,
+    "create_time": 1778949823,
+    "update_time": 1778949823,
+    "_id": "doc-e94b1929e95267a95c97191c8f621bd5"
+  },
+  "doc-bbb2c2da15d37bd2150f4cdc213c7624": {
+    "entity_names": [
+      "User U000219",
+      "15550000219",
+      "Phone Number",
+      "2023-08-29T00:00:00Z"
+    ],
+    "count": 4,
+    "create_time": 1778949830,
+    "update_time": 1778949830,
+    "_id": "doc-bbb2c2da15d37bd2150f4cdc213c7624"
+  },
+  "doc-5492c9807cf89ade26cee726b5446a2f": {
+    "entity_names": [
+      "User U000061",
+      "2023-12-15T00:00:00Z",
+      "Phone Number",
+      "15550000561"
+    ],
+    "count": 4,
+    "create_time": 1778949838,
+    "update_time": 1778949838,
+    "_id": "doc-5492c9807cf89ade26cee726b5446a2f"
+  },
+  "doc-8983bd00ea65fffe6f32b35c9c08a3e0": {
+    "entity_names": [
+      "15550000957",
+      "Phone Number",
+      "2024-02-01T00:00:00Z",
+      "User U000457"
+    ],
+    "count": 4,
+    "create_time": 1778949845,
+    "update_time": 1778949845,
+    "_id": "doc-8983bd00ea65fffe6f32b35c9c08a3e0"
+  },
+  "doc-5c6ef7c3f3b1f1cdf6457b0f0075ce19": {
+    "entity_names": [
+      "2024-02-03T00:00:00Z",
+      "15550000527",
+      "Phone Number",
+      "User U000027"
+    ],
+    "count": 4,
+    "create_time": 1778949859,
+    "update_time": 1778949859,
+    "_id": "doc-5c6ef7c3f3b1f1cdf6457b0f0075ce19"
+  },
+  "doc-8e4ea8adf8f0119a391d6f6d3f0c826b": {
+    "entity_names": [
+      "Bts Station Bts000028",
+      "Coordinates (37.797075, -122.215765)",
+      "BTS",
+      "BTS Station BTS000028",
+      "Harbor Grid 70",
+      "Synthetic Tower 28"
+    ],
+    "count": 6,
+    "create_time": 1778949870,
+    "update_time": 1778949870,
+    "_id": "doc-8e4ea8adf8f0119a391d6f6d3f0c826b"
+  },
+  "doc-5fffbbd5a8d00e7a14de9c5a7c594dd2": {
+    "entity_names": [
+      "Hardware Device",
+      "Delta Max",
+      "iOS",
+      "D000367"
+    ],
+    "count": 4,
+    "create_time": 1778949877,
+    "update_time": 1778949877,
+    "_id": "doc-5fffbbd5a8d00e7a14de9c5a7c594dd2"
+  },
+  "doc-075f8e54d207f4a9d656bf0fae9441b2": {
+    "entity_names": [
+      "15550000574",
+      "Phone Number Registration",
+      "User U000074",
+      "2024-04-30T00:00:00Z"
+    ],
+    "count": 4,
+    "create_time": 1778949886,
+    "update_time": 1778949886,
+    "_id": "doc-075f8e54d207f4a9d656bf0fae9441b2"
+  },
+  "doc-df3aa15f45ff7d53635b214bddad33eb": {
+    "entity_names": [
+      "Android",
+      "D000242",
+      "Falcon 8"
+    ],
+    "count": 3,
+    "create_time": 1778949891,
+    "update_time": 1778949891,
+    "_id": "doc-df3aa15f45ff7d53635b214bddad33eb"
+  },
+  "doc-fad2187c7f9c9a97652be33676ab3473": {
+    "entity_names": [
+      "2024-08-04T00:00:00Z",
+      "User U000368",
+      "Phone Number",
+      "15550000868"
+    ],
+    "count": 4,
+    "create_time": 1778949898,
+    "update_time": 1778949898,
+    "_id": "doc-fad2187c7f9c9a97652be33676ab3473"
+  },
+  "doc-bfed2d00f52b5c20292b1819445afe54": {
+    "entity_names": [
+      "Hana Sable-68",
+      "Risk Level",
+      "User U000334",
+      "Low"
+    ],
+    "count": 4,
+    "create_time": 1778949910,
+    "update_time": 1778949910,
+    "_id": "doc-bfed2d00f52b5c20292b1819445afe54"
+  },
+  "doc-685f9390b190e34720b2cbaaa25fc0ab": {
+    "entity_names": [
+      "Risk Level Assessment",
+      "Low Risk",
+      "Galen Briar-70",
+      "Risk Level",
+      "U000068"
+    ],
+    "count": 5,
+    "create_time": 1778949918,
+    "update_time": 1778949918,
+    "_id": "doc-685f9390b190e34720b2cbaaa25fc0ab"
+  },
+  "doc-5d8a2122ca918327bb01896897f46aea": {
+    "entity_names": [
+      "User U000090",
+      "Risk Level",
+      "Tavi Mott-24",
+      "Low"
+    ],
+    "count": 4,
+    "create_time": 1778949925,
+    "update_time": 1778949925,
+    "_id": "doc-5d8a2122ca918327bb01896897f46aea"
+  },
+  "doc-6805b49194eafd1b63ebd766b376a4d2": {
+    "entity_names": [
+      "U000315",
+      "Faro Vale-53",
+      "Risk Level",
+      "Low Risk"
+    ],
+    "count": 4,
+    "create_time": 1778949932,
+    "update_time": 1778949932,
+    "_id": "doc-6805b49194eafd1b63ebd766b376a4d2"
+  },
+  "doc-ee77ae20f901dabfa07c5cd22683d7e9": {
+    "entity_names": [
+      "User U000394",
+      "Phone Number",
+      "2023-08-20T00:00:00Z",
+      "15550000394"
+    ],
+    "count": 4,
+    "create_time": 1778949939,
+    "update_time": 1778949939,
+    "_id": "doc-ee77ae20f901dabfa07c5cd22683d7e9"
+  },
+  "doc-91b95bee5578f4a85c3e50d313577958": {
+    "entity_names": [
+      "D000361",
+      "Delta Max"
+    ],
+    "count": 2,
+    "create_time": 1778949942,
+    "update_time": 1778949942,
+    "_id": "doc-91b95bee5578f4a85c3e50d313577958"
+  },
+  "doc-8b3f3b4c5f2e9d2240d25a664beed53d": {
+    "entity_names": [
+      "2024-05-30T00:00:00Z",
+      "15550000160",
+      "User U000160",
+      "Phone Number"
+    ],
+    "count": 4,
+    "create_time": 1778949950,
+    "update_time": 1778949950,
+    "_id": "doc-8b3f3b4c5f2e9d2240d25a664beed53d"
+  },
+  "doc-34cedf55a2c053eb0e6a3f6e31558b87": {
+    "entity_names": [
+      "Phone Number",
+      "User U000041",
+      "2024-07-12T00:00:00Z",
+      "15550000541"
+    ],
+    "count": 4,
+    "create_time": 1778949957,
+    "update_time": 1778949957,
+    "_id": "doc-34cedf55a2c053eb0e6a3f6e31558b87"
+  },
+  "doc-9471c36fc82f2195b657bd273b97274e": {
+    "entity_names": [
+      "BTS Station BTS000193",
+      "Ridge Grid 35",
+      "Bts Station Bts000193",
+      "Synthetic Tower 193",
+      "BTS",
+      "Coordinates (37.84344, -122.246317)"
+    ],
+    "count": 6,
+    "create_time": 1778949968,
+    "update_time": 1778949968,
+    "_id": "doc-9471c36fc82f2195b657bd273b97274e"
+  },
+  "doc-a904bcf023666fb0966cb32ac966832d": {
+    "entity_names": [
+      "15550000095",
+      "Phone Number",
+      "2024-11-09T00:00:00Z",
+      "User U000095"
+    ],
+    "count": 4,
+    "create_time": 1778949977,
+    "update_time": 1778949977,
+    "_id": "doc-a904bcf023666fb0966cb32ac966832d"
+  },
+  "doc-9895e2ced0c9ff77b328840609945705": {
+    "entity_names": [
+      "KaiOS",
+      "D000236",
+      "Boreal S10"
+    ],
+    "count": 3,
+    "create_time": 1778949983,
+    "update_time": 1778949983,
+    "_id": "doc-9895e2ced0c9ff77b328840609945705"
+  },
+  "doc-a3c4204039faa3405c186f139bb10d1c": {
+    "entity_names": [
+      "Medium",
+      "Hana Novi-51",
+      "Risk Level",
+      "User U000425"
+    ],
+    "count": 4,
+    "create_time": 1778949990,
+    "update_time": 1778949990,
+    "_id": "doc-a3c4204039faa3405c186f139bb10d1c"
+  },
+  "doc-6dc363f3cc8fd59f570d5d4f00d16878": {
+    "entity_names": [
+      "U000026",
+      "Kira Vale-85",
+      "Risk Level",
+      "Low"
+    ],
+    "count": 4,
+    "create_time": 1778949997,
+    "update_time": 1778949997,
+    "_id": "doc-6dc363f3cc8fd59f570d5d4f00d16878"
+  },
+  "doc-5af1a18d8129b4a98efd7e0d7fee8fe5": {
+    "entity_names": [
+      "2024-02-21T00:00:00Z",
+      "User U000449",
+      "Phone Number",
+      "15550000449"
+    ],
+    "count": 4,
+    "create_time": 1778950004,
+    "update_time": 1778950004,
+    "_id": "doc-5af1a18d8129b4a98efd7e0d7fee8fe5"
+  },
+  "doc-81d8ac6e0740cda257a305756a207d3e": {
+    "entity_names": [
+      "Registration",
+      "15550000358",
+      "User U000358",
+      "2024-02-01T00:00:00Z"
+    ],
+    "count": 4,
+    "create_time": 1778950012,
+    "update_time": 1778950012,
+    "_id": "doc-81d8ac6e0740cda257a305756a207d3e"
+  },
+  "doc-e696fe2de6b380bbb9bcb669d3f43ed1": {
+    "entity_names": [
+      "15550000258",
+      "2024-11-19T00:00:00Z",
+      "Phone Number",
+      "User U000258"
+    ],
+    "count": 4,
+    "create_time": 1778950026,
+    "update_time": 1778950026,
+    "_id": "doc-e696fe2de6b380bbb9bcb669d3f43ed1"
+  },
+  "doc-391f72319c7ac0f2407be7a317c6f18c": {
+    "entity_names": [
+      "Registration",
+      "15550000950",
+      "2024-11-07T00:00:00Z",
+      "User U000450"
+    ],
+    "count": 4,
+    "create_time": 1778950036,
+    "update_time": 1778950036,
+    "_id": "doc-391f72319c7ac0f2407be7a317c6f18c"
+  },
+  "doc-dc52f3f42922ce55548606a27d03b054": {
+    "entity_names": [
+      "User U000330",
+      "15550000330",
+      "Phone Number",
+      "2024-08-29T00:00:00Z"
+    ],
+    "count": 4,
+    "create_time": 1778950044,
+    "update_time": 1778950044,
+    "_id": "doc-dc52f3f42922ce55548606a27d03b054"
+  },
+  "doc-5993abb9dfd7b9719bdaf296098ec5f1": {
+    "entity_names": [
+      "2024-01-11T00:00:00Z",
+      "User U000176",
+      "Phone Number",
+      "15550000676"
+    ],
+    "count": 4,
+    "create_time": 1778950051,
+    "update_time": 1778950051,
+    "_id": "doc-5993abb9dfd7b9719bdaf296098ec5f1"
+  },
+  "doc-077b4de0aebf5606eb6647b7acb39bdd": {
+    "entity_names": [
+      "Ember Lite",
+      "D000735"
+    ],
+    "count": 2,
+    "create_time": 1778950054,
+    "update_time": 1778950054,
+    "_id": "doc-077b4de0aebf5606eb6647b7acb39bdd"
+  },
+  "doc-36fe4cb050b2926055692a188736393a": {
+    "entity_names": [
+      "Hardware Device",
+      "KaiOS",
+      "Falcon 8",
+      "D000044"
+    ],
+    "count": 4,
+    "create_time": 1778950061,
+    "update_time": 1778950061,
+    "_id": "doc-36fe4cb050b2926055692a188736393a"
+  },
+  "doc-72ea634ee2e1dff3943df6dcf581f834": {
+    "entity_names": [
+      "Registration",
+      "15550000356",
+      "User U000356",
+      "2024-08-26T00:00:00Z"
+    ],
+    "count": 4,
+    "create_time": 1778950069,
+    "update_time": 1778950069,
+    "_id": "doc-72ea634ee2e1dff3943df6dcf581f834"
+  },
+  "doc-346d5e2a6bb6c66f1d2aadd206914d05": {
+    "entity_names": [
+      "Hardware Device",
+      "iOS",
+      "Boreal S11",
+      "D000324"
+    ],
+    "count": 4,
+    "create_time": 1778950078,
+    "update_time": 1778950078,
+    "_id": "doc-346d5e2a6bb6c66f1d2aadd206914d05"
+  },
+  "doc-9159777a9f02ce26ae2bd9fc49b77623": {
+    "entity_names": [
+      "15550000784",
+      "User U000284",
+      "2024-02-03T00:00:00Z"
+    ],
+    "count": 3,
+    "create_time": 1778950086,
+    "update_time": 1778950086,
+    "_id": "doc-9159777a9f02ce26ae2bd9fc49b77623"
+  },
+  "doc-a7ea33265b09698ed1f8be7549939810": {
+    "entity_names": [
+      "Low",
+      "U000422",
+      "Risk Level",
+      "Bren Keir-54"
+    ],
+    "count": 4,
+    "create_time": 1778950093,
+    "update_time": 1778950093,
+    "_id": "doc-a7ea33265b09698ed1f8be7549939810"
+  },
+  "doc-1a8a594fd9c8a1feb7ae60930735b8eb": {
+    "entity_names": [
+      "Vera Talon-29",
+      "U000137",
+      "Risk Level",
+      "Low"
+    ],
+    "count": 4,
+    "create_time": 1778950104,
+    "update_time": 1778950104,
+    "_id": "doc-1a8a594fd9c8a1feb7ae60930735b8eb"
+  },
+  "doc-d71483106cf8a9f077f02d0151d7e261": {
+    "entity_names": [
+      "High Risk",
+      "Zane Fenn-17",
+      "Risk Level",
+      "User U000424"
+    ],
+    "count": 4,
+    "create_time": 1778950111,
+    "update_time": 1778950111,
+    "_id": "doc-d71483106cf8a9f077f02d0151d7e261"
+  },
+  "doc-be6827e2e44fd61591d7947fee2ae5fb": {
+    "entity_names": [
+      "SMS Communication",
+      "697 Seconds",
+      "+15550000509",
+      "+15550000979",
+      "C000430",
+      "Caller",
+      "2025-01-11T08:45:21Z",
+      "Callee"
+    ],
+    "count": 8,
+    "create_time": 1778950124,
+    "update_time": 1778950124,
+    "_id": "doc-be6827e2e44fd61591d7947fee2ae5fb"
+  },
+  "doc-ec0983ae92229ab41020c14ee97b385a": {
+    "entity_names": [
+      "Hardware Device",
+      "Android",
+      "D000188",
+      "Delta Max"
+    ],
+    "count": 4,
+    "create_time": 1778950135,
+    "update_time": 1778950135,
+    "_id": "doc-ec0983ae92229ab41020c14ee97b385a"
+  },
+  "doc-a214a824d7f2771719c7c2ea74042cc1": {
+    "entity_names": [
+      "Kira Sable-69",
+      "Risk Level",
+      "U000280",
+      "Low"
+    ],
+    "count": 4,
+    "create_time": 1778950149,
+    "update_time": 1778950149,
+    "_id": "doc-a214a824d7f2771719c7c2ea74042cc1"
+  }
+}

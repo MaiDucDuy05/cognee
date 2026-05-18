@@ -1,0 +1,129 @@
+{
+  "doc-0206bb3ed769f7e7d28468558ce299c3": {
+    "status": "failed",
+    "error_msg": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-dY6A9***********************************zXE=. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}",
+    "chunks_count": 8,
+    "chunks_list": [
+      "chunk-46ba768f866d1e5613fd02fe24e1d53d",
+      "chunk-46f9423a3ca67763478054158a951970",
+      "chunk-d41f1acf5b2eeb0d94fdfba9fb9a8db8",
+      "chunk-bc0f2d34220627a26d70eaf589ce288e",
+      "chunk-119bfcb4f0e1345606e82f62e4d7d80b",
+      "chunk-ea606e6aa18d689feaaae501f2668286",
+      "chunk-9b4aeffc6d9420affc070e6f86c367a7",
+      "chunk-c832ce0ffba7d331519f36fd0b7b6f03"
+    ],
+    "content_summary": "A sms communication (ID: C000356) was established from caller +15550000610 to callee +15550000554 starting at 2025-01-06T00:01:58Z. The interaction lasted for 671 seconds. A voice communication (ID: C000562) was established from caller +15550000138 t...",
+    "content_length": 27221,
+    "created_at": "2026-05-08T07:38:05.977629+00:00",
+    "updated_at": "2026-05-08T08:14:24.549297+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260508_143805_cfbbd6f0",
+    "metadata": {
+      "processing_start_time": 1778228063,
+      "processing_end_time": 1778228064
+    }
+  },
+  "dup-c1541d478c4ff97742b2ef03bc4c591d": {
+    "status": "failed",
+    "content_summary": "[DUPLICATE] Original document: doc-0206bb3ed769f7e7d28468558ce299c3",
+    "content_length": 27221,
+    "chunks_count": 0,
+    "chunks_list": [],
+    "created_at": "2026-05-08T07:46:29.802516+00:00",
+    "updated_at": "2026-05-08T07:46:29.802516+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260508_144629_60217234",
+    "error_msg": "Content already exists. Original doc_id: doc-0206bb3ed769f7e7d28468558ce299c3, Status: failed",
+    "metadata": {
+      "is_duplicate": true,
+      "original_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+      "original_track_id": "insert_20260508_143805_cfbbd6f0"
+    }
+  },
+  "dup-93d79f0a048c36e3b9101915d2cd10e8": {
+    "status": "failed",
+    "content_summary": "[DUPLICATE] Original document: doc-0206bb3ed769f7e7d28468558ce299c3",
+    "content_length": 27221,
+    "chunks_count": 0,
+    "chunks_list": [],
+    "created_at": "2026-05-08T07:56:37.903501+00:00",
+    "updated_at": "2026-05-08T07:56:37.903501+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260508_145637_163ff5bd",
+    "error_msg": "Content already exists. Original doc_id: doc-0206bb3ed769f7e7d28468558ce299c3, Status: failed",
+    "metadata": {
+      "is_duplicate": true,
+      "original_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+      "original_track_id": "insert_20260508_143805_cfbbd6f0"
+    }
+  },
+  "dup-f84fa33ce57cd97d4c7e06b022107888": {
+    "status": "failed",
+    "content_summary": "[DUPLICATE] Original document: doc-0206bb3ed769f7e7d28468558ce299c3",
+    "content_length": 27221,
+    "chunks_count": 0,
+    "chunks_list": [],
+    "created_at": "2026-05-08T08:07:37.282853+00:00",
+    "updated_at": "2026-05-08T08:07:37.282853+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260508_150737_7339c4d4",
+    "error_msg": "Content already exists. Original doc_id: doc-0206bb3ed769f7e7d28468558ce299c3, Status: failed",
+    "metadata": {
+      "is_duplicate": true,
+      "original_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+      "original_track_id": "insert_20260508_143805_cfbbd6f0"
+    }
+  },
+  "dup-5f9c8481d429d9c1da0a295262e9a891": {
+    "status": "failed",
+    "content_summary": "[DUPLICATE] Original document: doc-0206bb3ed769f7e7d28468558ce299c3",
+    "content_length": 27221,
+    "chunks_count": 0,
+    "chunks_list": [],
+    "created_at": "2026-05-08T08:07:42.728791+00:00",
+    "updated_at": "2026-05-08T08:07:42.728791+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260508_150742_7718bba1",
+    "error_msg": "Content already exists. Original doc_id: doc-0206bb3ed769f7e7d28468558ce299c3, Status: failed",
+    "metadata": {
+      "is_duplicate": true,
+      "original_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+      "original_track_id": "insert_20260508_143805_cfbbd6f0"
+    }
+  },
+  "dup-b4584b15ff9f325f4a4c7d2e84b4ebfd": {
+    "status": "failed",
+    "content_summary": "[DUPLICATE] Original document: doc-0206bb3ed769f7e7d28468558ce299c3",
+    "content_length": 27221,
+    "chunks_count": 0,
+    "chunks_list": [],
+    "created_at": "2026-05-08T08:14:17.622429+00:00",
+    "updated_at": "2026-05-08T08:14:17.622429+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260508_151417_b4f4805f",
+    "error_msg": "Content already exists. Original doc_id: doc-0206bb3ed769f7e7d28468558ce299c3, Status: failed",
+    "metadata": {
+      "is_duplicate": true,
+      "original_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+      "original_track_id": "insert_20260508_143805_cfbbd6f0"
+    }
+  },
+  "dup-440773a1145f4bbb0ca15ce28f7819e4": {
+    "status": "failed",
+    "content_summary": "[DUPLICATE] Original document: doc-0206bb3ed769f7e7d28468558ce299c3",
+    "content_length": 27221,
+    "chunks_count": 0,
+    "chunks_list": [],
+    "created_at": "2026-05-08T08:14:23.514878+00:00",
+    "updated_at": "2026-05-08T08:14:23.514878+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260508_151423_6a699bb3",
+    "error_msg": "Content already exists. Original doc_id: doc-0206bb3ed769f7e7d28468558ce299c3, Status: failed",
+    "metadata": {
+      "is_duplicate": true,
+      "original_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+      "original_track_id": "insert_20260508_143805_cfbbd6f0"
+    }
+  }
+}

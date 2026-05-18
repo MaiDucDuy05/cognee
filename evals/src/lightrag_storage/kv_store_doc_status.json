@@ -1,0 +1,1521 @@
+{
+  "doc-0206bb3ed769f7e7d28468558ce299c3": {
+    "status": "processed",
+    "chunks_count": 8,
+    "chunks_list": [
+      "chunk-46ba768f866d1e5613fd02fe24e1d53d",
+      "chunk-46f9423a3ca67763478054158a951970",
+      "chunk-d41f1acf5b2eeb0d94fdfba9fb9a8db8",
+      "chunk-bc0f2d34220627a26d70eaf589ce288e",
+      "chunk-119bfcb4f0e1345606e82f62e4d7d80b",
+      "chunk-ea606e6aa18d689feaaae501f2668286",
+      "chunk-9b4aeffc6d9420affc070e6f86c367a7",
+      "chunk-c832ce0ffba7d331519f36fd0b7b6f03"
+    ],
+    "content_summary": "A sms communication (ID: C000356) was established from caller +15550000610 to callee +15550000554 starting at 2025-01-06T00:01:58Z. The interaction lasted for 671 seconds. A voice communication (ID: C000562) was established from caller +15550000138 t...",
+    "content_length": 27221,
+    "created_at": "2026-05-16T04:33:59.013270+00:00",
+    "updated_at": "2026-05-16T04:57:43.357531+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_113359_f326555e",
+    "metadata": {
+      "processing_start_time": 1778907151,
+      "processing_end_time": 1778907463
+    }
+  },
+  "dup-c7a0869a21e798c81ef1eb7be395ed7d": {
+    "status": "failed",
+    "content_summary": "[DUPLICATE] Original document: doc-0206bb3ed769f7e7d28468558ce299c3",
+    "content_length": 27221,
+    "chunks_count": 0,
+    "chunks_list": [],
+    "created_at": "2026-05-16T04:34:47.874241+00:00",
+    "updated_at": "2026-05-16T04:34:47.874246+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_113447_3b2d0794",
+    "error_msg": "Content already exists. Original doc_id: doc-0206bb3ed769f7e7d28468558ce299c3, Status: processing",
+    "metadata": {
+      "is_duplicate": true,
+      "original_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+      "original_track_id": "insert_20260516_113359_f326555e"
+    }
+  },
+  "dup-cef3f90fc3b1fc09b0775aac76d90dac": {
+    "status": "failed",
+    "content_summary": "[DUPLICATE] Original document: doc-0206bb3ed769f7e7d28468558ce299c3",
+    "content_length": 27221,
+    "chunks_count": 0,
+    "chunks_list": [],
+    "created_at": "2026-05-16T04:52:31.849453+00:00",
+    "updated_at": "2026-05-16T04:52:31.849457+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_115231_f1e67b63",
+    "error_msg": "Content already exists. Original doc_id: doc-0206bb3ed769f7e7d28468558ce299c3, Status: failed",
+    "metadata": {
+      "is_duplicate": true,
+      "original_doc_id": "doc-0206bb3ed769f7e7d28468558ce299c3",
+      "original_track_id": "insert_20260516_113359_f326555e"
+    }
+  },
+  "doc-05117c4a709458ac74cc524954e1c538": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-05117c4a709458ac74cc524954e1c538"
+    ],
+    "content_summary": "Hardware device D000185 is Delta One running iOS.",
+    "content_length": 49,
+    "created_at": "2026-05-16T16:37:58.984843+00:00",
+    "updated_at": "2026-05-16T16:38:05.876157+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233758_837774cb",
+    "metadata": {
+      "processing_start_time": 1778949478,
+      "processing_end_time": 1778949485
+    }
+  },
+  "doc-e160b1b7bc3cec5b9f58e11481d3e9ff": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-e160b1b7bc3cec5b9f58e11481d3e9ff"
+    ],
+    "content_summary": "A sms communication (ID: C000606) was established from caller +15550000210 to callee +15550000283 starting at 2025-01-08T00:05:26Z. The interaction lasted for 81 seconds.",
+    "content_length": 170,
+    "created_at": "2026-05-16T16:38:05.948115+00:00",
+    "updated_at": "2026-05-16T16:38:18.705571+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233805_f15d0800",
+    "metadata": {
+      "processing_start_time": 1778949485,
+      "processing_end_time": 1778949498
+    }
+  },
+  "doc-d16a0cebb3c2313f9b681be6f1675776": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-d16a0cebb3c2313f9b681be6f1675776"
+    ],
+    "content_summary": "User U000221 is identified as Cala Voss-81 with a risk level of low.",
+    "content_length": 68,
+    "created_at": "2026-05-16T16:38:18.771973+00:00",
+    "updated_at": "2026-05-16T16:38:24.123741+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233818_7fa7356d",
+    "metadata": {
+      "processing_start_time": 1778949498,
+      "processing_end_time": 1778949504
+    }
+  },
+  "doc-c55284d1967ac8db79da8baf7f2b634e": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-c55284d1967ac8db79da8baf7f2b634e"
+    ],
+    "content_summary": "User U000347 is identified as Kira Voss-11 with a risk level of low.",
+    "content_length": 68,
+    "created_at": "2026-05-16T16:38:24.183020+00:00",
+    "updated_at": "2026-05-16T16:38:29.253617+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233824_3416b124",
+    "metadata": {
+      "processing_start_time": 1778949504,
+      "processing_end_time": 1778949509
+    }
+  },
+  "doc-ead3ed8091df34daf1609b1c49c5074f": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-ead3ed8091df34daf1609b1c49c5074f"
+    ],
+    "content_summary": "Phone number 15550000144 is registered to User U000144 since 2024-04-19T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:38:29.312364+00:00",
+    "updated_at": "2026-05-16T16:38:36.594893+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233829_9a453355",
+    "metadata": {
+      "processing_start_time": 1778949509,
+      "processing_end_time": 1778949516
+    }
+  },
+  "doc-1fd63c7e8badbdc488ff89b0ec6f5cd2": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-1fd63c7e8badbdc488ff89b0ec6f5cd2"
+    ],
+    "content_summary": "Phone number 15550000573 is registered to User U000073 since 2024-07-07T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:38:36.655046+00:00",
+    "updated_at": "2026-05-16T16:38:44.192826+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233836_7d90f599",
+    "metadata": {
+      "processing_start_time": 1778949516,
+      "processing_end_time": 1778949524
+    }
+  },
+  "doc-8487b222baad39910e4cfe6b63d50010": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-8487b222baad39910e4cfe6b63d50010"
+    ],
+    "content_summary": "Phone number 15550000732 is registered to User U000232 since 2024-01-28T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:38:44.256516+00:00",
+    "updated_at": "2026-05-16T16:38:51.622443+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233844_f0253c2a",
+    "metadata": {
+      "processing_start_time": 1778949524,
+      "processing_end_time": 1778949531
+    }
+  },
+  "doc-35a4ba2ef2bd7b4bdd3405629ecdc018": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-35a4ba2ef2bd7b4bdd3405629ecdc018"
+    ],
+    "content_summary": "User U000343 is identified as Elin Rowe-17 with a risk level of medium.",
+    "content_length": 71,
+    "created_at": "2026-05-16T16:38:51.685551+00:00",
+    "updated_at": "2026-05-16T16:38:57.726797+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233851_77ef931c",
+    "metadata": {
+      "processing_start_time": 1778949531,
+      "processing_end_time": 1778949537
+    }
+  },
+  "doc-743bcbfded3a354b6c735d097fd4e4d5": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-743bcbfded3a354b6c735d097fd4e4d5"
+    ],
+    "content_summary": "User U000183 is identified as Hana Fenn-53 with a risk level of low.",
+    "content_length": 68,
+    "created_at": "2026-05-16T16:38:57.789185+00:00",
+    "updated_at": "2026-05-16T16:39:03.866657+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233857_c3090f33",
+    "metadata": {
+      "processing_start_time": 1778949537,
+      "processing_end_time": 1778949543
+    }
+  },
+  "doc-539b82b22590326b4bb8623361c46e95": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-539b82b22590326b4bb8623361c46e95"
+    ],
+    "content_summary": "Hardware device D000306 is Ember Pro running KaiOS.",
+    "content_length": 51,
+    "created_at": "2026-05-16T16:39:03.930508+00:00",
+    "updated_at": "2026-05-16T16:39:09.617797+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233903_cf8ae091",
+    "metadata": {
+      "processing_start_time": 1778949543,
+      "processing_end_time": 1778949549
+    }
+  },
+  "doc-e81c2112b2d9fac6ff0d5c13b82afccd": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-e81c2112b2d9fac6ff0d5c13b82afccd"
+    ],
+    "content_summary": "A sms communication (ID: C000448) was established from caller +15550000337 to callee +15550000960 starting at 2025-01-01T10:43:45Z. The interaction lasted for 736 seconds.",
+    "content_length": 171,
+    "created_at": "2026-05-16T16:39:09.682396+00:00",
+    "updated_at": "2026-05-16T16:39:22.546470+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233909_b6db33ba",
+    "metadata": {
+      "processing_start_time": 1778949549,
+      "processing_end_time": 1778949562
+    }
+  },
+  "doc-a7b7f9521d3cda7687de7104e1141925": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-a7b7f9521d3cda7687de7104e1141925"
+    ],
+    "content_summary": "Hardware device D000045 is Aster X2 running Android.",
+    "content_length": 52,
+    "created_at": "2026-05-16T16:39:22.611473+00:00",
+    "updated_at": "2026-05-16T16:39:27.185584+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233922_c4459a53",
+    "metadata": {
+      "processing_start_time": 1778949562,
+      "processing_end_time": 1778949567
+    }
+  },
+  "doc-23e4742ea43df0e87b3cc64f08d33579": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-23e4742ea43df0e87b3cc64f08d33579"
+    ],
+    "content_summary": "Hardware device D000309 is Ember Lite running KaiOS.",
+    "content_length": 52,
+    "created_at": "2026-05-16T16:39:27.249968+00:00",
+    "updated_at": "2026-05-16T16:39:32.822929+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233927_c95895b3",
+    "metadata": {
+      "processing_start_time": 1778949567,
+      "processing_end_time": 1778949572
+    }
+  },
+  "doc-403f441d1b5c84381912f8641286f88e": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-403f441d1b5c84381912f8641286f88e"
+    ],
+    "content_summary": "BTS Station BTS000116 is named Synthetic Tower 116, Northgate Grid 15 and is located at coordinates (37.836171, -122.541334).",
+    "content_length": 125,
+    "created_at": "2026-05-16T16:39:32.889719+00:00",
+    "updated_at": "2026-05-16T16:39:42.841863+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233932_c250d9e2",
+    "metadata": {
+      "processing_start_time": 1778949572,
+      "processing_end_time": 1778949582
+    }
+  },
+  "doc-140e68fc4e5c25c3a9c6c92b827724cf": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-140e68fc4e5c25c3a9c6c92b827724cf"
+    ],
+    "content_summary": "Hardware device D000568 is Boreal S10 running Android.",
+    "content_length": 54,
+    "created_at": "2026-05-16T16:39:42.925657+00:00",
+    "updated_at": "2026-05-16T16:39:48.601619+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233942_3e059f19",
+    "metadata": {
+      "processing_start_time": 1778949582,
+      "processing_end_time": 1778949588
+    }
+  },
+  "doc-0957f61ae2a04bc1989e57194467b5c0": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-0957f61ae2a04bc1989e57194467b5c0"
+    ],
+    "content_summary": "Phone number 15550000534 is registered to User U000034 since 2023-12-27T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:39:48.677462+00:00",
+    "updated_at": "2026-05-16T16:39:56.199794+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233948_fa9561f3",
+    "metadata": {
+      "processing_start_time": 1778949588,
+      "processing_end_time": 1778949596
+    }
+  },
+  "doc-2f83f9a6ab5457457c4ae079d424d5a0": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-2f83f9a6ab5457457c4ae079d424d5a0"
+    ],
+    "content_summary": "Hardware device D000394 is Delta Max running KaiOS.",
+    "content_length": 51,
+    "created_at": "2026-05-16T16:39:56.281114+00:00",
+    "updated_at": "2026-05-16T16:40:03.288532+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_233956_3f73d324",
+    "metadata": {
+      "processing_start_time": 1778949596,
+      "processing_end_time": 1778949603
+    }
+  },
+  "doc-d0b70b5685446721b1c36f371f76bd7d": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-d0b70b5685446721b1c36f371f76bd7d"
+    ],
+    "content_summary": "User U000274 is identified as Tavi Dane-82 with a risk level of low.",
+    "content_length": 68,
+    "created_at": "2026-05-16T16:40:03.364211+00:00",
+    "updated_at": "2026-05-16T16:40:09.915488+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234003_a3951002",
+    "metadata": {
+      "processing_start_time": 1778949603,
+      "processing_end_time": 1778949609
+    }
+  },
+  "doc-a0058f8161688ac574c21d32dec68bbc": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-a0058f8161688ac574c21d32dec68bbc"
+    ],
+    "content_summary": "Hardware device D000271 is Ember Pro running Android.",
+    "content_length": 53,
+    "created_at": "2026-05-16T16:40:09.994389+00:00",
+    "updated_at": "2026-05-16T16:40:15.587381+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234009_7c4d2498",
+    "metadata": {
+      "processing_start_time": 1778949609,
+      "processing_end_time": 1778949615
+    }
+  },
+  "doc-11c0c9ba6eef1d1fa54b086a24664165": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-11c0c9ba6eef1d1fa54b086a24664165"
+    ],
+    "content_summary": "Phone number 15550000006 is registered to User U000006 since 2024-09-14T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:40:15.668921+00:00",
+    "updated_at": "2026-05-16T16:40:21.643840+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234015_f465931a",
+    "metadata": {
+      "processing_start_time": 1778949615,
+      "processing_end_time": 1778949621
+    }
+  },
+  "doc-7860d478be4612d24814ab0fce22ed39": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-7860d478be4612d24814ab0fce22ed39"
+    ],
+    "content_summary": "Phone number 15550000177 is registered to User U000177 since 2023-12-14T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:40:21.722634+00:00",
+    "updated_at": "2026-05-16T16:40:30.179992+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234021_2feaef84",
+    "metadata": {
+      "processing_start_time": 1778949621,
+      "processing_end_time": 1778949630
+    }
+  },
+  "doc-b09121be1b07ccc5db1dd40983f7dbcb": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-b09121be1b07ccc5db1dd40983f7dbcb"
+    ],
+    "content_summary": "Hardware device D000194 is Aster X2 running Android.",
+    "content_length": 52,
+    "created_at": "2026-05-16T16:40:30.272058+00:00",
+    "updated_at": "2026-05-16T16:40:35.916032+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234030_8f97efa1",
+    "metadata": {
+      "processing_start_time": 1778949630,
+      "processing_end_time": 1778949635
+    }
+  },
+  "doc-14aea97e746d7b86d6583fe59d1c85d9": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-14aea97e746d7b86d6583fe59d1c85d9"
+    ],
+    "content_summary": "Phone number 15550000851 is registered to User U000351 since 2024-06-27T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:40:35.990645+00:00",
+    "updated_at": "2026-05-16T16:40:44.496087+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234035_6a90fdc1",
+    "metadata": {
+      "processing_start_time": 1778949635,
+      "processing_end_time": 1778949644
+    }
+  },
+  "doc-85bd89948b677507a0dea0b72986ef82": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-85bd89948b677507a0dea0b72986ef82"
+    ],
+    "content_summary": "Phone number 15550000669 is registered to User U000169 since 2024-03-02T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:40:44.569902+00:00",
+    "updated_at": "2026-05-16T16:40:52.207264+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234044_5b170893",
+    "metadata": {
+      "processing_start_time": 1778949644,
+      "processing_end_time": 1778949652
+    }
+  },
+  "doc-158962d15c98a15ab7b7ab5d57be714b": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-158962d15c98a15ab7b7ab5d57be714b"
+    ],
+    "content_summary": "Hardware device D000789 is Boreal S11 running Android.",
+    "content_length": 54,
+    "created_at": "2026-05-16T16:40:52.287352+00:00",
+    "updated_at": "2026-05-16T16:40:57.775130+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234052_ce3bc7d7",
+    "metadata": {
+      "processing_start_time": 1778949652,
+      "processing_end_time": 1778949657
+    }
+  },
+  "doc-a3b085ad7b48817354292d7d7f77e449": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-a3b085ad7b48817354292d7d7f77e449"
+    ],
+    "content_summary": "Phone number 15550000466 is registered to User U000466 since 2024-09-21T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:40:57.849238+00:00",
+    "updated_at": "2026-05-16T16:41:05.929436+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234057_6c1f7f9d",
+    "metadata": {
+      "processing_start_time": 1778949657,
+      "processing_end_time": 1778949665
+    }
+  },
+  "doc-35904c42390b01c487853e3ebebe3fe0": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-35904c42390b01c487853e3ebebe3fe0"
+    ],
+    "content_summary": "Hardware device D000535 is Delta Max.",
+    "content_length": 37,
+    "created_at": "2026-05-16T16:41:06.005347+00:00",
+    "updated_at": "2026-05-16T16:41:08.886249+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234106_ec919099",
+    "metadata": {
+      "processing_start_time": 1778949666,
+      "processing_end_time": 1778949668
+    }
+  },
+  "doc-d304600f528cc2d31526a4db6008b625": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-d304600f528cc2d31526a4db6008b625"
+    ],
+    "content_summary": "Phone number 15550000020 is registered to User U000020 since 2024-08-07T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:41:08.961902+00:00",
+    "updated_at": "2026-05-16T16:41:20.610507+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234108_4961bc87",
+    "metadata": {
+      "processing_start_time": 1778949668,
+      "processing_end_time": 1778949680
+    }
+  },
+  "doc-ac5d4490f35e1d5944ec467e86bc48f4": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-ac5d4490f35e1d5944ec467e86bc48f4"
+    ],
+    "content_summary": "Hardware device D000428 is Ember Pro running iOS.",
+    "content_length": 49,
+    "created_at": "2026-05-16T16:41:20.694671+00:00",
+    "updated_at": "2026-05-16T16:41:26.187672+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234120_3123f89b",
+    "metadata": {
+      "processing_start_time": 1778949680,
+      "processing_end_time": 1778949686
+    }
+  },
+  "doc-d7fa326519a8537985b5ce05b00bec7b": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-d7fa326519a8537985b5ce05b00bec7b"
+    ],
+    "content_summary": "Hardware device D000527 is Delta Max running Android.",
+    "content_length": 53,
+    "created_at": "2026-05-16T16:41:26.267419+00:00",
+    "updated_at": "2026-05-16T16:41:30.560109+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234126_7b58164c",
+    "metadata": {
+      "processing_start_time": 1778949686,
+      "processing_end_time": 1778949690
+    }
+  },
+  "doc-49dbcbdcf40979aaf5289fffced5009c": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-49dbcbdcf40979aaf5289fffced5009c"
+    ],
+    "content_summary": "User U000168 is identified as Pia Mott-62 with a risk level of low.",
+    "content_length": 67,
+    "created_at": "2026-05-16T16:41:30.638680+00:00",
+    "updated_at": "2026-05-16T16:41:35.975861+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234130_5a1d9672",
+    "metadata": {
+      "processing_start_time": 1778949690,
+      "processing_end_time": 1778949695
+    }
+  },
+  "doc-c0ef56c788e5ea85d6ef74e9a7bf8e8b": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-c0ef56c788e5ea85d6ef74e9a7bf8e8b"
+    ],
+    "content_summary": "Phone number 15550000578 is registered to User U000078 since 2023-08-22T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:41:36.050535+00:00",
+    "updated_at": "2026-05-16T16:41:43.462221+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234136_89ca5fd8",
+    "metadata": {
+      "processing_start_time": 1778949696,
+      "processing_end_time": 1778949703
+    }
+  },
+  "doc-e5c0f22cc9167f14a5be70967974dfad": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-e5c0f22cc9167f14a5be70967974dfad"
+    ],
+    "content_summary": "Phone number 15550000723 is registered to User U000223 since 2024-09-02T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:41:43.540597+00:00",
+    "updated_at": "2026-05-16T16:41:50.876490+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234143_53e9186a",
+    "metadata": {
+      "processing_start_time": 1778949703,
+      "processing_end_time": 1778949710
+    }
+  },
+  "doc-7b99c0ea3968e6125c9a1056e5d6369a": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-7b99c0ea3968e6125c9a1056e5d6369a"
+    ],
+    "content_summary": "User U000124 is identified as Yuri Kest-70 with a risk level of low.",
+    "content_length": 68,
+    "created_at": "2026-05-16T16:41:50.955976+00:00",
+    "updated_at": "2026-05-16T16:41:56.369739+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234150_963bcb98",
+    "metadata": {
+      "processing_start_time": 1778949710,
+      "processing_end_time": 1778949716
+    }
+  },
+  "doc-556d13fca91be79ef3b243a7baede062": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-556d13fca91be79ef3b243a7baede062"
+    ],
+    "content_summary": "BTS Station BTS000044 is named Synthetic Tower 44, Lakeside Grid 58 and is located at coordinates (37.919123, -122.397951).",
+    "content_length": 123,
+    "created_at": "2026-05-16T16:41:56.449160+00:00",
+    "updated_at": "2026-05-16T16:42:05.932277+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234156_3573e933",
+    "metadata": {
+      "processing_start_time": 1778949716,
+      "processing_end_time": 1778949725
+    }
+  },
+  "doc-44f1f96c121c1d1a3f0fec10f8ed3079": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-44f1f96c121c1d1a3f0fec10f8ed3079"
+    ],
+    "content_summary": "Hardware device D000450 is Aster X2 running iOS.",
+    "content_length": 48,
+    "created_at": "2026-05-16T16:42:06.012580+00:00",
+    "updated_at": "2026-05-16T16:42:18.970069+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234206_1d7c4127",
+    "metadata": {
+      "processing_start_time": 1778949726,
+      "processing_end_time": 1778949738
+    }
+  },
+  "doc-86530153ee89c26634344b1186821636": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-86530153ee89c26634344b1186821636"
+    ],
+    "content_summary": "Phone number 15550000495 is registered to User U000495 since 2023-11-21T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:42:19.052286+00:00",
+    "updated_at": "2026-05-16T16:42:26.741965+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234219_a1ffe7e7",
+    "metadata": {
+      "processing_start_time": 1778949739,
+      "processing_end_time": 1778949746
+    }
+  },
+  "doc-a9c6465cf9d1405c7afa9f1a177f200a": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-a9c6465cf9d1405c7afa9f1a177f200a"
+    ],
+    "content_summary": "Phone number 15550000979 is registered to User U000479 since 2023-08-24T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:42:26.824766+00:00",
+    "updated_at": "2026-05-16T16:42:34.053819+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234226_f0773dd3",
+    "metadata": {
+      "processing_start_time": 1778949746,
+      "processing_end_time": 1778949754
+    }
+  },
+  "doc-73e0cbcd849b57ffe269eae6652ed887": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-73e0cbcd849b57ffe269eae6652ed887"
+    ],
+    "content_summary": "BTS Station BTS000178 is named Synthetic Tower 178, Old Mill Grid 62 and is located at coordinates (37.708101, -122.593013).",
+    "content_length": 124,
+    "created_at": "2026-05-16T16:42:34.135152+00:00",
+    "updated_at": "2026-05-16T16:42:43.376089+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234234_653f82e7",
+    "metadata": {
+      "processing_start_time": 1778949754,
+      "processing_end_time": 1778949763
+    }
+  },
+  "doc-21bd45ee890b4bad3f3fa9157c2f9457": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-21bd45ee890b4bad3f3fa9157c2f9457"
+    ],
+    "content_summary": "Phone number 15550000450 is registered to User U000450 since 2024-12-09T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:42:43.461819+00:00",
+    "updated_at": "2026-05-16T16:42:51.645642+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234243_13699fa7",
+    "metadata": {
+      "processing_start_time": 1778949763,
+      "processing_end_time": 1778949771
+    }
+  },
+  "doc-de084fe11cec763dd2c5d6f7d6634553": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-de084fe11cec763dd2c5d6f7d6634553"
+    ],
+    "content_summary": "Phone number 15550000563 is registered to User U000063 since 2024-03-21T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:42:51.731004+00:00",
+    "updated_at": "2026-05-16T16:42:59.124271+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234251_0f435a46",
+    "metadata": {
+      "processing_start_time": 1778949771,
+      "processing_end_time": 1778949779
+    }
+  },
+  "doc-51b581cc5b78c600ee71827016d11d35": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-51b581cc5b78c600ee71827016d11d35"
+    ],
+    "content_summary": "Phone number 15550000656 is registered to User U000156 since 2023-11-16T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:42:59.219286+00:00",
+    "updated_at": "2026-05-16T16:43:06.491958+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234259_32d8091b",
+    "metadata": {
+      "processing_start_time": 1778949779,
+      "processing_end_time": 1778949786
+    }
+  },
+  "doc-39df5c41b048701a55a81fc374c7925c": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-39df5c41b048701a55a81fc374c7925c"
+    ],
+    "content_summary": "Phone number 15550000386 is registered to User U000386 since 2024-06-08T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:43:06.582539+00:00",
+    "updated_at": "2026-05-16T16:43:19.611019+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234306_3fe92523",
+    "metadata": {
+      "processing_start_time": 1778949786,
+      "processing_end_time": 1778949799
+    }
+  },
+  "doc-b1c2c4dfab30e94e69df204eeb0f9730": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-b1c2c4dfab30e94e69df204eeb0f9730"
+    ],
+    "content_summary": "Phone number 15550000247 is registered to User U000247 since 2024-02-09T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:43:19.698527+00:00",
+    "updated_at": "2026-05-16T16:43:27.076733+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234319_4a4ae6eb",
+    "metadata": {
+      "processing_start_time": 1778949799,
+      "processing_end_time": 1778949807
+    }
+  },
+  "doc-8cbed6a2c10344b7a17d77a1b213947f": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-8cbed6a2c10344b7a17d77a1b213947f"
+    ],
+    "content_summary": "Phone number 15550000243 is registered to User U000243 since 2024-02-29T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:43:27.163023+00:00",
+    "updated_at": "2026-05-16T16:43:34.562848+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234327_8e442bc7",
+    "metadata": {
+      "processing_start_time": 1778949807,
+      "processing_end_time": 1778949814
+    }
+  },
+  "doc-e94b1929e95267a95c97191c8f621bd5": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-e94b1929e95267a95c97191c8f621bd5"
+    ],
+    "content_summary": "Phone number 15550000027 is registered to User U000027 since 2024-09-20T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:43:34.652974+00:00",
+    "updated_at": "2026-05-16T16:43:43.099336+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234334_f35a161c",
+    "metadata": {
+      "processing_start_time": 1778949814,
+      "processing_end_time": 1778949823
+    }
+  },
+  "doc-bbb2c2da15d37bd2150f4cdc213c7624": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-bbb2c2da15d37bd2150f4cdc213c7624"
+    ],
+    "content_summary": "Phone number 15550000219 is registered to User U000219 since 2023-08-29T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:43:43.194019+00:00",
+    "updated_at": "2026-05-16T16:43:50.551334+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234343_c132b9e9",
+    "metadata": {
+      "processing_start_time": 1778949823,
+      "processing_end_time": 1778949830
+    }
+  },
+  "doc-5492c9807cf89ade26cee726b5446a2f": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-5492c9807cf89ade26cee726b5446a2f"
+    ],
+    "content_summary": "Phone number 15550000561 is registered to User U000061 since 2023-12-15T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:43:50.638481+00:00",
+    "updated_at": "2026-05-16T16:43:58.124184+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234350_5db58f95",
+    "metadata": {
+      "processing_start_time": 1778949830,
+      "processing_end_time": 1778949838
+    }
+  },
+  "doc-8983bd00ea65fffe6f32b35c9c08a3e0": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-8983bd00ea65fffe6f32b35c9c08a3e0"
+    ],
+    "content_summary": "Phone number 15550000957 is registered to User U000457 since 2024-02-01T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:43:58.216828+00:00",
+    "updated_at": "2026-05-16T16:44:05.744053+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234358_ad6387db",
+    "metadata": {
+      "processing_start_time": 1778949838,
+      "processing_end_time": 1778949845
+    }
+  },
+  "doc-5c6ef7c3f3b1f1cdf6457b0f0075ce19": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-5c6ef7c3f3b1f1cdf6457b0f0075ce19"
+    ],
+    "content_summary": "Phone number 15550000527 is registered to User U000027 since 2024-02-03T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:44:05.834641+00:00",
+    "updated_at": "2026-05-16T16:44:19.450741+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234405_d2d3fb03",
+    "metadata": {
+      "processing_start_time": 1778949845,
+      "processing_end_time": 1778949859
+    }
+  },
+  "doc-8e4ea8adf8f0119a391d6f6d3f0c826b": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-8e4ea8adf8f0119a391d6f6d3f0c826b"
+    ],
+    "content_summary": "BTS Station BTS000028 is named Synthetic Tower 28, Harbor Grid 70 and is located at coordinates (37.797075, -122.215765).",
+    "content_length": 121,
+    "created_at": "2026-05-16T16:44:19.543215+00:00",
+    "updated_at": "2026-05-16T16:44:30.686350+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234419_4977a659",
+    "metadata": {
+      "processing_start_time": 1778949859,
+      "processing_end_time": 1778949870
+    }
+  },
+  "doc-5fffbbd5a8d00e7a14de9c5a7c594dd2": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-5fffbbd5a8d00e7a14de9c5a7c594dd2"
+    ],
+    "content_summary": "Hardware device D000367 is Delta Max running iOS.",
+    "content_length": 49,
+    "created_at": "2026-05-16T16:44:30.781112+00:00",
+    "updated_at": "2026-05-16T16:44:37.368116+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234430_5f1f2129",
+    "metadata": {
+      "processing_start_time": 1778949870,
+      "processing_end_time": 1778949877
+    }
+  },
+  "doc-075f8e54d207f4a9d656bf0fae9441b2": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-075f8e54d207f4a9d656bf0fae9441b2"
+    ],
+    "content_summary": "Phone number 15550000574 is registered to User U000074 since 2024-04-30T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:44:37.464248+00:00",
+    "updated_at": "2026-05-16T16:44:46.535000+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234437_7fcfb712",
+    "metadata": {
+      "processing_start_time": 1778949877,
+      "processing_end_time": 1778949886
+    }
+  },
+  "doc-df3aa15f45ff7d53635b214bddad33eb": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-df3aa15f45ff7d53635b214bddad33eb"
+    ],
+    "content_summary": "Hardware device D000242 is Falcon 8 running Android.",
+    "content_length": 52,
+    "created_at": "2026-05-16T16:44:46.629750+00:00",
+    "updated_at": "2026-05-16T16:44:51.020858+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234446_b6aa421b",
+    "metadata": {
+      "processing_start_time": 1778949886,
+      "processing_end_time": 1778949891
+    }
+  },
+  "doc-fad2187c7f9c9a97652be33676ab3473": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-fad2187c7f9c9a97652be33676ab3473"
+    ],
+    "content_summary": "Phone number 15550000868 is registered to User U000368 since 2024-08-04T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:44:51.117313+00:00",
+    "updated_at": "2026-05-16T16:44:58.787192+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234451_01f92f05",
+    "metadata": {
+      "processing_start_time": 1778949891,
+      "processing_end_time": 1778949898
+    }
+  },
+  "doc-bfed2d00f52b5c20292b1819445afe54": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-bfed2d00f52b5c20292b1819445afe54"
+    ],
+    "content_summary": "User U000334 is identified as Hana Sable-68 with a risk level of low.",
+    "content_length": 69,
+    "created_at": "2026-05-16T16:44:58.884015+00:00",
+    "updated_at": "2026-05-16T16:45:10.688373+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234458_b26d3c35",
+    "metadata": {
+      "processing_start_time": 1778949898,
+      "processing_end_time": 1778949910
+    }
+  },
+  "doc-685f9390b190e34720b2cbaaa25fc0ab": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-685f9390b190e34720b2cbaaa25fc0ab"
+    ],
+    "content_summary": "User U000068 is identified as Galen Briar-70 with a risk level of low.",
+    "content_length": 70,
+    "created_at": "2026-05-16T16:45:10.782269+00:00",
+    "updated_at": "2026-05-16T16:45:18.752809+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234510_ee67590d",
+    "metadata": {
+      "processing_start_time": 1778949910,
+      "processing_end_time": 1778949918
+    }
+  },
+  "doc-5d8a2122ca918327bb01896897f46aea": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-5d8a2122ca918327bb01896897f46aea"
+    ],
+    "content_summary": "User U000090 is identified as Tavi Mott-24 with a risk level of low.",
+    "content_length": 68,
+    "created_at": "2026-05-16T16:45:18.850599+00:00",
+    "updated_at": "2026-05-16T16:45:25.162873+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234518_ac9f678a",
+    "metadata": {
+      "processing_start_time": 1778949918,
+      "processing_end_time": 1778949925
+    }
+  },
+  "doc-6805b49194eafd1b63ebd766b376a4d2": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-6805b49194eafd1b63ebd766b376a4d2"
+    ],
+    "content_summary": "User U000315 is identified as Faro Vale-53 with a risk level of low.",
+    "content_length": 68,
+    "created_at": "2026-05-16T16:45:25.260245+00:00",
+    "updated_at": "2026-05-16T16:45:32.165533+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234525_6e8ddaa9",
+    "metadata": {
+      "processing_start_time": 1778949925,
+      "processing_end_time": 1778949932
+    }
+  },
+  "doc-ee77ae20f901dabfa07c5cd22683d7e9": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-ee77ae20f901dabfa07c5cd22683d7e9"
+    ],
+    "content_summary": "Phone number 15550000394 is registered to User U000394 since 2023-08-20T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:45:32.264879+00:00",
+    "updated_at": "2026-05-16T16:45:39.514326+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234532_8de1df16",
+    "metadata": {
+      "processing_start_time": 1778949932,
+      "processing_end_time": 1778949939
+    }
+  },
+  "doc-91b95bee5578f4a85c3e50d313577958": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-91b95bee5578f4a85c3e50d313577958"
+    ],
+    "content_summary": "Hardware device D000361 is Delta Max.",
+    "content_length": 37,
+    "created_at": "2026-05-16T16:45:39.612597+00:00",
+    "updated_at": "2026-05-16T16:45:42.655394+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234539_d9cf78a7",
+    "metadata": {
+      "processing_start_time": 1778949939,
+      "processing_end_time": 1778949942
+    }
+  },
+  "doc-8b3f3b4c5f2e9d2240d25a664beed53d": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-8b3f3b4c5f2e9d2240d25a664beed53d"
+    ],
+    "content_summary": "Phone number 15550000160 is registered to User U000160 since 2024-05-30T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:45:42.755835+00:00",
+    "updated_at": "2026-05-16T16:45:50.263575+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234542_0905d028",
+    "metadata": {
+      "processing_start_time": 1778949942,
+      "processing_end_time": 1778949950
+    }
+  },
+  "doc-34cedf55a2c053eb0e6a3f6e31558b87": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-34cedf55a2c053eb0e6a3f6e31558b87"
+    ],
+    "content_summary": "Phone number 15550000541 is registered to User U000041 since 2024-07-12T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:45:50.364338+00:00",
+    "updated_at": "2026-05-16T16:45:57.734615+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234550_aa897e47",
+    "metadata": {
+      "processing_start_time": 1778949950,
+      "processing_end_time": 1778949957
+    }
+  },
+  "doc-9471c36fc82f2195b657bd273b97274e": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-9471c36fc82f2195b657bd273b97274e"
+    ],
+    "content_summary": "BTS Station BTS000193 is named Synthetic Tower 193, Ridge Grid 35 and is located at coordinates (37.84344, -122.246317).",
+    "content_length": 120,
+    "created_at": "2026-05-16T16:45:57.834092+00:00",
+    "updated_at": "2026-05-16T16:46:08.878360+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234557_ce8e743c",
+    "metadata": {
+      "processing_start_time": 1778949957,
+      "processing_end_time": 1778949968
+    }
+  },
+  "doc-a904bcf023666fb0966cb32ac966832d": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-a904bcf023666fb0966cb32ac966832d"
+    ],
+    "content_summary": "Phone number 15550000095 is registered to User U000095 since 2024-11-09T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:46:08.991309+00:00",
+    "updated_at": "2026-05-16T16:46:17.099052+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234608_aaf97e4c",
+    "metadata": {
+      "processing_start_time": 1778949968,
+      "processing_end_time": 1778949977
+    }
+  },
+  "doc-9895e2ced0c9ff77b328840609945705": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-9895e2ced0c9ff77b328840609945705"
+    ],
+    "content_summary": "Hardware device D000236 is Boreal S10 running KaiOS.",
+    "content_length": 52,
+    "created_at": "2026-05-16T16:46:17.200989+00:00",
+    "updated_at": "2026-05-16T16:46:23.315642+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234617_d35eabd9",
+    "metadata": {
+      "processing_start_time": 1778949977,
+      "processing_end_time": 1778949983
+    }
+  },
+  "doc-a3c4204039faa3405c186f139bb10d1c": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-a3c4204039faa3405c186f139bb10d1c"
+    ],
+    "content_summary": "User U000425 is identified as Hana Novi-51 with a risk level of medium.",
+    "content_length": 71,
+    "created_at": "2026-05-16T16:46:23.418245+00:00",
+    "updated_at": "2026-05-16T16:46:30.880397+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234623_6932e4c2",
+    "metadata": {
+      "processing_start_time": 1778949983,
+      "processing_end_time": 1778949990
+    }
+  },
+  "doc-6dc363f3cc8fd59f570d5d4f00d16878": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-6dc363f3cc8fd59f570d5d4f00d16878"
+    ],
+    "content_summary": "User U000026 is identified as Kira Vale-85 with a risk level of low.",
+    "content_length": 68,
+    "created_at": "2026-05-16T16:46:30.986177+00:00",
+    "updated_at": "2026-05-16T16:46:37.415254+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234630_7195f6f5",
+    "metadata": {
+      "processing_start_time": 1778949990,
+      "processing_end_time": 1778949997
+    }
+  },
+  "doc-5af1a18d8129b4a98efd7e0d7fee8fe5": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-5af1a18d8129b4a98efd7e0d7fee8fe5"
+    ],
+    "content_summary": "Phone number 15550000449 is registered to User U000449 since 2024-02-21T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:46:37.523090+00:00",
+    "updated_at": "2026-05-16T16:46:44.844313+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234637_9ea80331",
+    "metadata": {
+      "processing_start_time": 1778949997,
+      "processing_end_time": 1778950004
+    }
+  },
+  "doc-81d8ac6e0740cda257a305756a207d3e": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-81d8ac6e0740cda257a305756a207d3e"
+    ],
+    "content_summary": "Phone number 15550000358 is registered to User U000358 since 2024-02-01T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:46:44.949446+00:00",
+    "updated_at": "2026-05-16T16:46:52.624367+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234644_6340dfdb",
+    "metadata": {
+      "processing_start_time": 1778950004,
+      "processing_end_time": 1778950012
+    }
+  },
+  "doc-e696fe2de6b380bbb9bcb669d3f43ed1": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-e696fe2de6b380bbb9bcb669d3f43ed1"
+    ],
+    "content_summary": "Phone number 15550000258 is registered to User U000258 since 2024-11-19T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:46:52.731349+00:00",
+    "updated_at": "2026-05-16T16:47:06.252684+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234652_a6f0b33f",
+    "metadata": {
+      "processing_start_time": 1778950012,
+      "processing_end_time": 1778950026
+    }
+  },
+  "doc-391f72319c7ac0f2407be7a317c6f18c": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-391f72319c7ac0f2407be7a317c6f18c"
+    ],
+    "content_summary": "Phone number 15550000950 is registered to User U000450 since 2024-11-07T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:47:06.363290+00:00",
+    "updated_at": "2026-05-16T16:47:16.643690+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234706_851a73db",
+    "metadata": {
+      "processing_start_time": 1778950026,
+      "processing_end_time": 1778950036
+    }
+  },
+  "doc-dc52f3f42922ce55548606a27d03b054": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-dc52f3f42922ce55548606a27d03b054"
+    ],
+    "content_summary": "Phone number 15550000330 is registered to User U000330 since 2024-08-29T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:47:16.751190+00:00",
+    "updated_at": "2026-05-16T16:47:24.231347+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234716_53187e38",
+    "metadata": {
+      "processing_start_time": 1778950036,
+      "processing_end_time": 1778950044
+    }
+  },
+  "doc-5993abb9dfd7b9719bdaf296098ec5f1": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-5993abb9dfd7b9719bdaf296098ec5f1"
+    ],
+    "content_summary": "Phone number 15550000676 is registered to User U000176 since 2024-01-11T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:47:24.337363+00:00",
+    "updated_at": "2026-05-16T16:47:31.808907+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234724_c7c3bbc9",
+    "metadata": {
+      "processing_start_time": 1778950044,
+      "processing_end_time": 1778950051
+    }
+  },
+  "doc-077b4de0aebf5606eb6647b7acb39bdd": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-077b4de0aebf5606eb6647b7acb39bdd"
+    ],
+    "content_summary": "Hardware device D000735 is Ember Lite.",
+    "content_length": 38,
+    "created_at": "2026-05-16T16:47:31.918609+00:00",
+    "updated_at": "2026-05-16T16:47:34.726799+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234731_cb961e22",
+    "metadata": {
+      "processing_start_time": 1778950051,
+      "processing_end_time": 1778950054
+    }
+  },
+  "doc-36fe4cb050b2926055692a188736393a": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-36fe4cb050b2926055692a188736393a"
+    ],
+    "content_summary": "Hardware device D000044 is Falcon 8 running KaiOS.",
+    "content_length": 50,
+    "created_at": "2026-05-16T16:47:34.834646+00:00",
+    "updated_at": "2026-05-16T16:47:41.011328+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234734_56b7fa7f",
+    "metadata": {
+      "processing_start_time": 1778950054,
+      "processing_end_time": 1778950061
+    }
+  },
+  "doc-72ea634ee2e1dff3943df6dcf581f834": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-72ea634ee2e1dff3943df6dcf581f834"
+    ],
+    "content_summary": "Phone number 15550000356 is registered to User U000356 since 2024-08-26T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:47:41.122237+00:00",
+    "updated_at": "2026-05-16T16:47:49.820538+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234741_ff729542",
+    "metadata": {
+      "processing_start_time": 1778950061,
+      "processing_end_time": 1778950069
+    }
+  },
+  "doc-346d5e2a6bb6c66f1d2aadd206914d05": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-346d5e2a6bb6c66f1d2aadd206914d05"
+    ],
+    "content_summary": "Hardware device D000324 is Boreal S11 running iOS.",
+    "content_length": 50,
+    "created_at": "2026-05-16T16:47:49.928049+00:00",
+    "updated_at": "2026-05-16T16:47:58.156581+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234749_0027531e",
+    "metadata": {
+      "processing_start_time": 1778950069,
+      "processing_end_time": 1778950078
+    }
+  },
+  "doc-9159777a9f02ce26ae2bd9fc49b77623": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-9159777a9f02ce26ae2bd9fc49b77623"
+    ],
+    "content_summary": "Phone number 15550000784 is registered to User U000284 since 2024-02-03T00:00:00Z.",
+    "content_length": 82,
+    "created_at": "2026-05-16T16:47:58.268530+00:00",
+    "updated_at": "2026-05-16T16:48:06.624220+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234758_55d31945",
+    "metadata": {
+      "processing_start_time": 1778950078,
+      "processing_end_time": 1778950086
+    }
+  },
+  "doc-a7ea33265b09698ed1f8be7549939810": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-a7ea33265b09698ed1f8be7549939810"
+    ],
+    "content_summary": "User U000422 is identified as Bren Keir-54 with a risk level of low.",
+    "content_length": 68,
+    "created_at": "2026-05-16T16:48:06.738345+00:00",
+    "updated_at": "2026-05-16T16:48:13.234572+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234806_40296794",
+    "metadata": {
+      "processing_start_time": 1778950086,
+      "processing_end_time": 1778950093
+    }
+  },
+  "doc-1a8a594fd9c8a1feb7ae60930735b8eb": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-1a8a594fd9c8a1feb7ae60930735b8eb"
+    ],
+    "content_summary": "User U000137 is identified as Vera Talon-29 with a risk level of low.",
+    "content_length": 69,
+    "created_at": "2026-05-16T16:48:13.347876+00:00",
+    "updated_at": "2026-05-16T16:48:24.661442+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234813_715101ee",
+    "metadata": {
+      "processing_start_time": 1778950093,
+      "processing_end_time": 1778950104
+    }
+  },
+  "doc-d71483106cf8a9f077f02d0151d7e261": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-d71483106cf8a9f077f02d0151d7e261"
+    ],
+    "content_summary": "User U000424 is identified as Zane Fenn-17 with a risk level of high.",
+    "content_length": 69,
+    "created_at": "2026-05-16T16:48:24.776242+00:00",
+    "updated_at": "2026-05-16T16:48:31.880088+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234824_d6eaa003",
+    "metadata": {
+      "processing_start_time": 1778950104,
+      "processing_end_time": 1778950111
+    }
+  },
+  "doc-be6827e2e44fd61591d7947fee2ae5fb": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-be6827e2e44fd61591d7947fee2ae5fb"
+    ],
+    "content_summary": "A sms communication (ID: C000430) was established from caller +15550000979 to callee +15550000509 starting at 2025-01-11T08:45:21Z. The interaction lasted for 697 seconds.",
+    "content_length": 171,
+    "created_at": "2026-05-16T16:48:31.998841+00:00",
+    "updated_at": "2026-05-16T16:48:44.638141+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234831_f27b3012",
+    "metadata": {
+      "processing_start_time": 1778950112,
+      "processing_end_time": 1778950124
+    }
+  },
+  "doc-ec0983ae92229ab41020c14ee97b385a": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-ec0983ae92229ab41020c14ee97b385a"
+    ],
+    "content_summary": "Hardware device D000188 is Delta Max running Android.",
+    "content_length": 53,
+    "created_at": "2026-05-16T16:48:44.757542+00:00",
+    "updated_at": "2026-05-16T16:48:55.327894+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234844_f2d9a086",
+    "metadata": {
+      "processing_start_time": 1778950124,
+      "processing_end_time": 1778950135
+    }
+  },
+  "doc-a214a824d7f2771719c7c2ea74042cc1": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-a214a824d7f2771719c7c2ea74042cc1"
+    ],
+    "content_summary": "User U000280 is identified as Kira Sable-69 with a risk level of low.",
+    "content_length": 69,
+    "created_at": "2026-05-16T16:48:55.446990+00:00",
+    "updated_at": "2026-05-16T16:49:09.713103+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234855_bbbb210e",
+    "metadata": {
+      "processing_start_time": 1778950135,
+      "processing_end_time": 1778950149
+    }
+  },
+  "doc-1eaff1dc81d78751076767cbc3c88843": {
+    "status": "processing",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-1eaff1dc81d78751076767cbc3c88843"
+    ],
+    "content_summary": "User U000400 is identified as Wynn Rowe-50 with a risk level of low.",
+    "content_length": 68,
+    "created_at": "2026-05-16T16:49:09.830917+00:00",
+    "updated_at": "2026-05-16T16:49:09.835739+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20260516_234909_6e217614",
+    "metadata": {
+      "processing_start_time": 1778950149
+    }
+  }
+}

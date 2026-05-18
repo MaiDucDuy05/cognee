@@ -201,6 +201,8 @@ async def get_search_type_retriever_instance(
                 "summarize_prompt_path": retriever_specific_config.get(
                     "summarize_prompt_path", "summarize_search_results.txt"
                 ),
+                "neighborhood_depth": neighborhood_depth,
+                "neighborhood_seed_top_k": neighborhood_seed_top_k,
             },
         ),
         SearchType.CYPHER: (

@@ -5,10 +5,11 @@ from typing import Any
 
 from dotenv import load_dotenv
 
+import functools
 from lightrag import LightRAG, QueryParam
-from lightrag.llm.openai import gpt_4o_mini_complete, gpt_4o_complete, openai_embed
+from lightrag.llm.openai import openai_complete_if_cache, openai_embed
 from lightrag.kg.shared_storage import initialize_pipeline_status
-from lightrag.utils import setup_logger
+from lightrag.utils import setup_logger, EmbeddingFunc
 from .qa_benchmark_base import QABenchmarkRAG, QABenchmarkConfig
 
 load_dotenv()
@@ -42,11 +43,48 @@ class QABenchmarkLightRAG(QABenchmarkRAG):
 
     async def initialize_rag(self) -> Any:
         """Initialize LightRAG with storage and pipeline setup."""
+
+        async def llm_model_func(prompt, **kwargs):
+            model = os.getenv("LLM_MODEL", "gpt-4o")
+            endpoint = os.getenv("LLM_ENDPOINT")
+            print(f"DEBUG: LLM Call to {model} at {endpoint}")
+            return await openai_complete_if_cache(
+                model,
+                prompt,
+                base_url = endpoint,
+                api_key = os.getenv("LLM_API_KEY"),
+                **kwargs
+            )
+
+        async def embedding_func(texts, **kwargs):
+            model = os.getenv("EMBEDDING_MODEL", "multilingual-e5-large")
+            endpoint = os.getenv("EMBEDDING_ENDPOINT")
+            print(f"DEBUG: Embedding Call to {model} at {endpoint}")
+            # Use .func to bypass the default 1536 dimension check of openai_embed
+            return await openai_embed.func(
+                texts,
+                model = model,
+                base_url = endpoint,
+                api_key = os.getenv("EMBEDDING_API_KEY"),
+                **kwargs
+            )
+
+        print(f"DEBUG: LLM_MODEL={os.getenv('LLM_MODEL')}")
+        print(f"DEBUG: EMBEDDING_MODEL={os.getenv('EMBEDDING_MODEL')}")
+        print(f"DEBUG: EMBEDDING_DIMENSIONS={os.getenv('EMBEDDING_DIMENSIONS')}")
+
+        embedding_func_obj = EmbeddingFunc(
+            embedding_dim = 1024, # Hardcode to 1024 for e5-large
+            func = embedding_func,
+            model_name = os.getenv("EMBEDDING_MODEL", "multilingual-e5-large")
+        )
+
         lightrag = LightRAG(
-            working_dir=self.config.working_dir,
-            embedding_func=openai_embed,
-            # llm_model_func=gpt_4o_mini_complete,
-            llm_model_func=gpt_4o_complete,
+            working_dir = self.config.working_dir,
+            embedding_func = embedding_func_obj,
+            llm_model_func = llm_model_func,
+            llm_model_max_async = 2, # Reduce from 4 to 2
+            embedding_func_max_async = 4, # Reduce from 8 to 4
         )
 
         await lightrag.initialize_storages()

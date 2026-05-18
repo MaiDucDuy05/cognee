@@ -160,12 +160,10 @@ class LanceDBAdapter(VectorDBInterface):
         payload_schema = type(data_points[0])
 
         if not await self.has_collection(collection_name):
-            async with self.VECTOR_DB_LOCK:
-                if not await self.has_collection(collection_name):
-                    await self.create_collection(
-                        collection_name,
-                        payload_schema,
-                    )
+            await self.create_collection(
+                collection_name,
+                payload_schema,
+            )
 
         collection = await self.get_collection(collection_name)
 
